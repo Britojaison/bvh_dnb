@@ -6,7 +6,7 @@ import { Award, GraduationCap, Video, Quote } from "lucide-react";
 export default function TestimonialsAndOutcomes() {
   return (
     <section id="testimonials" className="py-16 bg-white scroll-mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         {/* Outcomes Dashboard (§15) */}
         <div className="bg-[#1F3864] text-white rounded-2xl p-8 mb-16 shadow-lg relative overflow-hidden">
           <div className="relative z-10">

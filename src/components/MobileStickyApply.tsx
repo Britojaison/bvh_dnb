@@ -23,10 +23,10 @@ export default function MobileStickyApply() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 p-3 bg-white/95 backdrop-blur-md border-t border-gray-200 shadow-2xl md:hidden transition-all duration-300">
+    <div className="fixed bottom-0 left-0 right-0 z-40 p-3 bg-white/95 backdrop-blur-md border-t border-[#dfe3ec] shadow-2xl md:hidden transition-all duration-300">
       <a
         href="#enquiry-form"
-        className="w-full py-3 px-5 bg-[#C8862B] text-white font-semibold rounded-lg flex items-center justify-center gap-2 shadow-md hover:brightness-105 active:scale-[0.99] transition text-sm"
+        className="w-full py-3 px-5 bg-[#B4581A] hover:bg-[#9c4a14] text-white font-semibold rounded-lg flex items-center justify-center gap-2 shadow-md active:scale-[0.99] transition text-sm"
       >
         <span>Apply / Enquire</span>
         <ChevronRight className="w-4 h-4" />

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, Phone, MapPin, Send, CheckCircle2, User, ChevronRight } from "lucide-react";
+import { Send, CheckCircle2 } from "lucide-react";
 import { DNB_PROGRAMMES } from "@/lib/constants";
 
 export default function HowToApplySection() {
@@ -13,212 +13,161 @@ export default function HowToApplySection() {
   };
 
   return (
-    <section id="enquiry-form" className="py-16 sm:py-24 bg-[#1F3864] text-white relative overflow-hidden scroll-mt-20 border-y-4 border-[#C8862B]">
-      {/* Subtle deep gradient overlay like the Hero section */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#0F1D33]/95 via-[#1F3864]/90 to-[#1F3864]/80 pointer-events-none"></div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section id="enquiry-form" className="py-16 sm:py-20 bg-[#F7F0E8] text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold !text-white tracking-tight mb-4 drop-shadow-sm">
+          <div className="max-w-4xl mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               How to Apply / Enquire
             </h2>
-            <div className="space-y-3.5 text-base sm:text-lg text-slate-100 leading-relaxed">
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-[#C8862B] text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5 shadow">
-                  1
-                </span>
-                <p>
-                  Qualify the relevant national entrance examination - NEET-PG (broad-specialty &amp; diploma) or NEET-SS (super-specialty).
-                </p>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-[#C8862B] text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5 shadow">
-                  2
-                </span>
-                <p>
-                  Register for and participate in the applicable centralised counselling (MCC of DGHS / NBEMS).
-                </p>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-[#C8862B] text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5 shadow">
-                  3
-                </span>
-                <p>
-                  On seat allotment to BVH, report with original documents for verification and joining.
-                </p>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-[#C8862B] text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5 shadow">
-                  4
-                </span>
-                <p>
-                  For any queries on our programmes, contact the BVH Academic Cell / DNB Coordinator (below).
-                </p>
-              </div>
-            </div>
+            <span className="bvh-rule" />
           </div>
 
-          {/* Contact Box + Interactive Academic Enquiry Form Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            {/* Left 5 Cols: Contact - Academic Cell / DNB Coordinator */}
-            <div className="lg:col-span-5 bg-white/10 backdrop-blur-md text-white p-7 sm:p-8 rounded-2xl border border-white/20 shadow-xl">
-              <h3 className="font-serif font-bold text-xl !text-white mb-6 pb-3 border-b border-white/15">
+          {/* 2-Column Layout matching ss1 without blank middle gap */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            {/* Left Column: Steps 1-4 + Contact Coordinator */}
+            <div className="lg:col-span-6">
+              <ol className="list-decimal pl-5 space-y-3 text-base sm:text-[17px] text-[#1A1A1A] leading-relaxed mb-8">
+                <li>
+                  Qualify the relevant national entrance examination - NEET-PG (broad-specialty &amp; diploma) or NEET-SS (super-specialty).
+                </li>
+                <li>
+                  Register for and participate in the applicable centralised counselling (MCC of DGHS / NBEMS).
+                </li>
+                <li>
+                  On seat allotment to BVH, report with original documents for verification and joining.
+                </li>
+                <li>
+                  For any queries on our programmes, contact the BVH Academic Cell / DNB Coordinator (below).
+                </li>
+              </ol>
+
+              <h3 className="font-serif font-semibold text-xl text-[#2D4387] mb-3.5">
                 Contact - Academic Cell / DNB Coordinator
               </h3>
 
-              <div className="space-y-5 text-sm">
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0 text-[#C8862B]">
-                    <User className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <span className="block text-xs text-[#D5E8F0] font-medium">Name &amp; designation:</span>
-                    <span className="font-mono text-sm text-slate-100">[ placeholder ]</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0 text-[#C8862B]">
-                    <Mail className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <span className="block text-xs text-[#D5E8F0] font-medium">Email (academic enquiries):</span>
-                    <span className="font-mono text-sm text-slate-100">[ placeholder ]</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0 text-[#C8862B]">
-                    <Phone className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <span className="block text-xs text-[#D5E8F0] font-medium">Phone:</span>
-                    <span className="font-mono text-sm text-slate-100">[ placeholder ]</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0 text-[#C8862B]">
-                    <MapPin className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <span className="block text-xs text-[#D5E8F0] font-medium">Address:</span>
-                    <span className="text-sm text-slate-100 block">
-                      Bhaktivedanta Hospital &amp; Research Institute, Mira Road (E), Mumbai.
-                    </span>
-                    <span className="font-mono text-xs text-[#D5E8F0] block mt-0.5">
-                      [ confirm full address &amp; map link ]
-                    </span>
-                  </div>
-                </div>
-              </div>
+              <ul className="list-disc pl-5 space-y-2.5 text-sm sm:text-base text-[#1A1A1A] leading-relaxed">
+                <li>
+                  Name &amp; designation:{" "}
+                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
+                    [ placeholder ]
+                  </span>
+                </li>
+                <li>
+                  Email (academic enquiries):{" "}
+                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
+                    [ placeholder ]
+                  </span>
+                </li>
+                <li>
+                  Phone:{" "}
+                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
+                    [ placeholder ]
+                  </span>
+                </li>
+                <li>
+                  Address: Bhaktivedanta Hospital &amp; Research Institute, Mira Road (E), Mumbai.{" "}
+                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
+                    [ confirm full address &amp; map link ]
+                  </span>
+                </li>
+              </ul>
             </div>
 
-            {/* Right 7 Cols: Academic Enquiry Form */}
-            <div className="lg:col-span-7 bg-white text-gray-900 p-7 sm:p-8 rounded-2xl border border-gray-200 shadow-2xl">
+            {/* Right Column: Compact #EAEDF5 Academic Enquiry Form */}
+            <div className="lg:col-span-6 bg-[#EAEDF5] text-[#1A1A1A] p-6 sm:p-7 rounded-2xl border border-[#dfe3ec]">
               {submitted ? (
                 <div className="text-center py-10">
                   <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto mb-3" />
-                  <h4 className="font-serif font-bold text-xl text-[#1F3864] mb-2">
+                  <h4 className="font-serif font-semibold text-xl text-[#2D4387] mb-2">
                     Enquiry Submitted Successfully
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#595959] max-w-md mx-auto mb-6">
+                  <p className="text-xs sm:text-sm text-[#5A5A5A] max-w-md mx-auto mb-6">
                     Thank you for writing to the Academic Cell. Your query has been received and will be answered shortly.
                   </p>
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="px-5 py-2.5 bg-[#1F3864] text-white text-xs font-semibold rounded-lg hover:bg-[#2E75B6] transition"
+                    className="px-5 py-2.5 bg-[#2D4387] text-white text-xs font-semibold rounded-lg hover:bg-[#3C84C1] transition"
                   >
                     Submit Another Query
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-4">
+                <form onSubmit={handleSubmit} className="space-y-3.5">
+                  <h3 className="font-serif font-semibold text-xl text-[#2D4387] mb-1">
+                    Academic Enquiry Form
+                  </h3>
+
                   <div>
-                    <h3 className="font-serif font-bold text-xl sm:text-2xl text-[#1F3864] mb-1">
-                      Academic Enquiry Form
-                    </h3>
-                    <p className="text-xs text-[#595959]">
-                      For prospective residents inquiring about seats, counselling rounds, stipend, or curriculum.
-                    </p>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-semibold text-gray-700 mb-1">
-                        Full Name *
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="Dr. Candidate Name"
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#2E75B6]"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-gray-700 mb-1">
-                        Email Address *
-                      </label>
-                      <input
-                        type="email"
-                        required
-                        placeholder="doctor@example.com"
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#2E75B6]"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-semibold text-gray-700 mb-1">
-                        Contact Phone *
-                      </label>
-                      <input
-                        type="tel"
-                        required
-                        placeholder="+91 98765 43210"
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#2E75B6]"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-gray-700 mb-1">
-                        Specialty of Interest *
-                      </label>
-                      <select
-                        required
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#2E75B6]"
-                      >
-                        <option value="">Select Specialty</option>
-                        {DNB_PROGRAMMES.map((p) => (
-                          <option key={p.slug} value={p.title}>
-                            {p.title}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                    <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
+                      Full Name *
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      placeholder="Dr. Candidate Name"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#c5cbe0] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
+                    />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-gray-700 mb-1">
+                    <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
+                      Email Address *
+                    </label>
+                    <input
+                      type="email"
+                      required
+                      placeholder="doctor@example.com"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#c5cbe0] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
+                      Contact Phone *
+                    </label>
+                    <input
+                      type="tel"
+                      required
+                      placeholder="+91 98765 43210"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#c5cbe0] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
+                      Specialty of Interest *
+                    </label>
+                    <select
+                      required
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#c5cbe0] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
+                    >
+                      <option value="">Select Specialty</option>
+                      {DNB_PROGRAMMES.map((p) => (
+                        <option key={p.slug} value={p.title}>
+                          {p.title}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
                       Your Academic Message / Query *
                     </label>
                     <textarea
-                      rows={4}
+                      rows={3}
                       required
                       placeholder="Inquire about eligibility, rotation schedule, counseling session status, or hostel amenities..."
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#2E75B6]"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#c5cbe0] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
                     ></textarea>
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full sm:w-auto px-8 py-3 bg-[#C8862B] text-white font-semibold rounded-lg hover:brightness-105 transition flex items-center justify-center gap-2 shadow-md text-sm"
+                    className="w-full py-3 bg-[#B4581A] hover:bg-[#9c4a14] text-white font-semibold rounded-lg transition flex items-center justify-center gap-2 text-sm"
                   >
                     <Send className="w-4 h-4" />
                     Submit Academic Enquiry

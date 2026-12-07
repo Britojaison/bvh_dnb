@@ -3,37 +3,55 @@
 import { useState } from "react";
 import Image from "next/image";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
-import { Play, Quote, X, Video } from "lucide-react";
+import { Play, X, Video } from "lucide-react";
 
-interface TestimonialCard {
-  role: string;
-  speaker: string;
-  designation: string;
-  quote: string;
-  videoTitle: string;
+interface VideoCard {
+  title: string;
+  subtitle: string;
+  placeholderNote?: string;
 }
 
-const TESTIMONIALS: TestimonialCard[] = [
+interface QuoteCard {
+  speakerPrefix: string;
+  speakerPlaceholder: string;
+  quote: string;
+}
+
+const VIDEO_FILMS: VideoCard[] = [
   {
-    role: "Faculty",
-    speaker: "Faculty testimonial - [ name, designation ]",
-    designation: "[ Department HOD / PG Teacher ]",
-    quote: "“[ short pull-quote ]”",
-    videoTitle: "Faculty Perspective - Postgraduate Clinical Training at BVH",
+    title: "Institutional Overview",
+    subtitle: "Institution-wide film · about 3 min",
   },
   {
-    role: "Resident",
-    speaker: "Resident testimonial - [ name, specialty, batch ]",
-    designation: "[ DNB / DrNB Resident Doctor ]",
-    quote: "“[ short pull-quote ]”",
-    videoTitle: "Resident Journey - Daily Academics & Hands-on Exposure",
+    title: "A welcome from the Medical Superintendent",
+    subtitle: "Dr Vijaykumar Gawali - Medical Superintendent, Centres of Excellence, Research & Academics",
   },
   {
-    role: "Alumnus",
-    speaker: "Alumnus testimonial - [ name, current position ]",
-    designation: "[ Consultant / Super-Specialist Fellow ]",
-    quote: "“[ short pull-quote ]”",
-    videoTitle: "Alumni Reflection - Foundation for a Super-Specialty Career",
+    title: "Message from the Deputy Director",
+    subtitle: "Dr Sivaprasad - Deputy Director",
+    placeholderNote: "[confirm full name and qualifications]",
+  },
+  {
+    title: "DNB Programme Highlights",
+    subtitle: "Institution-wide film",
+  },
+];
+
+const PULL_QUOTES: QuoteCard[] = [
+  {
+    speakerPrefix: "Faculty testimonial - ",
+    speakerPlaceholder: "[ name, designation ]",
+    quote: "[ short pull-quote ]",
+  },
+  {
+    speakerPrefix: "Resident testimonial - ",
+    speakerPlaceholder: "[ name, specialty, batch ]",
+    quote: "[ short pull-quote ]",
+  },
+  {
+    speakerPrefix: "Alumnus testimonial - ",
+    speakerPlaceholder: "[ name, current position ]",
+    quote: "[ short pull-quote ]",
   },
 ];
 
@@ -41,67 +59,89 @@ export default function VoicesSection() {
   const [activeVideo, setActiveVideo] = useState<string | null>(null);
 
   return (
-    <section id="testimonials" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="testimonials" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight mb-2">
+          <div className="max-w-4xl mb-10">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Resident &amp; Faculty Voices
             </h2>
-            <p className="text-sm text-[#595959]">
+            <span className="bvh-rule" />
+            <p className="text-sm text-[#5A5A5A] mt-3">
               Real perspectives from our teaching faculty, current resident doctors, and alumni.
             </p>
           </div>
 
-          {/* Testimonial Wall Grid: Video Thumbnail Cards + Pull-Quotes (Spec §16) */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-            {TESTIMONIALS.map((t, idx) => (
+          {/* Testimonial Wall Grid matching ss1: 4 Video Film Cards (#EAEDF5) + 3 Pull-Quote Cards (bg-white) */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {VIDEO_FILMS.map((v, idx) => (
               <div
-                key={idx}
-                className="bg-[#EAF0F7]/40 rounded-2xl border border-gray-200 overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition group"
+                key={`vid-${idx}`}
+                onClick={() => setActiveVideo(v.title)}
+                className="bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec] overflow-hidden flex flex-col justify-between hover:border-[#3C84C1] transition cursor-pointer group"
               >
-                {/* 16:9 Video Thumbnail that opens lightbox */}
-                <div
-                  className="relative aspect-video bg-gray-900 cursor-pointer overflow-hidden group/thumb"
-                  onClick={() => setActiveVideo(t.videoTitle)}
-                >
+                {/* 16:9 Video Thumbnail */}
+                <div className="relative aspect-video bg-[#D9DEEB] overflow-hidden">
                   <Image
                     src={PLACEHOLDER_IMAGE}
-                    alt={t.videoTitle}
+                    alt={v.title}
                     fill
-                    className="object-cover opacity-80 group-hover/thumb:scale-105 transition-transform duration-300"
+                    className="object-cover opacity-75 group-hover:scale-105 transition-transform duration-300"
                   />
-                  <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-                    <div className="w-12 h-12 rounded-full bg-[#C8862B] text-white flex items-center justify-center shadow-lg group-hover/thumb:scale-110 transition-transform">
+                  <div className="absolute inset-0 bg-[#2D4387]/20 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-full bg-[#2D4387] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                       <Play className="w-5 h-5 fill-white ml-0.5" />
                     </div>
                   </div>
-                  <div className="absolute bottom-2 left-2 right-2 px-2.5 py-1 bg-black/60 backdrop-blur-sm rounded text-[11px] text-white font-medium truncate">
-                    {t.videoTitle}
-                  </div>
+                  <span className="absolute bottom-2.5 left-3 text-[11px] font-medium text-[#1A1A1A] bg-white/85 px-2 py-0.5 rounded">
+                    Film supplied by BVH &middot; 16:9
+                  </span>
+                  <span className="absolute bottom-2.5 right-3 text-[10px] font-bold text-[#1A1A1A] bg-white/90 border border-[#dfe3ec] px-1.5 py-0.5 rounded">
+                    CC
+                  </span>
                 </div>
 
-                {/* Text Pull-Quote & Speaker Info */}
-                <div className="p-6 flex-grow flex flex-col justify-between">
-                  <div className="mb-4">
-                    <Quote className="w-7 h-7 text-[#2E75B6]/40 mb-2" />
-                    <p className="text-base sm:text-lg italic font-serif text-[#1F3864] leading-relaxed">
-                      {t.quote}
-                    </p>
-                  </div>
+                {/* Title & Subtitle */}
+                <div className="p-5">
+                  <h3 className="font-serif font-semibold text-base text-[#2D4387] leading-snug mb-1.5">
+                    {v.title}
+                  </h3>
+                  <p className="text-xs sm:text-[13px] text-[#5A5A5A] leading-relaxed">
+                    {v.subtitle}{" "}
+                    {v.placeholderNote && (
+                      <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
+                        {v.placeholderNote}
+                      </span>
+                    )}
+                  </p>
+                </div>
+              </div>
+            ))}
 
-                  <div className="pt-4 border-t border-gray-200/80">
-                    <span className="inline-block text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-[#D5E8F0] text-[#1F3864] mb-1">
-                      {t.role}
+            {PULL_QUOTES.map((q, idx) => (
+              <div
+                key={`quote-${idx}`}
+                className="bg-white rounded-2xl border border-[#dfe3ec] p-6 flex flex-col justify-between min-h-[220px]"
+              >
+                <div>
+                  <span className="block font-serif text-4xl leading-none text-[#8E201A] mb-3 select-none">
+                    &ldquo;
+                  </span>
+                  <p className="text-sm sm:text-[15px]">
+                    <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded font-normal">
+                      {q.quote}
                     </span>
-                    <h3 className="font-serif font-bold text-sm text-[#1F3864]">
-                      {t.speaker}
-                    </h3>
-                    <p className="text-xs text-[#595959]">
-                      {t.designation}
-                    </p>
-                  </div>
+                  </p>
+                </div>
+
+                <div className="pt-4 mt-6 border-t border-[#dfe3ec]">
+                  <p className="font-serif font-semibold text-sm text-[#2D4387] leading-snug">
+                    {q.speakerPrefix}
+                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-sans text-xs font-normal">
+                      {q.speakerPlaceholder}
+                    </span>
+                  </p>
                 </div>
               </div>
             ))}
@@ -112,11 +152,11 @@ export default function VoicesSection() {
       {/* Video Lightbox Modal */}
       {activeVideo && (
         <div className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="relative w-full max-w-3xl bg-[#1F3864] rounded-2xl overflow-hidden shadow-2xl border border-white/20">
-            <div className="flex items-center justify-between p-4 bg-[#14233e] border-b border-white/10 text-white">
+          <div className="relative w-full max-w-3xl bg-[#2D4387] rounded-2xl overflow-hidden shadow-2xl border border-white/20">
+            <div className="flex items-center justify-between p-4 bg-[#22336a] border-b border-white/10 text-white">
               <div className="flex items-center gap-2">
-                <Video className="w-5 h-5 text-[#C8862B]" />
-                <span className="font-serif font-bold text-sm sm:text-base">{activeVideo}</span>
+                <Video className="w-5 h-5 text-[#E08538]" />
+                <span className="font-serif font-semibold text-sm sm:text-base">{activeVideo}</span>
               </div>
               <button
                 type="button"
@@ -131,15 +171,15 @@ export default function VoicesSection() {
               <div className="relative aspect-video max-w-xl mx-auto rounded-xl overflow-hidden mb-6 bg-black">
                 <Image src={PLACEHOLDER_IMAGE} alt="Video player preview" fill className="object-cover opacity-60" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
-                  <Play className="w-14 h-14 text-[#C8862B] mb-2" />
+                  <Play className="w-14 h-14 text-[#E08538] mb-2" />
                   <span className="text-sm font-semibold">Video Documentary from 10 July Shoot</span>
-                  <span className="text-xs text-slate-300 mt-1">[ Video film will load here with captions &amp; downloadable transcript ]</span>
+                  <span className="text-xs text-[#D9DEEB] mt-1">[ Video film will load here with captions &amp; downloadable transcript ]</span>
                 </div>
               </div>
               <button
                 type="button"
                 onClick={() => setActiveVideo(null)}
-                className="px-6 py-2 bg-[#C8862B] text-white text-xs font-semibold rounded-lg hover:brightness-105 transition"
+                className="px-6 py-2 bg-[#B4581A] text-white text-xs font-semibold rounded-lg hover:bg-[#9c4a14] transition"
               >
                 Close Lightbox
               </button>

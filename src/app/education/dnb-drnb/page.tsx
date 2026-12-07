@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/landing/HeroSection";
+import ExploreProgrammesWheel from "@/components/landing/ExploreProgrammesWheel";
 import PostgraduateEducationSection from "@/components/landing/PostgraduateEducationSection";
 import StatsBand from "@/components/landing/StatsBand";
 import AboutNbemsSection from "@/components/landing/AboutNbemsSection";
@@ -28,21 +29,13 @@ export default function EducationHubPage() {
       <Header />
 
       <main className="flex-grow">
-        {/* Breadcrumb banner */}
-        <div className="bg-[#EAF0F7] py-2.5 border-b border-gray-200 text-xs text-[#595959]">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2">
-            <span>Home</span>
-            <span>&rsaquo;</span>
-            <span>Education</span>
-            <span>&rsaquo;</span>
-            <span className="text-[#1F3864] font-semibold">DNB &amp; DrNB Programmes Hub</span>
-          </div>
-        </div>
-
         {/* 1. Hero Section */}
         <HeroSection />
 
-        {/* 2. Postgraduate Medical Education at BVH (§2) */}
+        {/* 2. Explore the Programmes (Hub & Spoke Wheel) */}
+        <ExploreProgrammesWheel />
+
+        {/* 3. Postgraduate Medical Education at BVH (§2) */}
         <PostgraduateEducationSection />
 
         {/* 3. Why Train at BVH (§3 - 3-Column Icon Grid) */}

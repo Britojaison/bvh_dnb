@@ -1,30 +1,70 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bvh-navy: #1F3864;
-  --color-bvh-blue: #2E75B6;
-  --color-bvh-light-tint: #EAF0F7;
-  --color-bvh-mid-tint: #D5E8F0;
-  --color-bvh-accent: #C8862B;
+  --color-bvh-navy: #2D4387;
+  --color-bvh-navy-dark: #22336a;
+  --color-bvh-blue: #3C84C1;
+  --color-bvh-cream: #F7F0E8;
+  --color-bvh-cool: #EAEDF5;
+  --color-bvh-mid: #D9DEEB;
+  --color-bvh-light-tint: #EAEDF5;
+  --color-bvh-mid-tint: #D9DEEB;
+  --color-bvh-accent: #E08538;
+  --color-bvh-cta: #B4581A;
+  --color-bvh-maroon: #8E201A;
+  --color-bvh-line: #dfe3ec;
   --color-bvh-body: #1A1A1A;
-  --color-bvh-muted: #595959;
+  --color-bvh-muted: #5A5A5A;
 
-  --font-serif: "PT Serif", "Lora", Georgia, serif;
+  --font-serif: "Lora", "PT Serif", Georgia, serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-padding-top: 120px;
+  scroll-behavior: smooth;
 }
 
 body {
   color: var(--color-bvh-body);
   font-family: var(--font-sans);
   font-size: 16px;
-  line-height: 1.5; /* 1.5 line-height per Developer Guide spec */
+  line-height: 1.6;
 }
 
-/* Headings scale and vertical rhythm per Developer Guide spec:
-   H1 ~32px, H2 ~24px, H3 ~19px
+/* Headings scale and vertical rhythm:
+   Lora headings in institutional navy (#2D4387)
 */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
+}
+
+/* Signature dual-tone section header rule (72px navy / 36px gold) */
+.bvh-rule {
+  display: block;
+  width: 108px;
+  height: 4px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #2D4387 0 66.6%, #E08538 66.6%);
+}
+
+/* Signature hero gold rule */
+.bvh-grule {
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: #E08538;
+}
+
+/* Gold-ringed circular icon badge */
+.bvh-ring {
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: 1.5px solid #E08538;
+  color: #2D4387;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Specific scale classes for exact compliance */

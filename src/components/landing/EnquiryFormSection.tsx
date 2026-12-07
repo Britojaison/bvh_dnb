@@ -14,7 +14,7 @@ export default function EnquiryFormSection() {
 
   return (
     <section id="enquiry-form" className="py-16 bg-white scroll-mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left 5 Cols: Contact Information */}
           <div className="lg:col-span-5 bg-[#1F3864] text-white p-8 rounded-2xl relative overflow-hidden shadow-lg">

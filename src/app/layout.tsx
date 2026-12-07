@@ -23,7 +23,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased font-sans text-[#1A1A1A] bg-white selection:bg-[#D5E8F0] selection:text-[#1F3864]">
+      <body className="antialiased font-sans text-[#1A1A1A] bg-white selection:bg-[#EAEDF5] selection:text-[#2D4387]">
         {/* Persistent left/side 'Programmes' menu listing all eight spokes on every page for quick lateral movement (commented out per user request; ready to re-enable anytime) */}
         {/* <LateralProgrammesMenu /> */}
         

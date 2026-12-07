@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown, HelpCircle } from "lucide-react";
+import { ChevronDown, MessageSquare } from "lucide-react";
 
 interface FaqItem {
   q: string;
@@ -35,45 +35,43 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="faq" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
-          <div className="mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight mb-2">
+          <div className="mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Frequently Asked Questions
             </h2>
-            <p className="text-sm text-[#595959]">
+            <span className="bvh-rule" />
+            <p className="text-sm text-[#5A5A5A] mt-3">
               Common queries from prospective residents regarding admissions, qualifications, stipends, and policies.
             </p>
           </div>
 
-          {/* Accordion Starter Set */}
-          <div className="space-y-3">
+          {/* Unified Accordion Card matching ss1 */}
+          <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden divide-y divide-[#dfe3ec]">
             {FAQS.map((faq, idx) => {
               const isOpen = openIndex === idx;
               return (
-                <div
-                  key={idx}
-                  className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm transition"
-                >
+                <div key={idx}>
                   <button
                     type="button"
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="w-full py-4 px-6 text-left flex items-center justify-between hover:bg-gray-50 transition"
+                    className="w-full py-3.5 px-5 sm:px-6 text-left flex items-center justify-between hover:bg-[#EAEDF5]/40 transition focus-visible:outline-2 focus-visible:outline-[#3C84C1]"
                   >
-                    <span className="font-serif font-bold text-base text-[#1F3864] pr-4 flex items-center gap-3">
-                      <HelpCircle className="w-4 h-4 text-[#2E75B6] flex-shrink-0" />
+                    <span className="font-sans font-semibold text-[15px] sm:text-base text-[#2D4387] pr-4 flex items-center gap-3.5">
+                      <MessageSquare className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
                       {faq.q}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 text-gray-500 flex-shrink-0 transition-transform duration-200 ${
-                        isOpen ? "rotate-180 text-[#2E75B6]" : ""
+                      className={`w-5 h-5 text-[#2D4387] flex-shrink-0 transition-transform duration-200 ${
+                        isOpen ? "rotate-180 text-[#3C84C1]" : ""
                       }`}
                     />
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-gray-800 leading-relaxed border-t border-gray-100 bg-gray-50/40">
+                    <div className="px-6 sm:px-14 pb-5 pt-4 text-sm sm:text-[15px] text-[#1A1A1A] leading-relaxed bg-[#EAEDF5]">
                       {faq.a}
                     </div>
                   )}

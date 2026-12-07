@@ -1,4 +1,4 @@
-import { CheckCircle2, ShieldCheck, AlertCircle, Coins, Award } from "lucide-react";
+import { GraduationCap, Layers, Award } from "lucide-react";
 
 const STIPEND_ROWS = [
   {
@@ -6,85 +6,99 @@ const STIPEND_ROWS = [
     year1: "Rs 35,000",
     year2: "Rs 37,000",
     year3: "Rs 39,000",
+    icon: GraduationCap,
   },
   {
     programme: "Post-diploma DNB (Broad)",
     year1: "Rs 37,000",
     year2: "Rs 39,000",
-    year3: "-",
+    year3: "not applicable",
+    icon: Layers,
   },
   {
     programme: "DrNB (Super-specialty)",
     year1: "Rs 41,000",
     year2: "Rs 43,000",
     year3: "Rs 45,000",
+    icon: Award,
   },
 ];
 
 export default function StipendSection() {
   return (
-    <section id="stipend" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="stipend" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
-          <div className="max-w-4xl mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight">
+          <div className="max-w-4xl mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Stipend
             </h2>
-            <p className="text-base sm:text-lg text-[#1A1A1A] mt-3 leading-relaxed">
+            <span className="bvh-rule" />
+            <p className="text-base sm:text-[17px] text-[#1A1A1A] mt-4 leading-relaxed">
               Payment of stipend to NBEMS trainees is compulsory. As per NBEMS policy, the hospital pays at least the prescribed national minimum, or the applicable State Government rate, whichever is higher. The trainee is paid for the entire duration of training, including eligible leave.
             </p>
           </div>
 
-          {/* Stipend Table Card */}
-          <div className="bg-white rounded-2xl border border-gray-300 shadow-sm overflow-hidden mb-8">
-            <div className="bg-[#1F3864] text-white py-3.5 px-6">
-              <h3 className="font-serif font-bold text-sm sm:text-base">
-                NBEMS national minimum stipend (per month)
-              </h3>
-            </div>
+          {/* Caption above table matching ss1 */}
+          <h3 className="font-serif font-semibold text-sm sm:text-base text-[#2D4387] mb-2.5">
+            NBEMS national minimum monthly stipend
+          </h3>
 
+          {/* Stipend Table matching ss1 */}
+          <div className="bg-white rounded-xl border border-[#dfe3ec] overflow-hidden mb-5">
             <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse min-w-[600px] text-xs sm:text-sm">
+              <table className="w-full text-left border-collapse min-w-[600px] text-sm sm:text-[15px]">
                 <thead>
-                  <tr className="bg-[#EAF0F7]/60 text-[#1F3864] font-serif font-bold border-b border-gray-200">
-                    <th className="py-3.5 px-6 border-r border-gray-200">Programme</th>
-                    <th className="py-3.5 px-6 border-r border-gray-200">Year 1</th>
-                    <th className="py-3.5 px-6 border-r border-gray-200">Year 2</th>
-                    <th className="py-3.5 px-6">Year 3</th>
+                  <tr className="bg-[#2D4387] text-white font-sans font-semibold">
+                    <th className="py-3.5 px-5">Programme</th>
+                    <th className="py-3.5 px-5 text-right">Year 1</th>
+                    <th className="py-3.5 px-5 text-right">Year 2</th>
+                    <th className="py-3.5 px-5 text-right">Year 3</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-gray-200 text-gray-900">
-                  {STIPEND_ROWS.map((row, idx) => (
-                    <tr key={idx} className="hover:bg-[#EAF0F7]/30 transition">
-                      <td className="py-4 px-6 font-semibold text-[#1F3864] border-r border-gray-200">
-                        {row.programme}
-                      </td>
-                      <td className="py-4 px-6 font-mono font-bold text-gray-800 border-r border-gray-200">
-                        {row.year1}
-                      </td>
-                      <td className="py-4 px-6 font-mono font-bold text-gray-800 border-r border-gray-200">
-                        {row.year2}
-                      </td>
-                      <td className="py-4 px-6 font-mono font-bold text-gray-800">
-                        {row.year3}
-                      </td>
-                    </tr>
-                  ))}
+                <tbody className="divide-y divide-[#dfe3ec] text-[#1A1A1A]">
+                  {STIPEND_ROWS.map((row, idx) => {
+                    const Icon = row.icon;
+                    const isNa = row.year3 === "not applicable";
+                    return (
+                      <tr key={idx} className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
+                        <td className="py-3.5 px-5 font-semibold text-[#2D4387]">
+                          <div className="flex items-center gap-3">
+                            <span className="bvh-ring w-9 h-9 flex-shrink-0">
+                              <Icon className="w-4 h-4 text-[#2D4387]" />
+                            </span>
+                            <span>{row.programme}</span>
+                          </div>
+                        </td>
+                        <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A] whitespace-nowrap">
+                          {row.year1}
+                        </td>
+                        <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A] whitespace-nowrap">
+                          {row.year2}
+                        </td>
+                        <td
+                          className={`py-3.5 px-5 text-right whitespace-nowrap ${
+                            isNa ? "text-[#5A5A5A] font-normal text-sm" : "font-bold text-[#1A1A1A]"
+                          }`}
+                        >
+                          {row.year3}
+                        </td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
           </div>
 
-          {/* BVH Stipend Policy Callout Card */}
-          <div className="p-6 bg-white border border-[#D2DCE8] rounded-xl shadow-sm">
-            <h4 className="font-serif font-bold text-base text-[#1F3864] mb-2">
-              BVH stipend policy:
-            </h4>
-            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed font-normal">
-              [ <em>State whether BVH pays the NBEMS minimum, the Maharashtra State rate, or above - and any additional allowances. If BVH pays above the minimum, this should be highlighted prominently as a key advantage.</em> ]
-            </p>
-          </div>
+          {/* BVH Stipend Policy inline italic note matching ss1 */}
+          <p className="text-sm sm:text-[15px] text-[#5A5A5A] italic leading-relaxed max-w-5xl">
+            <span className="not-italic text-[#1A1A1A]">BVH stipend policy: </span>
+            <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
+              [ State whether BVH pays the NBEMS minimum, the Maharashtra State rate, or above - and any additional allowances. If BVH pays above the minimum, this should be highlighted prominently as a key advantage. ]
+            </span>
+          </p>
         </div>
       </div>
     </section>

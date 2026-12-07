@@ -13,14 +13,12 @@ import {
   BookOpen,
   Shield,
   Sparkles,
-  Phone,
-  Mail
 } from "lucide-react";
 
 interface AccordionItem {
   id: string;
   title: string;
-  icon: any;
+  icon: React.ComponentType<{ className?: string }>;
   content: React.ReactNode;
 }
 
@@ -37,14 +35,14 @@ export default function ComplianceAccordion() {
           <p>
             A constituted institutional Grievance Redressal Committee receives and resolves resident grievances in a time-bound, confidential and impartial manner.
           </p>
-          <div className="p-3.5 bg-[#EAF0F7] rounded-xl text-[#1F3864] font-medium border border-[#D5E8F0]">
+          <div className="p-3.5 bg-[#EAEDF5] rounded-xl text-[#2D4387] font-medium border border-[#dfe3ec]">
             Clear escalation: department/mentor level &rarr; Academic Cell / DNB Coordinator &rarr; Grievance Redressal Committee &rarr; institutional leadership, with recourse to NBEMS where applicable.
           </div>
-          <p className="text-[#595959]">
-            Committee composition and contact: <span className="italic font-mono text-xs">[ names, designations, email, phone - placeholders ].</span>
+          <p className="text-[#5A5A5A]">
+            Committee composition and contact: <span className="italic font-mono text-xs text-[#8E201A]">[ names, designations, email, phone - placeholders ].</span>
           </p>
-          <p className="text-[#595959]">
-            How to raise a grievance: <span className="italic font-mono text-xs">[ describe the submission channel - email / form / register - placeholder ].</span>
+          <p className="text-[#5A5A5A]">
+            How to raise a grievance: <span className="italic font-mono text-xs text-[#8E201A]">[ describe the submission channel - email / form / register - placeholder ].</span>
           </p>
         </div>
       ),
@@ -69,8 +67,8 @@ export default function ComplianceAccordion() {
               1800-180-5522 | helpline@antiragging.in
             </div>
           </div>
-          <p className="text-[#595959]">
-            Institutional anti-ragging contact: <span className="italic font-mono text-xs">[ name, designation, phone, email - placeholder ].</span>
+          <p className="text-[#5A5A5A]">
+            Institutional anti-ragging contact: <span className="italic font-mono text-xs text-[#8E201A]">[ name, designation, phone, email - placeholder ].</span>
           </p>
         </div>
       ),
@@ -87,8 +85,8 @@ export default function ComplianceAccordion() {
           <p>
             Complaints are handled confidentially, fairly and within statutory timelines.
           </p>
-          <p className="text-[#595959]">
-            ICC Presiding Officer and members, and contact details: <span className="italic font-mono text-xs">[ placeholders ].</span>
+          <p className="text-[#5A5A5A]">
+            ICC Presiding Officer and members, and contact details: <span className="italic font-mono text-xs text-[#8E201A]">[ placeholders ].</span>
           </p>
         </div>
       ),
@@ -105,8 +103,8 @@ export default function ComplianceAccordion() {
           <p>
             Orientation on medical ethics, patient rights, confidentiality and documentation forms part of the academic programme.
           </p>
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Link to / summarise BVH's resident code of conduct - placeholder. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Link to / summarise BVH&apos;s resident code of conduct - placeholder. ]</span>
           </p>
         </div>
       ),
@@ -123,8 +121,8 @@ export default function ComplianceAccordion() {
           <p>
             Leave availed in excess of the prescribed limit extends the training period correspondingly and may affect eligibility for the Final Examination.
           </p>
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Add BVH-specific leave details - casual/academic/maternity leave, application process - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Add BVH-specific leave details - casual/academic/maternity leave, application process - placeholders. ]</span>
           </p>
         </div>
       ),
@@ -138,8 +136,8 @@ export default function ComplianceAccordion() {
           <p>
             Duty rosters are structured to balance rigorous clinical exposure with resident well-being and safe patient care.
           </p>
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ State BVH's duty-hour framework, on-call and rest provisions - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ State BVH&apos;s duty-hour framework, on-call and rest provisions - placeholders. ]</span>
           </p>
         </div>
       ),
@@ -150,10 +148,10 @@ export default function ComplianceAccordion() {
       icon: Home,
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Hostel availability, single/shared rooms, capacity, on-/off-campus, duty rooms, mess/canteen, and whether accommodation is free or charged (charges, if any, are capped per NBEMS) - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Hostel availability, single/shared rooms, capacity, on-/off-campus, duty rooms, mess/canteen, and whether accommodation is free or charged (charges, if any, are capped per NBEMS) - placeholders. ]</span>
           </p>
-          <p className="text-xs text-[#2E75B6]">
+          <p className="text-xs text-[#3C84C1]">
             <em>[[ Note: Real hostel, duty-room, mess and campus photographs will be updated from the scheduled shoot. ]]</em>
           </p>
         </div>
@@ -171,8 +169,8 @@ export default function ComplianceAccordion() {
           <p>
             Computing, internet and access to evidence-based resources for academics and research.
           </p>
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Add library hours, seating, digital-library details - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Add library hours, seating, digital-library details - placeholders. ]</span>
           </p>
         </div>
       ),
@@ -183,8 +181,8 @@ export default function ComplianceAccordion() {
       icon: Shield,
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Resident health cover / medical benefits, occupational-safety provisions, immunisation, and any insurance - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Resident health cover / medical benefits, occupational-safety provisions, immunisation, and any insurance - placeholders. ]</span>
           </p>
         </div>
       ),
@@ -198,8 +196,8 @@ export default function ComplianceAccordion() {
           <p>
             Each resident is assigned a faculty guide/mentor who oversees academic progress and logbook review.
           </p>
-          <p className="text-[#595959]">
-            <span className="italic font-mono text-xs">[ Add details of academic counselling, wellness/psychological support, and pastoral/spiritual-care support available to residents - placeholders. ]</span>
+          <p className="text-[#5A5A5A]">
+            <span className="italic font-mono text-xs text-[#8E201A]">[ Add details of academic counselling, wellness/psychological support, and pastoral/spiritual-care support available to residents - placeholders. ]</span>
           </p>
         </div>
       ),
@@ -207,50 +205,48 @@ export default function ComplianceAccordion() {
   ];
 
   return (
-    <section id="compliance" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="compliance" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
           <div className="mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight mb-3">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Compliance, Resident Welfare &amp; Support
             </h2>
+            <span className="bvh-rule" />
             <p className="text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
               BVH is committed to a safe, fair and supportive training environment that fully complies with NBEMS, NMC and statutory requirements. The mechanisms below protect and support every trainee.
             </p>
           </div>
 
-          {/* All 10 Accordion Items (14.1 to 14.10) */}
-          <div className="space-y-3">
+          {/* All 10 Accordion Items (14.1 to 14.10) in one unified card matching ss1 */}
+          <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden divide-y divide-[#dfe3ec]">
             {items.map((item) => {
               const Icon = item.icon;
               const isOpen = openItem === item.id;
               return (
-                <div
-                  key={item.id}
-                  className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm transition"
-                >
+                <div key={item.id}>
                   <button
                     type="button"
                     onClick={() => setOpenItem(isOpen ? null : item.id)}
-                    className="w-full py-4 px-6 text-left flex items-center justify-between hover:bg-gray-50 transition"
+                    className="w-full py-3.5 px-5 sm:px-6 text-left flex items-center justify-between hover:bg-[#EAEDF5]/40 transition focus-visible:outline-2 focus-visible:outline-[#3C84C1]"
                   >
                     <div className="flex items-center gap-3.5">
-                      <div className="w-8 h-8 rounded-lg bg-[#EAF0F7] text-[#1F3864] flex items-center justify-center flex-shrink-0">
-                        <Icon className="w-4 h-4 text-[#2E75B6]" />
+                      <div className="bvh-ring w-9 h-9 flex-shrink-0">
+                        <Icon className="w-4 h-4 text-[#2D4387]" />
                       </div>
-                      <span className="font-serif font-bold text-base text-[#1F3864]">
+                      <span className="font-sans font-semibold text-[15px] sm:text-base text-[#2D4387]">
                         {item.title}
                       </span>
                     </div>
                     <ChevronDown
-                      className={`w-5 h-5 text-gray-500 transition-transform duration-200 ${
-                        isOpen ? "rotate-180 text-[#2E75B6]" : ""
+                      className={`w-5 h-5 text-[#2D4387] transition-transform duration-200 ${
+                        isOpen ? "rotate-180 text-[#3C84C1]" : ""
                       }`}
                     />
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-6 pt-2 border-t border-gray-100 bg-gray-50/40">
+                    <div className="px-6 sm:px-16 pb-5 pt-4 bg-[#EAEDF5]">
                       {item.content}
                     </div>
                   )}

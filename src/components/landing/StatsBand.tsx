@@ -8,15 +8,15 @@ import {
   Baby,
   Bed,
   GraduationCap,
-  Sparkles,
   Layers,
   Users,
   Building2,
-  Calendar
+  Calendar,
+  Search
 } from "lucide-react";
 
 interface SpecStatItem {
-  icon: any;
+  icon: React.ComponentType<{ className?: string }>;
   value: number | null;
   suffix: string;
   displayText?: string;
@@ -100,49 +100,45 @@ export default function StatsBand() {
     <section
       id="stats-band"
       ref={bandRef}
-      className="py-16 sm:py-20 bg-white relative overflow-hidden scroll-mt-20 border-b border-gray-200"
+      className="py-16 sm:py-20 bg-[#F7F0E8] relative overflow-hidden scroll-mt-20 border-b border-[#dfe3ec]"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="w-full px-6 sm:px-10 lg:px-12 relative z-10">
         <div>
           {/* Section Heading */}
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight">
+          <div className="max-w-4xl mb-10">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Clinical Stats &amp; Infrastructure
             </h2>
+            <span className="bvh-rule" />
           </div>
 
-          {/* 
-            5.1 Stats Band (Icon Counters)
-            - Layout: 6 circular icon counters in 1 row (desktop `lg:grid-cols-6`); 2-per-row grid (mobile `grid-cols-2`)
-            - Each item: Icon + bold number + short label
-            - Count-up animation on scroll into view
-          */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 sm:gap-8 mb-14 items-start justify-items-center">
+          {/* 5.1 Stats Band (Cool tint rounded strip with hairline dividers like HUB-STA-01) */}
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 bg-[#EAEDF5] rounded-2xl py-6 px-3 sm:py-7 sm:px-4 mb-4 border border-[#dfe3ec] gap-y-6">
             {SPEC_STATS.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={idx}
-                  className="flex flex-col items-center text-center group w-full max-w-[160px]"
+                  className={`flex flex-col items-center text-center group px-3 ${
+                    idx > 0 ? "lg:border-l lg:border-[#d3d9e8]" : ""
+                  }`}
                 >
-                  {/* Circular / Oval Counter: Light tint fill with deep navy border */}
-                  <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#EAF0F7] border-2 border-[#1F3864] flex flex-col items-center justify-center p-2 shadow-sm transition-all duration-300 group-hover:scale-105 group-hover:border-[#2E75B6] group-hover:shadow-md">
-                    <Icon className="w-4 h-4 sm:w-5 sm:h-5 text-[#2E75B6] mb-1 opacity-80 group-hover:text-[#C8862B] group-hover:opacity-100 transition-colors" />
-                    <span className="font-serif font-bold text-lg sm:text-xl text-[#1F3864] tracking-tight">
-                      {item.value !== null ? (
-                        isVisible ? (
-                          <AnimatedCounter end={item.value} suffix={item.suffix} />
-                        ) : (
-                          `0${item.suffix}`
-                        )
-                      ) : (
-                        item.displayText
-                      )}
-                    </span>
+                  {/* Gold-ringed circle icon */}
+                  <div className="w-13 h-13 bvh-ring mb-2.5 transition-transform duration-300 group-hover:scale-105">
+                    <Icon className="w-5 h-5 text-[#2D4387]" />
                   </div>
-
-                  {/* Short Label */}
-                  <span className="mt-3 text-xs sm:text-sm font-semibold text-gray-700 leading-snug">
+                  <span className="font-sans font-bold text-2xl sm:text-[28px] text-[#2D4387] tracking-tight leading-none">
+                    {item.value !== null ? (
+                      isVisible ? (
+                        <AnimatedCounter end={item.value} suffix={item.suffix} />
+                      ) : (
+                        `0${item.suffix}`
+                      )
+                    ) : (
+                      item.displayText
+                    )}
+                  </span>
+                  <span className="mt-1.5 text-xs sm:text-[13px] font-medium text-[#5A5A5A] leading-snug max-w-[16ch]">
                     {item.label}
                   </span>
                 </div>
@@ -150,35 +146,21 @@ export default function StatsBand() {
             })}
           </div>
 
-          {/* Bottom Card: Supplementary Figures to be supplied by BVH */}
-          <div className="bg-[#EAF0F7]/40 rounded-2xl p-6 sm:p-8 border border-[#D5E8F0]">
-            <div className="mb-6 pb-3 border-b border-gray-200">
-              <h3 className="font-serif font-bold text-sm text-[#1F3864] uppercase tracking-wider">
-                Figures to be supplied by BVH
-              </h3>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-3.5">
-              {BVH_SUPPLIED_PLACEHOLDERS.map((pl, idx) => {
-                const Icon = pl.icon;
-                return (
-                  <div
-                    key={idx}
-                    className="p-3.5 bg-white rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between min-h-[110px] hover:border-[#2E75B6]/50 transition"
-                  >
-                    <div className="flex items-start gap-2 text-[#1F3864] mb-3">
-                      <Icon className="w-4 h-4 text-[#C8862B] flex-shrink-0 mt-0.5" />
-                      <span className="text-xs font-semibold text-[#1C2D4A] leading-snug line-clamp-2">
-                        {pl.label}
-                      </span>
-                    </div>
-                    <div className="w-full">
-                      <span className="block font-mono text-[11px] text-[#2E75B6] bg-[#EAF0F7] py-1.5 px-2 rounded-md text-center font-semibold whitespace-nowrap overflow-hidden text-ellipsis">
-                        {pl.placeholder}
-                      </span>
-                    </div>
-                  </div>
-                );
-              })}
+          {/* Bottom Strip: Supplementary Figures to be supplied by BVH (compact dashed strip matching ss1) */}
+          <div className="bg-[#fffaf4] rounded-xl px-5 py-3.5 border border-dashed border-[#cfc3b5] flex items-start gap-3">
+            <Search className="w-4 h-4 text-[#5A5A5A] flex-shrink-0 mt-1" />
+            <div className="text-xs sm:text-sm text-[#5A5A5A] leading-relaxed flex flex-wrap items-center gap-x-3 gap-y-1.5">
+              <span className="font-semibold text-[#2D4387] uppercase tracking-wider text-xs">
+                Figures to be supplied by BVH:
+              </span>
+              {BVH_SUPPLIED_PLACEHOLDERS.map((pl, idx) => (
+                <span key={idx} className="inline-flex items-center gap-1.5">
+                  <span className="font-medium text-[#1A1A1A]">{pl.label}:</span>
+                  <span className="font-mono text-xs text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-semibold">
+                    {pl.placeholder}
+                  </span>
+                </span>
+              ))}
             </div>
           </div>
         </div>

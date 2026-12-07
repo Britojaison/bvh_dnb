@@ -29,7 +29,7 @@ const WHY_POINTS: WhyItem[] = [
     line: (
       <span>
         High clinical volumes that translate into rich hands-on exposure for every trainee.{" "}
-        <a href="#stats-band" className="text-[#2E75B6] font-semibold underline hover:text-[#1F3864]">
+        <a href="#stats-band" className="text-[#3C84C1] font-semibold underline hover:text-[#2D4387]">
           View clinical stats &darr;
         </a>
       </span>
@@ -64,33 +64,38 @@ const WHY_POINTS: WhyItem[] = [
 
 export default function WhyTrainSection() {
   return (
-    <section id="why-train" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="why-train" className="py-16 sm:py-20 bg-white scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Header */}
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight">
+          <div className="max-w-4xl mb-10">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Why Train at BVH
             </h2>
+            <span className="bvh-rule" />
           </div>
 
-          {/* Grid of Icon Cards: Heading + 1 Line (Instruction Spec §3 & §5.3) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {/* Grid of Icon Cards: Gold-ringed circular icons on warm cream surface */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
             {WHY_POINTS.map((pt, idx) => {
               const Icon = pt.icon;
               return (
                 <div
                   key={idx}
-                  className="p-6 bg-[#EAF0F7]/50 rounded-xl border border-gray-200/90 hover:bg-[#EAF0F7] hover:border-[#2E75B6]/50 transition group flex flex-col justify-start shadow-sm"
+                  className={`p-6 sm:p-7 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] hover:bg-[#EAEDF5] transition group flex items-start gap-5 ${
+                    idx === WHY_POINTS.length - 1 && WHY_POINTS.length % 3 === 1 ? "lg:col-start-2" : ""
+                  }`}
                 >
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#2E75B6] flex items-center justify-center mb-4 shadow-sm border border-[#D5E8F0] group-hover:bg-[#1F3864] group-hover:text-white transition">
+                  <div className="w-14 h-14 bvh-ring flex-shrink-0 group-hover:bg-[#2D4387] group-hover:text-white group-hover:border-[#2D4387] transition">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="font-serif font-bold text-lg text-[#1F3864] mb-2 leading-snug">
-                    {pt.heading}
-                  </h3>
-                  <div className="text-xs sm:text-[13px] leading-relaxed text-[#1A1A1A]">
-                    {pt.line}
+                  <div className="max-w-[38ch]">
+                    <h3 className="font-serif font-semibold text-lg text-[#2D4387] mb-2 leading-snug">
+                      {pt.heading}
+                    </h3>
+                    <div className="text-[15px] sm:text-base leading-[1.65] text-[#333333]">
+                      {pt.line}
+                    </div>
                   </div>
                 </div>
               );
@@ -98,23 +103,23 @@ export default function WhyTrainSection() {
           </div>
 
           {/* Numeric Claims to Confirm (Spec §3) */}
-          <div className="mt-12 p-6 bg-white rounded-xl border border-[#D2DCE8] shadow-sm">
-            <h4 className="font-serif font-bold text-base text-[#1F3864] mb-3 flex items-center gap-2">
-              <Building className="w-5 h-5 text-[#1F3864]" />
+          <div className="mt-10 p-6 bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec]">
+            <h4 className="font-serif font-semibold text-base text-[#2D4387] mb-3 flex items-center gap-2">
+              <Building className="w-5 h-5 text-[#E08538]" />
               Numeric Claims
             </h4>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-gray-100 text-xs text-[#595959]">
-              <div className="flex items-center gap-2.5 p-3 rounded-lg bg-[#EAF0F7]/40 border border-[#D2DCE8]/60">
-                <Bed className="w-4 h-4 text-[#1F3864] flex-shrink-0" />
-                <span><strong className="text-[#1F3864]">Hospital Beds:</strong> [ Total beds - to be confirmed by BVH ]</span>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-[#d3d9e8] text-xs text-[#5A5A5A]">
+              <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
+                <Bed className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
+                <span><strong className="text-[#2D4387]">Hospital Beds:</strong> [ Total beds - to be confirmed by BVH ]</span>
               </div>
-              <div className="flex items-center gap-2.5 p-3 rounded-lg bg-[#EAF0F7]/40 border border-[#D2DCE8]/60">
-                <Award className="w-4 h-4 text-[#1F3864] flex-shrink-0" />
-                <span><strong className="text-[#1F3864]">Accredited Specialties:</strong> [ 8 DNB/DrNB/DRD Spokes ]</span>
+              <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
+                <Award className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
+                <span><strong className="text-[#2D4387]">Accredited Specialties:</strong> [ 8 DNB/DrNB/DRD Spokes ]</span>
               </div>
-              <div className="flex items-center gap-2.5 p-3 rounded-lg bg-[#EAF0F7]/40 border border-[#D2DCE8]/60">
-                <GraduationCap className="w-4 h-4 text-[#1F3864] flex-shrink-0" />
-                <span><strong className="text-[#1F3864]">Teaching Experience:</strong> [ Years of PG Teaching - to be supplied ]</span>
+              <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
+                <GraduationCap className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
+                <span><strong className="text-[#2D4387]">Teaching Experience:</strong> [ Years of PG Teaching - to be supplied ]</span>
               </div>
             </div>
           </div>

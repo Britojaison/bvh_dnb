@@ -1,100 +1,123 @@
-import { CheckCircle2, GraduationCap, Award, FileText, AlertCircle } from "lucide-react";
+"use client";
+
+import { useState, useRef } from "react";
+
+const ELIGIBILITY_TABS = [
+  {
+    id: "broad-specialty",
+    label: "Broad-specialty DNB and Diploma (Post-MBBS)",
+    points: [
+      "MBBS degree recognised under the NMC Act, 2019 / the erstwhile Indian Medical Council Act, 1956.",
+      "Valid permanent or provisional registration with the NMC / State Medical Council.",
+      "Completion of the compulsory rotating internship.",
+      "A qualifying rank in NEET-PG for the relevant admission session.",
+    ],
+  },
+  {
+    id: "super-specialty",
+    label: "Super-specialty DrNB (Urology, Cardiology)",
+    points: [
+      "A recognised postgraduate qualification (MD / MS / DNB) in the prescribed feeder specialty, with permanent MBBS registration.",
+      "A qualifying rank in NEET-SS for the relevant admission session.",
+    ],
+  },
+  {
+    id: "post-diploma",
+    label: "Post-diploma DNB (where offered)",
+    points: [
+      "A recognised diploma in the relevant specialty, with valid registration.",
+      "A qualifying rank in DNB-PDCET for the relevant admission session.",
+    ],
+  },
+];
 
 export default function EligibilitySection() {
+  const [activeTab, setActiveTab] = useState(0);
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  const handleKeyDown = (e: React.KeyboardEvent, idx: number) => {
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      const next = (idx + 1) % ELIGIBILITY_TABS.length;
+      setActiveTab(next);
+      tabRefs.current[next]?.focus();
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      const prev = (idx - 1 + ELIGIBILITY_TABS.length) % ELIGIBILITY_TABS.length;
+      setActiveTab(prev);
+      tabRefs.current[prev]?.focus();
+    }
+  };
+
+  const current = ELIGIBILITY_TABS[activeTab];
+
   return (
-    <section id="eligibility" className="py-16 sm:py-20 bg-[#EAF0F7]/50 scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="eligibility" className="py-16 sm:py-20 bg-white scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading */}
-          <div className="max-w-3xl mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight">
+          <div className="max-w-3xl mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Eligibility
             </h2>
+            <span className="bvh-rule" />
           </div>
 
-          {/* 3 Eligibility Category Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {/* Card 1: Broad-specialty DNB & Diploma (Post-MBBS) */}
-            <div className="bg-white p-6 sm:p-7 rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-              <div>
-                <div className="mb-4">
-                  <h3 className="font-serif font-bold text-lg text-[#1F3864]">
-                    Broad-specialty DNB and Diploma (Post-MBBS)
-                  </h3>
-                </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-[#1A1A1A]">
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#2E75B6] flex-shrink-0 mt-0.5" />
-                    <span>MBBS degree recognised under the NMC Act, 2019 / the erstwhile Indian Medical Council Act, 1956.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#2E75B6] flex-shrink-0 mt-0.5" />
-                    <span>Valid permanent or provisional registration with the NMC / State Medical Council.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#2E75B6] flex-shrink-0 mt-0.5" />
-                    <span>Completion of the compulsory rotating internship.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#2E75B6] flex-shrink-0 mt-0.5" />
-                    <span>A qualifying rank in NEET-PG for the relevant admission session.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Card 2: Super-specialty DrNB (Urology, Cardiology) */}
-            <div className="bg-white p-6 sm:p-7 rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-              <div>
-                <div className="mb-4">
-                  <h3 className="font-serif font-bold text-lg text-[#1F3864]">
-                    Super-specialty DrNB (Urology, Cardiology)
-                  </h3>
-                </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-[#1A1A1A]">
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-purple-700 flex-shrink-0 mt-0.5" />
-                    <span>A recognised postgraduate qualification (MD / MS / DNB) in the prescribed feeder specialty, with permanent MBBS registration.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-purple-700 flex-shrink-0 mt-0.5" />
-                    <span>A qualifying rank in NEET-SS for the relevant admission session.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Card 3: Post-diploma DNB (where offered) */}
-            <div className="bg-white p-6 sm:p-7 rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-              <div>
-                <div className="mb-4">
-                  <h3 className="font-serif font-bold text-lg text-[#1F3864]">
-                    Post-diploma DNB (where offered)
-                  </h3>
-                </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-[#1A1A1A]">
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
-                    <span>A recognised diploma in the relevant specialty, with valid registration.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
-                    <span>A qualifying rank in DNB-PDCET for the relevant admission session.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
+          {/* 3-Tab Eligibility Selector matching ss1 */}
+          <div
+            role="tablist"
+            aria-label="Eligibility categories"
+            className="flex flex-wrap gap-2 sm:gap-4 border-b-2 border-[#dfe3ec] mb-6"
+          >
+            {ELIGIBILITY_TABS.map((tab, idx) => {
+              const isSelected = activeTab === idx;
+              return (
+                <button
+                  key={tab.id}
+                  ref={(el) => {
+                    tabRefs.current[idx] = el;
+                  }}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  aria-controls={`eligibility-panel-${tab.id}`}
+                  id={`eligibility-tab-${tab.id}`}
+                  tabIndex={isSelected ? 0 : -1}
+                  onClick={() => setActiveTab(idx)}
+                  onKeyDown={(e) => handleKeyDown(e, idx)}
+                  className={`py-3 px-3 sm:px-4 text-sm sm:text-[15px] font-semibold border-b-[3px] -mb-[2px] transition cursor-pointer ${
+                    isSelected
+                      ? "text-[#2D4387] border-[#E08538]"
+                      : "text-[#5A5A5A] border-transparent hover:text-[#2D4387]"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
           </div>
 
-          {/* Exact Note from the document */}
-          <div className="p-5 bg-white border border-[#D5E8F0] rounded-xl flex items-start gap-3 shadow-sm">
-            <AlertCircle className="w-5 h-5 text-[#C8862B] flex-shrink-0 mt-0.5" />
-            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">
-              <em>
-                <strong>Note:</strong> Candidates already pursuing a DrNB/DM/MCh are not eligible to take up another super-specialty seat for the duration of the course already joined. Age and other criteria are as per the prevailing NBEMS bulletin. [ Confirm any institute-specific eligibility notes. ]
-              </em>
-            </p>
+          {/* Active Tab Panel Bullet List */}
+          <div
+            role="tabpanel"
+            id={`eligibility-panel-${current.id}`}
+            aria-labelledby={`eligibility-tab-${current.id}`}
+            className="mb-6"
+          >
+            <ul className="list-disc pl-5 space-y-2.5 text-base sm:text-[17px] text-[#1A1A1A] leading-relaxed">
+              {current.points.map((pt, i) => (
+                <li key={i}>{pt}</li>
+              ))}
+            </ul>
           </div>
+
+          {/* Exact Note from the document below the bullets */}
+          <p className="text-sm sm:text-base text-[#5A5A5A] italic leading-relaxed max-w-5xl">
+            Note: Candidates already pursuing a DrNB/DM/MCh are not eligible to take up another super-specialty seat for the duration of the course already joined. Age and other criteria are as per the prevailing NBEMS bulletin.{" "}
+            <span className="not-italic text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
+              [ Confirm any institute-specific eligibility notes. ]
+            </span>
+          </p>
         </div>
       </div>
     </section>

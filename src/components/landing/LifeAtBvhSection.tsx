@@ -1,83 +1,60 @@
 import Image from "next/image";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
-import { Heart, Sparkles, Users, Coffee } from "lucide-react";
+
+const PHOTO_STRIP = [
+  { title: "Hostel room" },
+  { title: "Duty room" },
+  { title: "Canteen" },
+  { title: "Library reading area" },
+  { title: "Auditorium in session" },
+];
 
 export default function LifeAtBvhSection() {
   return (
-    <section id="life-at-bvh" className="py-16 sm:py-20 bg-white scroll-mt-20 border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="life-at-bvh" className="py-16 sm:py-20 bg-white scroll-mt-20 border-b border-[#dfe3ec]">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div>
           {/* Section Heading & Compact Preamble */}
-          <div className="max-w-3xl mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F3864] tracking-tight mb-4">
+          <div className="max-w-4xl mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Life at BVH
             </h2>
-            <p className="text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
+            <span className="bvh-rule" />
+            <p className="text-base sm:text-[17px] text-[#1A1A1A] mt-4 leading-relaxed mb-4">
               Beyond clinical training, BVH offers a supportive, values-driven community. Alongside modern, evidence-based medicine, the institute is known for its compassionate, patient-centred ethos and an integrative approach to care - an environment many residents find uniquely grounding.
             </p>
+            <ul className="list-disc pl-5 text-sm">
+              <li>
+                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
+                  [ Add 2-3 short lines on campus life, community/outreach involvement, and the institute&apos;s culture - placeholders. ]
+                </span>
+              </li>
+            </ul>
           </div>
 
-          {/* Compact Photo & Culture Highlights */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {/* Photo Card 1: Campus Life */}
-            <div className="bg-white rounded-2xl overflow-hidden border border-[#D2DCE8] shadow-sm flex flex-col justify-between group">
-              <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
+          {/* 5-Photo Horizontal Strip matching ss1 */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            {PHOTO_STRIP.map((item, idx) => (
+              <div
+                key={idx}
+                className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#dfe3ec] bg-[#EAEDF5] group"
+              >
                 <Image
                   src={PLACEHOLDER_IMAGE}
-                  alt="Campus Life at Bhaktivedanta Hospital"
+                  alt={`${item.title} - Bhaktivedanta Hospital`}
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="object-cover opacity-35 group-hover:scale-105 transition-transform duration-300"
                 />
+                <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4 bg-[#EAEDF5]/55">
+                  <strong className="text-sm font-semibold text-[#2D4387] mb-1">
+                    {item.title}
+                  </strong>
+                  <span className="text-[11px] sm:text-xs text-[#5A5A5A] leading-snug">
+                    Photograph supplied by Bhaktivedanta Hospital &amp; Research Institute
+                  </span>
+                </div>
               </div>
-              <div className="p-5">
-                <h3 className="font-serif font-bold text-base text-[#1F3864] mb-1.5">
-                  Campus Living &amp; Camaraderie
-                </h3>
-                <p className="text-xs text-[#595959] leading-relaxed">
-                  [ <em>Add 1 line on hostel life, shared resident spaces, and campus community - placeholder.</em> ]
-                </p>
-              </div>
-            </div>
-
-            {/* Photo Card 2: Community Outreach */}
-            <div className="bg-white rounded-2xl overflow-hidden border border-[#D2DCE8] shadow-sm flex flex-col justify-between group">
-              <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Community Outreach and Rural Medical Camps"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-              <div className="p-5">
-                <h3 className="font-serif font-bold text-base text-[#1F3864] mb-1.5">
-                  Community &amp; Outreach Camps
-                </h3>
-                <p className="text-xs text-[#595959] leading-relaxed">
-                  [ <em>Add 1 line on community health camps, rural outreach, and service initiatives - placeholder.</em> ]
-                </p>
-              </div>
-            </div>
-
-            {/* Photo Card 3: Values & Culture */}
-            <div className="bg-white rounded-2xl overflow-hidden border border-[#D2DCE8] shadow-sm flex flex-col justify-between group">
-              <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Values-Driven Spiritual & Holistic Care"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-              <div className="p-5">
-                <h3 className="font-serif font-bold text-base text-[#1F3864] mb-1.5">
-                  Values &amp; Holistic Culture
-                </h3>
-                <p className="text-xs text-[#595959] leading-relaxed">
-                  [ <em>Add 1 line on spiritual grounding, mindfulness, and the institute&apos;s compassionate culture - placeholder.</em> ]
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>

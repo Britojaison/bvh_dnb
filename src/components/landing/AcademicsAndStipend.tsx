@@ -3,7 +3,7 @@ import { BookOpen, Award, FileSpreadsheet, Scale, CheckCircle2 } from "lucide-re
 export default function AcademicsAndStipend() {
   return (
     <section id="academics" className="py-16 bg-white scroll-mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <span className="text-xs font-bold uppercase tracking-wider text-[#2E75B6]">
             Academic Rigour &amp; Resident Welfare
