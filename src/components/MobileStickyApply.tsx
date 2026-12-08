@@ -2,8 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { ChevronRight } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 export default function MobileStickyApply() {
+  const pathname = usePathname();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -20,7 +22,7 @@ export default function MobileStickyApply() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  if (!visible) return null;
+  if (!visible || pathname === "/education/dnb-drnb/nbems-mandatory-disclosures") return null;
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-40 p-3 bg-white/95 backdrop-blur-md border-t border-[#dfe3ec] shadow-2xl md:hidden transition-all duration-300">

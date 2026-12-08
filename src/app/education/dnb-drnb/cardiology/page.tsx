@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { PLACEHOLDER_IMAGE } from '@/lib/constants';
 import Image from 'next/image';
 import Header from '@/components/Header';
+import SpecialtyPageHero from "@/components/SpecialtyPageHero";
+import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
 import Footer from '@/components/Footer';
 
 import {
@@ -86,6 +88,12 @@ const facultyList: FacultyMember[] = [
 
 export default function CardiologyPage() {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
+  const [formSubmitted, setFormSubmitted] = useState(false);
+
+  const handleFormSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setFormSubmitted(true);
+  };
 
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
@@ -94,55 +102,11 @@ export default function CardiologyPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
-
       <main className="flex-grow">
-        {/* Breadcrumb banner */}
-        <div className="bg-[#EAEDF5] py-2.5 border-b border-[#dfe3ec] text-xs text-[#5A5A5A]">
-          <div className="w-full px-6 sm:px-10 lg:px-12 flex items-center space-x-2">
-            <Link href="/education/dnb-drnb" className="hover:text-[#2D4387]">Home</Link>
-            <span>&rsaquo;</span>
-            <Link href="/education/dnb-drnb" className="hover:text-[#2D4387]">DNB &amp; DrNB Programmes</Link>
-            <span>&rsaquo;</span>
-            <span className="text-[#2D4387] font-semibold">DrNB Cardiology</span>
-          </div>
-        </div>
+        <SpecialtyPageHero title={"DrNB Cardiology"} description={"Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998."} />
 
-        {/* SECTION 1: Department Banner */}
-        <section className="relative w-full text-white overflow-hidden py-36 sm:py-48 lg:py-60 min-h-[580px] lg:min-h-[680px] flex items-center border-b-4 border-[#E08538]">
-          {/* Full-width background photograph */}
-          <div className="absolute inset-0 z-0">
-            <Image
-              src={PLACEHOLDER_IMAGE}
-              alt="Siemens Artis Zee Cardiac Cath-Lab at BVH"
-              fill
-              priority
-              sizes="100vw"
-              className="object-cover object-center"
-            />
-            {/* Dual gradient overlay matching General Medicine: rich dark navy wash on the left blending into the photograph */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#22336a]/95 via-[#2D4387]/85 to-[#2D4387]/50"></div>
-            <div className="absolute inset-0 bg-[#2D4387]/30 mix-blend-multiply"></div>
-          </div>
-
-          {/* Overlaid Title and One-line positioning */}
-          <div className="w-full px-6 sm:px-10 lg:px-12 relative z-10">
-            <div className="max-w-4xl">
-              {/* Page title */}
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[2.85rem] font-serif font-bold !text-white tracking-tight leading-[1.2] mb-5 drop-shadow-md">
-                DrNB Cardiology
-              </h1>
-<span className="bvh-grule mb-6" />
-
-              {/* One-line positioning */}
-              <p className="text-base sm:text-lg md:text-xl text-slate-100 font-normal leading-relaxed mb-8 drop-shadow-sm max-w-3xl">
-                Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* SECTION 2: About the Department */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        {/* 2. About the Department */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <div className="lg:col-span-7">
@@ -315,7 +279,37 @@ export default function CardiologyPage() {
       </section>
 
       {/* SECTION 5: Clinical Exposure & Caseload */}
-      {/* SECTION 6: Facilities & Infrastructure */}
+            <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <div className="w-full px-6 sm:px-10 lg:px-12">
+          <div className="max-w-4xl mb-8">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Clinical Exposure &amp; Caseload</h2>
+            <span className="bvh-rule" />
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#8E201A] mt-2">[ Department-specific annual case volume to be supplied ]</p></div>
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#8E201A] mt-2">[ Procedures and resident exposure to be supplied ]</p></div>
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#8E201A] mt-2">[ Supervised responsibilities to be confirmed ]</p></div>
+          </div>
+        </div>
+      </section>
+<SpecialtyScopeSection
+  title="Cardiology training scope"
+  code="CAR-SUB-01"
+  description="A scope map of the department’s clinical, diagnostic and interventional training areas. Confirm case volumes and resident-specific exposure before publication."
+  centerTitle="DrNB Cardiology"
+  centerCaption="Training scope"
+  layout="map"
+  items={[
+    { label: "Interventional cardiology", icon: Heart },
+    { label: "Complex PCI and CTO work", icon: Zap },
+    { label: "Coronary care and ICCU", icon: Activity },
+    { label: "Echocardiography and Doppler", icon: Activity },
+    { label: "TMT, Holter and ABPM", icon: Activity },
+    { label: "Academic workshops and CME", icon: GraduationCap },
+  ]}
+/>
+
+{/* SECTION 6: Facilities & Infrastructure */}
       <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <div className="max-w-4xl mb-12">
@@ -434,100 +428,34 @@ export default function CardiologyPage() {
       </section>
 
       {/* SECTION 7: Faculty */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Faculty
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Experienced interventional cardiologists mentoring DrNB residents in coronary interventions, device implantations, and emergency cath-lab care.
-            </p>
-          </div>
-
-          {/* HOD Card */}
-          <div className="mb-12">
-            <h3 className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] mb-4">
-              Head of Department
-            </h3>
-            <div className="bg-white rounded-xl border border-[#dfe3ec] p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6 max-w-3xl">
-              <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-[#dfe3ec] bg-gray-100 flex-shrink-0 shadow-inner">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Head of Department"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="text-center sm:text-left flex-grow">
-                <span className="inline-block px-3 py-1 rounded-full bg-[#EAEDF5] text-[#2D4387] text-xs font-semibold mb-2">
-                  Head of Department
-                </span>
-                <h4 className="text-xl sm:text-2xl font-bold text-[#2D4387]">
-                  {hodData.name}
-                </h4>
-                <p className="text-sm sm:text-base font-semibold text-[#E08538] mb-2">
-                  {hodData.designation}
-                </p>
-                <p className="text-sm text-[#5A5A5A] mb-1">
-                  <span className="font-semibold text-gray-700">Qualification:</span> {hodData.qualification}
-                </p>
-                <p className="text-sm text-[#5A5A5A]">
-                  <span className="font-semibold text-gray-700">Experience:</span> {hodData.experience}
-                </p>
+              <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="max-w-4xl mb-8">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
+              <span className="bvh-rule" />
+            </div>
+            <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
+              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="text-center sm:text-left flex-1">
+                <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">hodData.name</h3>
+                <p className="text-sm text-[#1A1A1A]">hodData.designation</p>
+                <div className="text-sm text-[#5A5A5A]"><p>{hodData.qualification}</p><p>{hodData.experience}</p></div>
               </div>
             </div>
-          </div>
-
-          {/* Faculty Members Grid */}
-          <div>
-            <h3 className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] mb-4">
-              Consultants & Associate Consultants
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {facultyList.map((f, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white rounded-xl border border-[#dfe3ec] p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between"
-                >
-                  <div className="flex items-start gap-4 mb-4">
-                    <div className="relative w-14 h-14 rounded-full overflow-hidden border border-[#dfe3ec] bg-gray-100 flex-shrink-0 shadow-sm">
-                      <Image
-                        src={PLACEHOLDER_IMAGE}
-                        alt={f.name}
-                        fill
-                        className="object-cover"
-                      />
-                    </div>
-                    <div>
-                      <h4 className="text-base font-bold text-[#2D4387]">
-                        {f.name}
-                      </h4>
-                      <p className="text-xs font-semibold text-[#E08538] mt-0.5">
-                        {f.designation}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="border-t border-[#dfe3ec] pt-3 text-xs text-[#5A5A5A] space-y-1">
-                    <p>
-                      <span className="font-semibold text-gray-700">Qualification:</span> {f.qualification}
-                    </p>
-                    <p>
-                      <span className="font-semibold text-gray-700">Experience:</span> {f.experience}
-                    </p>
-                  </div>
-                </div>
+                <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
+                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
+                  <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
+                  <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
+                </article>
               ))}
             </div>
+            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
-
-          <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            [ Confirm the full current faculty list and designations. ]
-          </div>
-        </div>
-      </section>
+        </section>
 
       {/* SECTION 8: Weekly Academic Schedule */}
       <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
@@ -542,6 +470,15 @@ export default function CardiologyPage() {
             </p>
           </div>
 
+            {/* Week-at-a-glance strip */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
+              {academicSchedule.map((item) => (
+                <div key={item.day} className="min-h-28 p-3.5 bg-white rounded-2xl border-t-[3px] border-[#E08538]">
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">{item.day}</h3>
+                  <p className="text-sm text-[#3b3b3b] leading-snug">{item.activity}</p>
+                </div>
+              ))}
+            </div>
           {/* Desktop Table View */}
           <div className="hidden sm:block bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-6">
             <table className="w-full text-left border-collapse">
@@ -600,81 +537,47 @@ export default function CardiologyPage() {
       </section>
 
       {/* SECTION 9: Your Training Journey (Figure 6 - 3 Nodes for DrNB) */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-14">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Your Training Journey
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              A 3-year structured progression from cath-lab fundamentals to advanced interventional procedures and exit examination.
-            </p>
-          </div>
-
-          {/* Horizontal Timeline (3 nodes for DrNB) */}
-          <div className="relative max-w-5xl mx-auto px-4 py-8">
-            {/* Continuous Blue Baseline */}
-            <div className="hidden md:block absolute top-[102px] left-[10%] right-[10%] h-[3px] bg-[#2D4387] -z-0" />
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 relative z-10">
-              {/* YEAR 1 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="w-44 py-2.5 px-6 rounded-md bg-[#2D4387] text-white font-bold tracking-wider text-sm shadow-md mb-4">
-                  YEAR 1
-                </div>
-                {/* Node */}
-                <div className="w-7 h-7 rounded-full bg-[#2D4387] border-4 border-white shadow-md mb-6 hidden md:block z-10" />
-                <div className="bg-white p-6 rounded-xl border border-[#dfe3ec] shadow-sm w-full">
-                  <h3 className="font-bold text-base text-[#2D4387] mb-2">
-                    Foundation
-                  </h3>
-                  <p className="text-sm text-[#5A5A5A] leading-relaxed font-normal">
-                    Cath-lab and ICCU postings, non-invasive cardiology, log-book initiation, research methodology and protocol development.
-                  </p>
-                </div>
-              </div>
-
-              {/* YEAR 2 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="w-44 py-2.5 px-6 rounded-md bg-[#2D4387] text-white font-bold tracking-wider text-sm shadow-md mb-4">
-                  YEAR 2
-                </div>
-                {/* Node */}
-                <div className="w-7 h-7 rounded-full bg-[#2D4387] border-4 border-white shadow-md mb-6 hidden md:block z-10" />
-                <div className="bg-white p-6 rounded-xl border border-[#dfe3ec] shadow-sm w-full">
-                  <h3 className="font-bold text-base text-[#2D4387] mb-2">
-                    Consolidation
-                  </h3>
-                  <p className="text-sm text-[#5A5A5A] leading-relaxed font-normal">
-                    Interventional procedures under supervision, device and imaging skills, thesis data collection, NBEMS Formative Assessment Test (FAT).
-                  </p>
-                </div>
-              </div>
-
-              {/* YEAR 3 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="w-44 py-2.5 px-6 rounded-md bg-[#2D4387] text-white font-bold tracking-wider text-sm shadow-md mb-4">
-                  YEAR 3
-                </div>
-                {/* Node */}
-                <div className="w-7 h-7 rounded-full bg-[#2D4387] border-4 border-white shadow-md mb-6 hidden md:block z-10" />
-                <div className="bg-white p-6 rounded-xl border border-[#dfe3ec] shadow-sm w-full">
-                  <h3 className="font-bold text-base text-[#2D4387] mb-2">
-                    Mastery
-                  </h3>
-                  <p className="text-sm text-[#5A5A5A] leading-relaxed font-normal">
-                    Increasing procedural independence under supervision, thesis completion, preparation for the DrNB Final (Exit) Examination.
-                  </p>
-                </div>
-              </div>
+              <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-6">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
+              <span className="bvh-rule" />
             </div>
+            <div className="relative grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
+              {[
+                { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
+                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
+                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+              ].map((stage) => (
+                <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
+                  <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
+                  {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
+                </article>
+              ))}
+            </div>
+            <h3 className="font-serif font-bold text-xl text-[#2D4387] mt-7 mb-2">How Your Responsibility Grows</h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+              {[
+                { step: "1", text: "Observe and assist under a consultant" },
+                { step: "2", text: "Manage assigned cases under supervision" },
+                { step: "3", text: "Lead the care team under supervision" },
+              ].map((item, index) => (
+                <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                </div>
+              ))}
+            </div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
-        </div>
-      </section>
+        </section>
 
       {/* SECTION 10: Thesis & Research */}
-      <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+      <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <div className="max-w-4xl">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
@@ -693,275 +596,103 @@ export default function CardiologyPage() {
         </div>
       </section>
 
-      {/* SECTION 11: Outcomes (Spec 5.9 Dashboard) */}
-      {/* SECTION 12: Resident & Faculty Voices */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Resident &amp; Faculty Voices
-            </h2>
+      {/* SECTION 11: Outcomes (Spec 5.9 Dashboard) */
+              <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
             <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Real perspectives from our teaching faculty, current resident doctors, and alumni.
-            </p>
-          </div>
-
-          {/* Video Cards from 10 July Shoot */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
-            {/* Faculty Video Card & Pull-Quote */}
-            <div className="bg-[#EAEDF5]/60 rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm flex flex-col justify-between">
-              <div className="relative aspect-[16/9] bg-gray-900 group cursor-pointer">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Cardiology Faculty Interview - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover opacity-80 group-hover:opacity-90 transition"
-                />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-14 h-14 rounded-full bg-[#B4581A] hover:bg-[#9c4a14] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                    <Play className="w-6 h-6 fill-current ml-1" />
-                  </div>
-                </div>
-                <div className="absolute bottom-3 left-3 right-3 text-white text-xs bg-black/60 px-3 py-1.5 rounded-lg backdrop-blur-sm border border-white/20">
-                  Faculty Testimonial Film (10 July shoot)
-                </div>
-              </div>
-
-              <div className="p-6 flex flex-col justify-between flex-grow">
-                <div className="mb-4">
-                  <Quote className="w-7 h-7 text-[#E08538] mb-2 opacity-70" />
-                  <p className="text-sm sm:text-base italic text-gray-800 leading-relaxed">
-                    &ldquo;[ pull-quote ]&rdquo;
-                  </p>
-                </div>
-                <div className="pt-4 border-t border-[#dfe3ec]">
-                  <span className="font-serif font-bold text-sm text-[#2D4387] block">
-                    Faculty - [ name ]
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Resident Video Card & Pull-Quote */}
-            <div className="bg-[#EAEDF5]/60 rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm flex flex-col justify-between">
-              <div className="relative aspect-[16/9] bg-gray-900 group cursor-pointer">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Cardiology Resident Interview - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover opacity-80 group-hover:opacity-90 transition"
-                />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-14 h-14 rounded-full bg-[#3C84C1] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                    <Play className="w-6 h-6 fill-current ml-1" />
-                  </div>
-                </div>
-                <div className="absolute bottom-3 left-3 right-3 text-white text-xs bg-black/60 px-3 py-1.5 rounded-lg backdrop-blur-sm border border-white/20">
-                  Resident Testimonial Film (10 July shoot)
-                </div>
-              </div>
-
-              <div className="p-6 flex flex-col justify-between flex-grow">
-                <div className="mb-4">
-                  <Quote className="w-7 h-7 text-[#E08538] mb-2 opacity-70" />
-                  <p className="text-sm sm:text-base italic text-gray-800 leading-relaxed">
-                    &ldquo;[ pull-quote ]&rdquo;
-                  </p>
-                </div>
-                <div className="pt-4 border-t border-[#dfe3ec]">
-                  <span className="font-serif font-bold text-sm text-[#2D4387] block">
-                    Resident - [ name, batch ]
-                  </span>
+            <div className="mt-5">
+              <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
+              <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
+                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
+                  {[
+                    { value: "00%", label: "DrNB Cardiology final examination pass rate", placeholder: "[ % - placeholder ]" },
+                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
+                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
+                  ].map((metric) => (
+                    <div key={metric.label} className="flex flex-col items-center">
+                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
+                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+}
+      {/* SECTION 12: Resident & Faculty Voices */}
+              <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-3">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
+              <span className="bvh-rule" />
+            </div>
+            <div className="mb-3 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs sm:text-sm text-[#24466b]"><strong className="mr-2">GEN-CRD-01</strong>Testimonial wall: resident and faculty films, captions, and transcript placeholders. No autoplay.</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                { type: "video", name: "[Resident name - Cardiology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "quote", name: "[Resident name - Cardiology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
+                { type: "video", name: "[Resident name - Cardiology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+              ].map((item, index) => item.type === "quote" ? (
+                <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
+                  <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
+                  <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                </article>
+              ) : (
+                <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
+                  <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
+                    <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
+                    <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                  </div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
 
       {/* SECTION 13: How to Apply / Enquire */}
-        <section id="enquiry-form" className="py-16 sm:py-24 bg-[#F7F0E8] text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
-
-          <div className="w-full px-6 sm:px-10 lg:px-12 relative z-10">
+                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
-              <div className="max-w-4xl mb-12">
-                <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight ">
-                  How to Apply / Enquire
-                </h2>
-                <span className="bvh-rule" />
-                <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
-                  <div className="flex items-start gap-3.5">
-                    <span className="w-7 h-7 rounded-full bg-[#2D4387] text-white flex items-center justify-center font-bold text-sm flex-shrink-0 mt-0.5 shadow-md">
-                      1
-                    </span>
-                    <div>
-                      <p className="font-semibold text-[#2D4387]">Qualify NEET-SS</p>
-                      <p className="font-normal text-[#5A5A5A] text-sm sm:text-base">Qualify NEET-SS for the relevant session.</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3.5">
-                    <span className="w-7 h-7 rounded-full bg-[#2D4387] text-white flex items-center justify-center font-bold text-sm flex-shrink-0 mt-0.5 shadow-md">
-                      2
-                    </span>
-                    <div>
-                      <p className="font-semibold text-[#2D4387]">Centralised Counselling</p>
-                      <p className="font-normal text-[#5A5A5A] text-sm sm:text-base">Participate in the centralised counselling and select DrNB Cardiology at BVH.</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3.5">
-                    <span className="w-7 h-7 rounded-full bg-[#2D4387] text-white flex items-center justify-center font-bold text-sm flex-shrink-0 mt-0.5 shadow-md">
-                      3
-                    </span>
-                    <div>
-                      <p className="font-semibold text-[#2D4387]">Joining &amp; Verification</p>
-                      <p className="font-normal text-[#5A5A5A] text-sm sm:text-base">Report to BVH with original documents for verification and joining.</p>
-                    </div>
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>
+              <span className="bvh-rule mb-5" />
+              <div className="mb-3 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs sm:text-sm text-[#24466b]"><strong className="mr-2">GEN-CTA-01</strong>Academic Apply / Enquire block and form - replaces the clinical "Book Appointment" button. Routes to the academic email.</div>
+              <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.92fr] gap-6 items-start">
+                <div>
+                  <ol className="list-decimal pl-10 space-y-4 text-base sm:text-lg text-[#1A1A1A] mb-5">
+                    <li>Qualify NEET-SS for the relevant session.</li>
+                    <li>Participate in the centralised counselling and select DrNB Cardiology at BVH.</li>
+                    <li>Report to BVH with original documents for verification and joining.</li>
+                  </ol>
+                  <div className="p-4 bg-[#F7F0E8] rounded-xl">
+                    <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
+                    <ul className="list-disc pl-10 space-y-4 text-base">
+                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                    </ul>
                   </div>
                 </div>
-              </div>
-
-              {/* Grid: Contact Coordinator Card + Academic Enquiry Form */}
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-                <div className="lg:col-span-5 bg-white text-[#1A1A1A] p-7 sm:p-8 rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between h-full">
-                  <h3 className="font-serif font-bold text-xl text-[#2D4387] mb-6 pb-3 border-b border-[#dfe3ec]">
-                    Contact - Academic Cell / DNB Coordinator
-                  </h3>
-                  <div className="space-y-5 text-sm flex-1 flex flex-col justify-between">
-                    <div className="flex items-start gap-3">
-                      <div className="bvh-ring">
-                        <User className="w-4 h-4 text-[#2D4387]" />
-                      </div>
-                      <div>
-                        <span className="block text-xs text-[#5A5A5A] font-medium">Name &amp; designation:</span>
-                        <span className="font-mono text-sm text-[#8E201A]">[ placeholder ]</span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <div className="bvh-ring">
-                        <Mail className="w-4 h-4 text-[#2D4387]" />
-                      </div>
-                      <div>
-                        <span className="block text-xs text-[#5A5A5A] font-medium">Academic enquiry email:</span>
-                        <span className="font-mono text-sm text-[#8E201A]">[ placeholder ]</span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <div className="bvh-ring">
-                        <Phone className="w-4 h-4 text-[#2D4387]" />
-                      </div>
-                      <div>
-                        <span className="block text-xs text-[#5A5A5A] font-medium">Phone:</span>
-                        <span className="font-mono text-sm text-[#8E201A]">[ placeholder ]</span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <div className="bvh-ring">
-                        <Building2 className="w-4 h-4 text-[#2D4387]" />
-                      </div>
-                      <div>
-                        <span className="block text-xs text-[#5A5A5A] font-medium">Address:</span>
-                        <span className="text-sm text-[#1A1A1A] font-medium block">
-                          Bhaktivedanta Hospital &amp; Research Institute, Mira Road (E), Mumbai.
-                        </span>
-                      </div>
-                    </div>
-
-                    <div className="pt-4 border-t border-[#dfe3ec]">
-                      <a
-                        href="#enquiry-form"
-                        className="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-[#2D4387] text-white font-semibold text-sm hover:brightness-110 shadow-md transition"
-                      >
-                        <span>Apply / Enquire</span>
-                        <ChevronRight className="w-4 h-4" />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="lg:col-span-7 bg-[#EAEDF5] text-[#1A1A1A] p-7 sm:p-8 rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between h-full">
-                  <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
-                    <div>
-                      <h3 className="font-serif font-bold text-xl sm:text-2xl text-[#2D4387] mb-1">
-                        Have questions about DrNB Cardiology?
-                      </h3>
-                      <p className="text-xs text-[#5A5A5A]">
-                        Submit an inquiry directly to the Academic Cell regarding cath-lab rotations, clinical training, or admissions.
-                      </p>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
-                          Full Name *
-                        </label>
-                        <input
-                          type="text"
-                          required
-                          placeholder="Dr. Candidate Name"
-                          className="w-full px-3.5 py-2.5 rounded-lg border border-[#dfe3ec] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
-                          Email Address *
-                        </label>
-                        <input
-                          type="email"
-                          required
-                          placeholder="doctor@example.com"
-                          className="w-full px-3.5 py-2.5 rounded-lg border border-[#dfe3ec] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
-                        />
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
-                          Phone Number *
-                        </label>
-                        <input
-                          type="tel"
-                          required
-                          placeholder="+91 98765 43210"
-                          className="w-full px-3.5 py-2.5 rounded-lg border border-[#dfe3ec] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
-                          NEET-SS Roll / Rank (Optional)
-                        </label>
-                        <input
-                          type="text"
-                          placeholder="e.g. Rank 320"
-                          className="w-full px-3.5 py-2.5 rounded-lg border border-[#dfe3ec] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
-                        />
-                      </div>
-                    </div>
-
-                    <div>
-                      <label className="block text-xs font-semibold text-[#1A1A1A] mb-1">
-                        Your Enquiry / Message *
-                      </label>
-                      <textarea
-                        rows={4}
-                        required
-                        placeholder="Specify your question regarding DrNB Cardiology at BVH..."
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-[#dfe3ec] bg-white text-sm text-[#1A1A1A] focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"
-                      ></textarea>
-                    </div>
-
-                    <button
-                      type="submit"
-                      className="w-full sm:w-auto px-8 py-3 bg-[#2D4387] text-white font-semibold rounded-lg hover:brightness-105 transition flex items-center justify-center gap-2 shadow-md text-sm"
-                    >
-                      <span>Submit Academic Enquiry</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
-                  </form>
+                <div className="p-5 bg-[#EAEDF5] rounded-2xl">
+                  {formSubmitted ? (
+                    <div className="text-center py-8"><CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto mb-3" /><h3 className="font-serif font-bold text-xl text-[#2D4387]">Enquiry submitted</h3><p className="text-sm text-[#5A5A5A] mt-2">The Academic Cell will respond to your enquiry.</p><button type="button" onClick={() => setFormSubmitted(false)} className="mt-4 text-sm font-semibold text-[#2D4387] underline">Submit another enquiry</button></div>
+                  ) : (
+                    <form onSubmit={handleFormSubmit} className="space-y-3">
+                      <h3 className="font-serif font-bold text-xl text-[#2D4387] mb-1">Apply / Enquire</h3>
+                      <div><label className="block text-sm font-semibold mb-1">Name</label><input type="text" required placeholder="Your full name" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
+                      <div><label className="block text-sm font-semibold mb-1">Email</label><input type="email" required placeholder="name@example.com" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
+                      <div><label className="block text-sm font-semibold mb-1">Phone</label><input type="tel" required placeholder="+91" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
+                      <div><label className="block text-sm font-semibold mb-1">Specialty of interest</label><select defaultValue="DrNB Cardiology" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"><option>DrNB Cardiology</option></select></div>
+                      <div><label className="block text-sm font-semibold mb-1">Message</label><textarea rows={3} required placeholder="Your message" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
+                      <button type="submit" className="w-full px-4 py-3 rounded-lg bg-[#B4581A] text-white font-bold text-sm hover:brightness-105 transition">Apply / Enquire</button>
+                    </form>
+                  )}
                 </div>
               </div>
             </div>
