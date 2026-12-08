@@ -495,11 +495,14 @@ export default function OphthalmologySpokePage() {
               {/* Facility 1: Dedicated Ophthalmic Operation Theatre */}
               <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
                 <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Dedicated Ophthalmic Operation Theatre - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  <iframe
+                    className="absolute inset-0 h-full w-full"
+                    src="https://www.youtube-nocookie.com/embed/dhh3hTUPGuA"
+                    title="Ophthalmology facilities video"
+                    loading="lazy"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                   <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
@@ -785,12 +788,12 @@ export default function OphthalmologySpokePage() {
             <div className="mb-3 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs sm:text-sm text-[#24466b]"><strong className="mr-2">GEN-CRD-01</strong>Testimonial wall: resident and faculty films, captions, and transcript placeholders. No autoplay.</div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", name: "[Resident name - Ophthalmology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", videoId: "1oNNqv1wny0", name: "Ophthalmology resident", title: "Resident testimonial", kind: "YouTube video" },
                 { type: "quote", name: "[Resident name - Ophthalmology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", name: "[Resident name - Ophthalmology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+                { type: "video", videoId: "rORUrYifkDw", name: "Ophthalmology resident", title: "Resident testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "JO-8C92BSBM", name: "Consultant Ophthalmologist", title: "Consultant testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "7lG9o6X3Gqw", name: "Head of Department, Ophthalmology", title: "HOD testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
@@ -802,6 +805,17 @@ export default function OphthalmologySpokePage() {
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                    {item.videoId && (
+                      <iframe
+                        className="absolute inset-0 z-10 h-full w-full"
+                        src={`https://www.youtube-nocookie.com/embed/${item.videoId}`}
+                        title={`${item.name} - ${item.title}`}
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        allowFullScreen
+                      />
+                    )}
                   </div>
                   <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>

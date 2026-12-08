@@ -9,6 +9,7 @@ interface VideoCard {
   title: string;
   subtitle: string;
   placeholderNote?: string;
+  videoId?: string;
 }
 
 interface QuoteCard {
@@ -25,6 +26,7 @@ const VIDEO_FILMS: VideoCard[] = [
   {
     title: "A welcome from the Medical Superintendent",
     subtitle: "Dr Vijaykumar Gawali - Medical Superintendent, Centres of Excellence, Research & Academics",
+    videoId: "i1h5OlWWI5Q",
   },
   {
     title: "Message from the Deputy Director",
@@ -56,7 +58,7 @@ const PULL_QUOTES: QuoteCard[] = [
 ];
 
 export default function VoicesSection() {
-  const [activeVideo, setActiveVideo] = useState<string | null>(null);
+  const [activeVideo, setActiveVideo] = useState<VideoCard | null>(null);
 
   return (
     <section id="testimonials" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
@@ -78,22 +80,38 @@ export default function VoicesSection() {
             {VIDEO_FILMS.map((v, idx) => (
               <div
                 key={`vid-${idx}`}
-                onClick={() => setActiveVideo(v.title)}
+                onClick={() => {
+                  if (!v.videoId) setActiveVideo(v);
+                }}
                 className="bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec] overflow-hidden flex flex-col justify-between hover:border-[#3C84C1] transition cursor-pointer group"
               >
                 {/* 16:9 Video Thumbnail */}
                 <div className="relative aspect-video bg-[#D9DEEB] overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt={v.title}
-                    fill
-                    className="object-cover opacity-75 group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-[#2D4387]/20 flex items-center justify-center">
-                    <div className="w-12 h-12 rounded-full bg-[#2D4387] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
-                      <Play className="w-5 h-5 fill-white ml-0.5" />
+                  {v.videoId ? (
+                    <iframe
+                      className="absolute inset-0 h-full w-full"
+                      src={`https://www.youtube-nocookie.com/embed/${v.videoId}`}
+                      title={v.title}
+                      loading="lazy"
+                      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
+                  ) : (
+                    <Image
+                      src={PLACEHOLDER_IMAGE}
+                      alt={v.title}
+                      fill
+                      className="object-cover opacity-75 group-hover:scale-105 transition-transform duration-300"
+                    />
+                  )}
+                  {!v.videoId && (
+                    <div className="absolute inset-0 bg-[#2D4387]/20 flex items-center justify-center">
+                      <div className="w-12 h-12 rounded-full bg-[#2D4387] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                        <Play className="w-5 h-5 fill-white ml-0.5" />
+                      </div>
                     </div>
-                  </div>
+                  )}
                   <span className="absolute bottom-2.5 left-3 text-[11px] font-medium text-[#1A1A1A] bg-white/85 px-2 py-0.5 rounded">
                     Film supplied by BVH &middot; 16:9
                   </span>
@@ -156,7 +174,7 @@ export default function VoicesSection() {
             <div className="flex items-center justify-between p-4 bg-[#22336a] border-b border-white/10 text-white">
               <div className="flex items-center gap-2">
                 <Video className="w-5 h-5 text-[#E08538]" />
-                <span className="font-serif font-semibold text-sm sm:text-base">{activeVideo}</span>
+                <span className="font-serif font-semibold text-sm sm:text-base">{activeVideo.title}</span>
               </div>
               <button
                 type="button"
@@ -169,12 +187,25 @@ export default function VoicesSection() {
 
             <div className="p-6 sm:p-10 text-center text-white">
               <div className="relative aspect-video max-w-xl mx-auto rounded-xl overflow-hidden mb-6 bg-black">
-                <Image src={PLACEHOLDER_IMAGE} alt="Video player preview" fill className="object-cover opacity-60" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
-                  <Play className="w-14 h-14 text-[#E08538] mb-2" />
-                  <span className="text-sm font-semibold">Video Documentary from 10 July Shoot</span>
-                  <span className="text-xs text-[#D9DEEB] mt-1">[ Video film will load here with captions &amp; downloadable transcript ]</span>
-                </div>
+                {activeVideo.videoId ? (
+                  <iframe
+                    className="absolute inset-0 h-full w-full"
+                    src={`https://www.youtube-nocookie.com/embed/${activeVideo.videoId}?autoplay=1`}
+                    title={activeVideo.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                  />
+                ) : (
+                  <>
+                    <Image src={PLACEHOLDER_IMAGE} alt="Video player preview" fill className="object-cover opacity-60" />
+                    <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
+                      <Play className="w-14 h-14 text-[#E08538] mb-2" />
+                      <span className="text-sm font-semibold">Video Documentary from 10 July Shoot</span>
+                      <span className="text-xs text-[#D9DEEB] mt-1">[ Video film will load here with captions &amp; downloadable transcript ]</span>
+                    </div>
+                  </>
+                )}
               </div>
               <button
                 type="button"
