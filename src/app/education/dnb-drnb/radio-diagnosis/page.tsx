@@ -7,6 +7,8 @@ import Image from 'next/image';
 import Header from '@/components/Header';
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from '@/components/Footer';
 
 import {
@@ -38,6 +40,15 @@ import {
   FileCheck,
   Stethoscope,
   Microscope,
+  MoveUpRight,
+  Presentation,
+  CircleDot,
+  ChartNoAxesCombined,
+  PenLine,
+  MonitorActivity,
+  Users,
+  Droplet,
+  Bone,
 } from 'lucide-react';
 
 interface AcademicScheduleItem {
@@ -216,19 +227,17 @@ export default function RadioDiagnosisPage() {
       </section>
 
       {/* SECTION 3: The Programme at BVH */}
-      <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+      <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-10">
+          <div className="mb-4">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              The Programme at BVH
+              The Programme at Bhaktivedanta Hospital
             </h2>
             <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Key administrative, accreditation, and curriculum attributes of the Diploma in Radio Diagnosis.
-            </p>
           </div>
 
-          <div className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
+          <ProgrammeFactsGrid programme="Diploma in Radio Diagnosis (DRD)" level="Diploma (Post-MBBS)" duration="2 years" entrance="NEET-PG" />
+          <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
@@ -311,7 +320,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Activity className="w-6 h-6 text-[#E08538]" />
+                <MoveUpRight className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Dedicated interventional radiology services, including DSA and vascular/neuro-interventional procedures.
@@ -320,7 +329,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <GraduationCap className="w-6 h-6 text-[#E08538]" />
+                <Users className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Fellowship-trained faculty and a structured, examination-oriented academic schedule.
@@ -329,7 +338,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
+                <CircleDot className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 An expanding modality base, including the introduction of MRI.
@@ -365,140 +374,46 @@ export default function RadioDiagnosisPage() {
   centerTitle="Diploma in|Radio Diagnosis"
   centerCaption="Modality map"
   items={[
-    { label: "X-ray" }, { label: "Ultrasound and|Doppler" },
-    { label: "CT" }, { label: "MRI" },
-    { label: "PET-CT" }, { label: "DSA and|interventional" },
-    { label: "DEXA" }, { label: "Mammography" },
+    { label: "X-ray", icon: Scan }, { label: "Ultrasound and|Doppler", icon: Scan },
+    { label: "CT", icon: Scan }, { label: "MRI", icon: CircleDot },
+    { label: "PET-CT", icon: CircleDot }, { label: "DSA and|interventional", icon: MoveUpRight },
+    { label: "DEXA", icon: Activity }, { label: "Mammography", icon: Scan },
   ]}
   panel={{
     title: "Interventional Radiology",
     notice: "Interventional capabilities need confirmation against the approved diploma scope.",
     cards: [
-      { label: "Image-guided biopsy" }, { label: "Drainage" },
-      { label: "Embolisation" }, { label: "Angiography" },
-      { label: "Vascular and neuro-interventional work" },
+      { label: "Image-guided biopsy", icon: CircleDot }, { label: "Drainage", icon: Droplet },
+      { label: "Embolisation", icon: Droplet }, { label: "Angiography", icon: MoveUpRight },
+      { label: "Vascular and neuro-interventional work", icon: Activity },
     ],
     closing: "A dedicated interventional service may include image-guided biopsy, drainage, embolisation and angiography. Confirm the available services before publication.",
   }}
 />
 
 {/* SECTION 6: Facilities & Infrastructure */}
-      <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Facilities &amp; Infrastructure
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl mt-3">
-              Advanced operating suites, specialized diagnostic infrastructure, and multi-specialty tertiary care support.
-            </p>
-          </div>
-
-          {/* Showcase Grid with Photographic Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-            {/* Facility 1 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Diagnostic Imaging Suites - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">Diagnostic Imaging Suites</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Diagnostic Imaging Suites</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ Digital X-ray, 128-slice CT, 3D/4D Ultrasound - placeholder ]
-                </p>
-              </div>
-            </div>
-
-            {/* Facility 2 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Interventional Radiology Suite - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">Interventional Radiology Suite</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Interventional Radiology Suite</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ DSA suite, ultrasound and CT-guided intervention setup ]
-                </p>
-              </div>
-            </div>
-
-            {/* Facility 3 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Advanced MRI & CT Facility - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">Advanced MRI & CT Facility</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Advanced MRI & CT Facility</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ State-of-the-art MRI and cross-sectional imaging center ]
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Academic Infrastructure: Simulation, Seminar Room & Library */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Skills / Simulation Facilities &amp; Seminar Room
-                </h3>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-white p-3 rounded-lg border border-[#dfe3ec] mt-2">
-                  [ Skills / simulation facilities, seminar room - placeholder ]
-                </p>
-              </div>
-            </div>
-
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <BookOpen className="w-6 h-6 text-[#3C84C1]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Library &amp; E-Resources Access
-                </h3>
-                <p className="text-sm text-gray-800 leading-relaxed mt-1">
-                  Library and e-resources access for all residents. <span className="font-mono text-xs text-[#5A5A5A] bg-white px-2 py-0.5 rounded border border-[#dfe3ec]">[ confirm details ]</span>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <SpecialtyFacilitiesSection
+          code="RAD-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
+          columns={5}
+          videoId="XyxFeGD8kvc"
+          videoTitle="Radiology facilities at Bhaktivedanta Hospital"
+          note="[PACS, reporting workstations and teaching archive to be supplied]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: Scan, label: "X-ray" },
+      { icon: CircleDot, label: "CT" },
+      { icon: CircleDot, label: "PET-CT" },
+      { icon: Stethoscope, label: "Ultrasound" },
+      { icon: Bone, label: "DEXA" },
+      { icon: User, label: "Mammography" },
+      { icon: Clock, label: "24x7 imaging" },
+      { icon: CircleDot, label: "MRI now in service" },
+      { icon: MoveUpRight, label: "Digital subtraction angiography" },
+      { icon: MonitorActivity, label: "Interventional radiology suite" }
+          ]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Interventional radiology suite or reporting room"]}
+        />
 
       {/* SECTION 7: Faculty */}
               <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -531,7 +446,7 @@ export default function RadioDiagnosisPage() {
         </section>
 
       {/* SECTION 8: Weekly Academic Schedule */}
-      <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+      <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <div className="mb-10">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
@@ -623,7 +538,7 @@ export default function RadioDiagnosisPage() {
                 { year: "Year 2 - Consolidation", description: "Advanced imaging and reporting practice under supervision, progressive clinical responsibility and preparation for the diploma exit examination.", marker: "Diploma Exit Examination" },
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring">{stage.year.startsWith("Year 1") ? <Scan className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : stage.year.startsWith("Year 2") ? <ChartNoAxesCombined className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <GraduationCap className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -638,13 +553,13 @@ export default function RadioDiagnosisPage() {
                 { step: "3", text: "Lead the care team under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0">{index === 0 ? <Scan className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : index === 1 ? <PenLine className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <MonitorActivity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 

@@ -1,14 +1,6 @@
 import Link from "next/link";
-import {
-  Stethoscope,
-  Baby,
-  Eye,
-  HeartHandshake,
-  Syringe,
-  Scan,
-  Droplets,
-  HeartPulse,
-} from "lucide-react";
+import Image from "next/image";
+import { getSpecialtyIconPath } from "@/components/SpecialtyIcon";
 
 const WEDGES = [
   {
@@ -22,7 +14,7 @@ const WEDGES = [
     textY: 167.9,
     subY: 215.9,
     line: { x1: 471.2, y1: 228.2, x2: 458.2, y2: 259.6 },
-    icon: Stethoscope,
+    icon: getSpecialtyIconPath("general-medicine"),
   },
   {
     nameLines: ["Paediatrics"],
@@ -35,7 +27,7 @@ const WEDGES = [
     textY: 328.1,
     subY: 352.1,
     line: { x1: 571.8, y1: 328.8, x2: 540.4, y2: 341.8 },
-    icon: Baby,
+    icon: getSpecialtyIconPath("paediatrics"),
   },
   {
     nameLines: ["Ophthalmology"],
@@ -48,7 +40,7 @@ const WEDGES = [
     textY: 537.9,
     subY: 561.9,
     line: { x1: 571.8, y1: 471.2, x2: 540.4, y2: 458.2 },
-    icon: Eye,
+    icon: getSpecialtyIconPath("ophthalmology"),
   },
   {
     nameLines: ["Obstetrics &", "Gynaecology"],
@@ -61,7 +53,7 @@ const WEDGES = [
     textY: 674.1,
     subY: 722.1,
     line: { x1: 471.2, y1: 571.8, x2: 458.2, y2: 540.4 },
-    icon: HeartHandshake,
+    icon: getSpecialtyIconPath("obstetrics-gynaecology"),
   },
   {
     nameLines: ["Anaesthesiology"],
@@ -74,7 +66,7 @@ const WEDGES = [
     textY: 686.1,
     subY: 710.1,
     line: { x1: 328.8, y1: 571.8, x2: 341.8, y2: 540.4 },
-    icon: Syringe,
+    icon: getSpecialtyIconPath("anaesthesiology"),
   },
   {
     nameLines: ["Radio", "Diagnosis"],
@@ -87,7 +79,7 @@ const WEDGES = [
     textY: 525.9,
     subY: 573.9,
     line: { x1: 228.2, y1: 471.2, x2: 259.6, y2: 458.2 },
-    icon: Scan,
+    icon: getSpecialtyIconPath("radio-diagnosis"),
   },
   {
     nameLines: ["Urology"],
@@ -100,7 +92,7 @@ const WEDGES = [
     textY: 328.1,
     subY: 352.1,
     line: { x1: 228.2, y1: 328.8, x2: 259.6, y2: 341.8 },
-    icon: Droplets,
+    icon: getSpecialtyIconPath("urology"),
   },
   {
     nameLines: ["Cardiology"],
@@ -113,7 +105,7 @@ const WEDGES = [
     textY: 179.9,
     subY: 203.9,
     line: { x1: 328.8, y1: 228.2, x2: 341.8, y2: 259.6 },
-    icon: HeartPulse,
+    icon: getSpecialtyIconPath("cardiology"),
   },
 ];
 
@@ -165,7 +157,6 @@ export default function ExploreProgrammesWheel() {
               />
 
               {WEDGES.map((w) => {
-                const Icon = w.icon;
                 return (
                   <g key={w.slug}>
                     <Link
@@ -180,17 +171,14 @@ export default function ExploreProgrammesWheel() {
                         strokeWidth="6"
                         className="transition-colors duration-200 group-hover:fill-[#D9DEEB] group-focus-visible:stroke-[#3C84C1]"
                       />
-                      <circle
-                        cx={w.cx}
-                        cy={w.cy}
-                        r="26"
-                        fill="#ffffff"
-                        stroke="#E08538"
-                        strokeWidth="1.75"
+                      <image
+                        href={w.icon}
+                        x={w.cx - 26}
+                        y={w.cy - 26}
+                        width="52"
+                        height="52"
+                        aria-hidden="true"
                       />
-                      <g transform={`translate(${w.cx - 12}, ${w.cy - 12})`}>
-                        <Icon className="w-6 h-6 text-[#2D4387]" />
-                      </g>
                       {w.nameLines.map((line, i) => (
                         <text
                           key={i}
@@ -301,7 +289,6 @@ export default function ExploreProgrammesWheel() {
               <span className="text-xs text-[#dfe5f5]">Overview &middot; /education/dnb-drnb</span>
             </Link>
             {WEDGES.map((w, idx) => {
-              const Icon = w.icon;
               return (
                 <Link
                   key={w.slug}
@@ -310,9 +297,7 @@ export default function ExploreProgrammesWheel() {
                     idx % 2 === 0 ? "bg-[#F7F0E8]" : "bg-[#EAEDF5]"
                   }`}
                 >
-                  <span className="w-10 h-10 bvh-ring flex-shrink-0">
-                    <Icon className="w-4 h-4 text-[#2D4387]" />
-                  </span>
+                  <Image src={w.icon} alt="" width={52} height={52} className="h-10 w-10 flex-shrink-0" />
                   <div>
                     <strong className="block text-sm font-semibold text-[#2D4387]">
                       {w.nameLines.join(" ")}

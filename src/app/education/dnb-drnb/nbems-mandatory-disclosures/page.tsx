@@ -4,11 +4,11 @@ import React from 'react';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 
 import {
   Building2,
   FileText,
-  ShieldCheck,
   Calendar,
   AlertCircle,
   Phone,
@@ -19,7 +19,6 @@ import {
   CheckCircle2,
   Clock,
   Landmark,
-  HeartHandshake,
   Download,
   AlertTriangle,
 } from 'lucide-react';
@@ -505,9 +504,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
             <div className="bg-white border-0 rounded-none p-0 flex flex-col justify-between">
               <div>
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="hidden">
-                    <HeartHandshake className="w-5 h-5 text-[#E08538]" />
-                  </div>
+                  <Image src="/icons/HUB-ICN-03a.svg" alt="" width={36} height={36} className="h-9 w-9 shrink-0" />
                   <h3 className="text-[14px] font-bold text-[#2D4387]">
                     Grievance Redressal Committee
                   </h3>
@@ -541,9 +538,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
             <div className="bg-white border-0 rounded-none p-0 flex flex-col justify-between">
               <div>
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="hidden">
-                    <ShieldCheck className="w-5 h-5 text-[#E08538]" />
-                  </div>
+                  <Image src="/icons/HUB-ICN-03b.svg" alt="" width={36} height={36} className="h-9 w-9 shrink-0" />
                   <h3 className="text-[14px] font-bold text-[#2D4387]">
                     Anti-Ragging
                   </h3>

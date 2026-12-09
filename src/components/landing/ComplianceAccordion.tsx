@@ -1,24 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import {
-  ChevronDown,
-  Scale,
-  ShieldAlert,
-  HeartHandshake,
-  UserCheck,
-  Calendar,
-  Clock,
-  Home,
-  BookOpen,
-  Shield,
-  Sparkles,
-} from "lucide-react";
+import Image from "next/image";
+import { ChevronDown } from "lucide-react";
 
 interface AccordionItem {
   id: string;
   title: string;
-  icon: React.ComponentType<{ className?: string }>;
+  icon: string;
   content: React.ReactNode;
 }
 
@@ -29,7 +18,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.1",
       title: "Grievance Redressal",
-      icon: Scale,
+      icon: "/icons/HUB-ICN-03a.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -50,7 +39,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.2",
       title: "Anti-Ragging",
-      icon: ShieldAlert,
+      icon: "/icons/HUB-ICN-03b.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -76,7 +65,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.3",
       title: "Prevention of Sexual Harassment (PoSH)",
-      icon: HeartHandshake,
+      icon: "/icons/HUB-ICN-03c.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -94,7 +83,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.4",
       title: "Code of Conduct & Professional Ethics",
-      icon: UserCheck,
+      icon: "/icons/HUB-ICN-03d.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -112,7 +101,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.5",
       title: "Leave Policy",
-      icon: Calendar,
+      icon: "/icons/HUB-ICN-03e.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -130,7 +119,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.6",
       title: "Duty Hours & Working Conditions",
-      icon: Clock,
+      icon: "/icons/HUB-ICN-03f.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -145,7 +134,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.7",
       title: "Accommodation & Living",
-      icon: Home,
+      icon: "/icons/HUB-ICN-03g.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p className="text-[#5A5A5A]">
@@ -160,7 +149,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.8",
       title: "Library & Learning Resources",
-      icon: BookOpen,
+      icon: "/icons/HUB-ICN-03h.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -178,7 +167,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.9",
       title: "Health, Safety & Insurance",
-      icon: Shield,
+      icon: "/icons/HUB-ICN-03i.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p className="text-[#5A5A5A]">
@@ -190,7 +179,7 @@ export default function ComplianceAccordion() {
     {
       id: "14.10",
       title: "Mentorship & Counselling Support",
-      icon: Sparkles,
+      icon: "/icons/HUB-ICN-03j.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
           <p>
@@ -222,7 +211,6 @@ export default function ComplianceAccordion() {
           {/* All 10 Accordion Items (14.1 to 14.10) in one unified card matching ss1 */}
           <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden divide-y divide-[#dfe3ec]">
             {items.map((item) => {
-              const Icon = item.icon;
               const isOpen = openItem === item.id;
               return (
                 <div key={item.id}>
@@ -232,9 +220,7 @@ export default function ComplianceAccordion() {
                     className="w-full py-3.5 px-5 sm:px-6 text-left flex items-center justify-between hover:bg-[#EAEDF5]/40 transition focus-visible:outline-2 focus-visible:outline-[#3C84C1]"
                   >
                     <div className="flex items-center gap-3.5">
-                      <div className="bvh-ring w-9 h-9 flex-shrink-0">
-                        <Icon className="w-4 h-4 text-[#2D4387]" />
-                      </div>
+                      <Image src={item.icon} alt="" width={36} height={36} className="h-9 w-9 flex-shrink-0" />
                       <span className="font-sans font-semibold text-[15px] sm:text-base text-[#2D4387]">
                         {item.title}
                       </span>

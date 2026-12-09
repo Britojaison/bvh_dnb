@@ -2,16 +2,8 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import {
-  Stethoscope,
-  Baby,
-  Eye,
-  HeartHandshake,
-  Syringe,
-  Scan,
-  Droplets,
-  HeartPulse,
-} from "lucide-react";
+import Image from "next/image";
+import { getSpecialtyIconPath } from "@/components/SpecialtyIcon";
 
 interface ProgrammeRow {
   specialty: string;
@@ -21,7 +13,7 @@ interface ProgrammeRow {
   duration: string;
   seats: string;
   entrance: string;
-  icon: React.ComponentType<{ className?: string }>;
+  icon: string;
 }
 
 const PROGRAMMES_DATA: ProgrammeRow[] = [
@@ -33,7 +25,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: Stethoscope,
+    icon: "general-medicine",
   },
   {
     specialty: "Paediatrics",
@@ -43,7 +35,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: Baby,
+    icon: "paediatrics",
   },
   {
     specialty: "Ophthalmology",
@@ -53,7 +45,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: Eye,
+    icon: "ophthalmology",
   },
   {
     specialty: "Obstetrics & Gynaecology",
@@ -63,7 +55,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: HeartHandshake,
+    icon: "obstetrics-gynaecology",
   },
   {
     specialty: "Anaesthesiology",
@@ -73,7 +65,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: Syringe,
+    icon: "anaesthesiology",
   },
   {
     specialty: "Radio Diagnosis",
@@ -83,7 +75,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "2 years",
     seats: "[seats]",
     entrance: "NEET-PG",
-    icon: Scan,
+    icon: "radio-diagnosis",
   },
   {
     specialty: "Urology",
@@ -93,7 +85,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-SS",
-    icon: Droplets,
+    icon: "urology",
   },
   {
     specialty: "Cardiology",
@@ -103,7 +95,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     duration: "3 years",
     seats: "[seats]",
     entrance: "NEET-SS",
-    icon: HeartPulse,
+    icon: "cardiology",
   },
 ];
 
@@ -138,7 +130,6 @@ export default function ProgrammesTable() {
                 </thead>
                 <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-[15px] text-[#1A1A1A]">
                   {PROGRAMMES_DATA.map((row) => {
-                    const Icon = row.icon;
                     return (
                       <tr
                         key={row.slug}
@@ -158,9 +149,7 @@ export default function ProgrammesTable() {
                             onClick={(e) => e.stopPropagation()}
                             className="inline-flex items-center gap-3 hover:underline text-[#2D4387]"
                           >
-                            <span className="bvh-ring w-9 h-9 flex-shrink-0">
-                              <Icon className="w-4 h-4 text-[#2D4387]" />
-                            </span>
+                            <Image src={getSpecialtyIconPath(row.icon)} alt="" width={36} height={36} className="h-9 w-9 flex-shrink-0" />
                             <span>{row.specialty}</span>
                           </Link>
                         </td>
@@ -192,7 +181,6 @@ export default function ProgrammesTable() {
           {/* Mobile Collapsible Stacked Cards (Spec 5.2: Collapses to stacked cards, one card per programme) */}
           <div className="md:hidden space-y-4">
             {PROGRAMMES_DATA.map((row) => {
-              const Icon = row.icon;
               return (
                 <Link
                   key={row.slug}
@@ -201,9 +189,7 @@ export default function ProgrammesTable() {
                 >
                   <div className="flex items-start justify-between gap-3 mb-2">
                     <div className="flex items-center gap-3">
-                      <span className="bvh-ring w-9 h-9 flex-shrink-0">
-                        <Icon className="w-4 h-4 text-[#2D4387]" />
-                      </span>
+                      <Image src={getSpecialtyIconPath(row.icon)} alt="" width={36} height={36} className="h-9 w-9 flex-shrink-0" />
                       <span className="font-serif font-semibold text-base text-[#2D4387]">
                         {row.programme}
                       </span>

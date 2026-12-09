@@ -7,6 +7,8 @@ import Image from 'next/image';
 import Header from '@/components/Header';
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from '@/components/Footer';
 
 import {
@@ -33,6 +35,21 @@ import {
   Activity,
   Stethoscope,
   Microscope,
+  Droplet,
+  MoveUpRight,
+  Globe,
+  ChartNoAxesCombined,
+  Waves,
+  Bot,
+  PenLine,
+  Ribbon,
+  CalendarDays,
+  LampCeiling,
+  MonitorActivity,
+  Presentation,
+  HeartPulse,
+  Bed,
+  CircleDot,
 } from 'lucide-react';
 
 interface AcademicScheduleItem {
@@ -170,19 +187,17 @@ export default function UrologyPage() {
       </section>
 
       {/* SECTION 3: The Programme at BVH */}
-      <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+      <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-10">
+          <div className="mb-4">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              The Programme at BVH
+              The Programme at Bhaktivedanta Hospital
             </h2>
             <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Key administrative, accreditation, and curriculum attributes of the DrNB Urology super-specialty programme.
-            </p>
           </div>
 
-          <div className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
+          <ProgrammeFactsGrid programme="DrNB Urology" level="Super-specialty (Post-MS/MCh/DNB feeder)" duration="3 years" entrance="NEET-SS" />
+          <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
@@ -256,7 +271,7 @@ export default function UrologyPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Stethoscope className="w-6 h-6 text-[#E08538]" />
+                <Droplet className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 A dedicated super-specialty centre with the full spectrum of urological care, including transplantation.
@@ -265,7 +280,7 @@ export default function UrologyPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Activity className="w-6 h-6 text-[#E08538]" />
+                <MoveUpRight className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Exposure to advanced endourology, laparoscopic/minimally invasive urology and reconstructive procedures.
@@ -283,7 +298,7 @@ export default function UrologyPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <GraduationCap className="w-6 h-6 text-[#E08538]" />
+                <Globe className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Active academic culture with national and international conference and workshop participation.
@@ -319,142 +334,44 @@ export default function UrologyPage() {
   centerTitle="Urology"
   centerCaption="Scope of practice"
   items={[
-    { label: "Endourology and|stone treatment" }, { label: "Lithotripsy" },
-    { label: "Laparoscopic and|robotic urology" }, { label: "Open and|reconstructive urology" },
-    { label: "Uro-oncology" }, { label: "Kidney transplantation" },
-    { label: "Urodynamics and|uroflowmetry" },
+    { label: "Endourology and|stone treatment", icon: MoveUpRight }, { label: "Lithotripsy", icon: Waves },
+    { label: "Laparoscopic and|robotic urology", icon: Bot }, { label: "Open and|reconstructive urology", icon: PenLine },
+    { label: "Uro-oncology", icon: Ribbon }, { label: "Kidney transplantation", icon: Droplet },
+    { label: "Urodynamics and|uroflowmetry", icon: ChartNoAxesCombined },
   ]}
   panel={{
     title: "End-to-End Kidney Care",
     notice: "The full kidney-care pathway and confirmed availability of robotic surgery need departmental approval.",
     cards: [
-      { label: "Nephrology and dialysis" }, { label: "Work-up and urodynamics" },
-      { label: "Transplantation" }, { label: "Follow-up" },
+      { label: "Nephrology and dialysis", icon: Droplet }, { label: "Work-up and urodynamics", icon: ChartNoAxesCombined },
+      { label: "Transplantation", icon: HeartPulse }, { label: "Follow-up", icon: CalendarDays },
     ],
     closing: "A coordinated pathway can connect nephrology, urology, transplantation and follow-up. Confirm pathway details before publication.",
   }}
 />
 
 {/* SECTION 6: Facilities & Infrastructure */}
-      <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Facilities &amp; Infrastructure
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl mt-3">
-              Advanced operating suites, specialized diagnostic infrastructure, and multi-specialty tertiary care support.
-            </p>
-          </div>
-
-          {/* Showcase Grid with Photographic Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-            {/* Facility 1 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <iframe
-                    className="absolute inset-0 h-full w-full"
-                    src="https://www.youtube-nocookie.com/embed/eo3T7hrLpZg"
-                    title="Urology facilities video"
-                    loading="lazy"
-                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                  />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">Urology Operating & Endourology Suites</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Urology Operating & Endourology Suites</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ Urology operating and endourology suites - placeholder ]
-                </p>
-              </div>
-            </div>
-
-            {/* Facility 2 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Renal Transplant Infrastructure - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">Renal Transplant Infrastructure</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Renal Transplant Infrastructure</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ Kidney transplant OT, ICU and isolation beds - placeholder ]
-                </p>
-              </div>
-            </div>
-
-            {/* Facility 3 */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-              <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="24x7 Diagnostic & Critical Care - Bhaktivedanta Hospital"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                  <Activity className="w-5 h-5 text-[#E08538]" />
-                  <span className="font-semibold text-sm drop-shadow">24x7 Diagnostic & Critical Care</span>
-                </div>
-              </div>
-              <div className="p-5">
-                <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">24x7 Diagnostic & Critical Care</span>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                  [ 24x7 diagnostic pathology, radiology, HDU & ICU support ]
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Academic Infrastructure: Simulation, Seminar Room & Library */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Skills / Simulation Facilities &amp; Seminar Room
-                </h3>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-white p-3 rounded-lg border border-[#dfe3ec] mt-2">
-                  [ Skills / simulation facilities, seminar room - placeholder ]
-                </p>
-              </div>
-            </div>
-
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <BookOpen className="w-6 h-6 text-[#3C84C1]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Library &amp; E-Resources Access
-                </h3>
-                <p className="text-sm text-gray-800 leading-relaxed mt-1">
-                  Library and e-resources access for all residents. <span className="font-mono text-xs text-[#5A5A5A] bg-white px-2 py-0.5 rounded border border-[#dfe3ec]">[ confirm details ]</span>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <SpecialtyFacilitiesSection
+          code="URO-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
+          columns={3}
+          videoId="eo3T7hrLpZg"
+          videoTitle="Urology facilities at Bhaktivedanta Hospital"
+          note="[list key equipment: lithotripsy, laser, laparoscopy / robotics, transplant facilities - to be supplied]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: LampCeiling, label: "Kidney Care Centre theatres with the latest technology" },
+      { icon: MoveUpRight, label: "Endourology" },
+      { icon: Waves, label: "Lithotripsy" },
+      { icon: Bot, label: "A live robotic and laparoscopic programme" },
+      { icon: Droplet, label: "Kidney transplantation" },
+      { icon: ChartNoAxesCombined, label: "Uroflowmetry and urodynamic studies" },
+      { icon: FileText, label: "Dialysis unit" },
+      { icon: CircleDot, label: "Imaging and interventional support" },
+      { icon: Bed, label: "ICU and peri-operative care" }
+          ]}
+          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]}
+        />
 
       {/* SECTION 7: Faculty */}
               <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -487,7 +404,7 @@ export default function UrologyPage() {
         </section>
 
       {/* SECTION 8: Weekly Academic Schedule */}
-      <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+      <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <div className="mb-10">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
@@ -580,7 +497,7 @@ export default function UrologyPage() {
                 { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring">{stage.year.startsWith("Year 1") ? <Stethoscope className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : stage.year.startsWith("Year 2") ? <ChartNoAxesCombined className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <GraduationCap className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -595,13 +512,13 @@ export default function UrologyPage() {
                 { step: "3", text: "Lead the care team under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0">{index === 0 ? <MoveUpRight className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : index === 1 ? <PenLine className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <Bot className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 

@@ -5,11 +5,25 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
 import Footer from "@/components/Footer";
 import { PLACEHOLDER_IMAGE, DNB_PROGRAMMES } from "@/lib/constants";
 import {
   Stethoscope,
-  Award,
+  Apple,
+  PillBottle,
+  PersonStanding,
+  Leaf,
+  MonitorActivity,
+  Droplet,
+  HeartPulse,
+  Brain,
+  Ribbon,
+  FlaskConical,
+  Ambulance,
+  Presentation,
+  ChartNoAxesCombined,
+  GraduationCap,
   Users,
   Calendar,
   Clock,
@@ -21,9 +35,6 @@ import {
   Mail,
   Phone,
   MapPin,
-  Building,
-  Heart,
-  Activity,
   Layers,
   Bed,
   Sparkles,
@@ -36,6 +47,17 @@ import {
   ShieldCheck
 } from "lucide-react";
 import { useState } from "react";
+
+function MortarPestleMark({ className }: { className?: string }) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 12h14l-1.4 7H6.4L5 12Z" />
+      <path d="M7 12c.6 2 2.2 3 5 3s4.4-1 5-3" />
+      <path d="m9 5 7 6" />
+      <circle cx="8.5" cy="8" r=".5" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
 
 // Section 7 Faculty Data from document
 const HOD_DATA = {
@@ -190,7 +212,7 @@ export default function GeneralMedicineSpokePage() {
                     <path d="M184.2,97.0 A372,372 0 0 1 615.8,97.0 L494.3,263.4 A166,166 0 0 0 305.7,263.4 Z" fill="#F7F0E8" stroke="#ffffff" strokeWidth="6" />
                     <circle cx="400" cy="108" r="28" fill="#ffffff" stroke="#E08538" strokeWidth="1.75" />
                     <g transform="translate(388, 96)">
-                      <Heart className="w-6 h-6 text-[#2D4387]" />
+                      <Apple className="w-6 h-6 text-[#2D4387]" />
                     </g>
                     <text x="400" y="168" textAnchor="middle" fill="#2D4387" fontSize="22" fontWeight="700">Nutrition</text>
                   </g>
@@ -200,7 +222,7 @@ export default function GeneralMedicineSpokePage() {
                     <path d="M621.5,101.2 A372,372 0 0 1 754.9,511.6 L559.1,447.5 A166,166 0 0 0 500.8,268.1 Z" fill="#EAEDF5" stroke="#ffffff" strokeWidth="6" />
                     <circle cx="660.6" cy="297.3" r="28" fill="#ffffff" stroke="#E08538" strokeWidth="1.75" />
                     <g transform="translate(648.6, 285.3)">
-                      <BookOpen className="w-6 h-6 text-[#2D4387]" />
+                      <MortarPestleMark className="w-6 h-6 text-[#2D4387]" />
                     </g>
                     <text x="660.6" y="357.3" textAnchor="middle" fill="#2D4387" fontSize="22" fontWeight="700">Ayurveda</text>
                   </g>
@@ -210,7 +232,7 @@ export default function GeneralMedicineSpokePage() {
                     <path d="M752.7,518.3 A372,372 0 0 1 403.6,772.0 L404.0,566.0 A166,166 0 0 0 556.6,455.1 Z" fill="#F7F0E8" stroke="#ffffff" strokeWidth="6" />
                     <circle cx="561.1" cy="603.7" r="28" fill="#ffffff" stroke="#E08538" strokeWidth="1.75" />
                     <g transform="translate(549.1, 591.7)">
-                      <Activity className="w-6 h-6 text-[#2D4387]" />
+                      <PersonStanding className="w-6 h-6 text-[#2D4387]" />
                     </g>
                     <text x="561.1" y="663.7" textAnchor="middle" fill="#2D4387" fontSize="22" fontWeight="700">Yoga</text>
                   </g>
@@ -220,7 +242,7 @@ export default function GeneralMedicineSpokePage() {
                     <path d="M396.4,772.0 A372,372 0 0 1 47.3,518.3 L243.4,455.1 A166,166 0 0 0 396.0,566.0 Z" fill="#EAEDF5" stroke="#ffffff" strokeWidth="6" />
                     <circle cx="238.9" cy="603.7" r="28" fill="#ffffff" stroke="#E08538" strokeWidth="1.75" />
                     <g transform="translate(226.9, 591.7)">
-                      <Sparkles className="w-6 h-6 text-[#2D4387]" />
+                      <Leaf className="w-6 h-6 text-[#2D4387]" />
                     </g>
                     <text x="238.9" y="663.7" textAnchor="middle" fill="#2D4387" fontSize="22" fontWeight="700">Naturopathy</text>
                   </g>
@@ -230,7 +252,7 @@ export default function GeneralMedicineSpokePage() {
                     <path d="M45.1,511.6 A372,372 0 0 1 178.5,101.2 L299.2,268.1 A166,166 0 0 0 240.9,447.5 Z" fill="#F7F0E8" stroke="#ffffff" strokeWidth="6" />
                     <circle cx="139.4" cy="297.3" r="28" fill="#ffffff" stroke="#E08538" strokeWidth="1.75" />
                     <g transform="translate(127.4, 285.3)">
-                      <Microscope className="w-6 h-6 text-[#2D4387]" />
+                      <PillBottle className="w-6 h-6 text-[#2D4387]" />
                     </g>
                     <text x="139.4" y="357.3" textAnchor="middle" fill="#2D4387" fontSize="22" fontWeight="700">Homeopathy</text>
                   </g>
@@ -265,11 +287,11 @@ export default function GeneralMedicineSpokePage() {
         </section>
 
         {/* 3. The Programme at BVH (§3) */}
-        <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                The Programme at BVH
+                The Programme at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
@@ -328,8 +350,8 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 1 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Activity className="w-6 h-6" />
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Bed className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     High-Volume In-Patient Exposure
@@ -343,7 +365,7 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 2 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
                     <Users className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
@@ -358,7 +380,7 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 3 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
                     <Layers className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
@@ -373,7 +395,7 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 4 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
                     <Calendar className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
@@ -388,8 +410,8 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 5 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Microscope className="w-6 h-6" />
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <FlaskConical className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Dedicated Research Support
@@ -403,8 +425,8 @@ export default function GeneralMedicineSpokePage() {
               {/* Card 6 */}
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Heart className="w-6 h-6" />
+                  <div className="w-12 h-12 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Leaf className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Integrative Medicine Environment
@@ -507,106 +529,35 @@ export default function GeneralMedicineSpokePage() {
           centerCaption="Sub-specialty rotation map"
           layout="map"
           items={[
-            { label: "Pulmonology", icon: Activity },
-            { label: "Critical care", icon: Heart },
-            { label: "Gastroenterology", icon: Activity },
-            { label: "Cardiology", icon: Heart },
-            { label: "Neurology", icon: Activity },
-            { label: "Oncology", icon: Activity },
-            { label: "Endocrinology", icon: Activity },
-            { label: "Emergency medicine", icon: Activity },
-            { label: "Infectious diseases", icon: Activity },
+            { label: "Pulmonology" },
+            { label: "Critical care", icon: MonitorActivity },
+            { label: "Gastroenterology", icon: Droplet },
+            { label: "Cardiology", icon: HeartPulse },
+            { label: "Neurology", icon: Brain },
+            { label: "Oncology", icon: Ribbon },
+            { label: "Endocrinology", icon: FlaskConical },
+            { label: "Emergency medicine", icon: Ambulance },
+            { label: "Infectious diseases", icon: Microscope },
           ]}
         />
 
         {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use department/ward/ICU photographs from the 10 July shoot. NBEMS accreditation is judged on infrastructure, so showcase it well. */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Facilities &amp; Infrastructure
-              </h2>
-            <span className="bvh-rule" />
-            </div>
-
-            {/* 5 Icon Tiles matching ss1 */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-3">
-              {[
-                { icon: Bed, label: "Medical wards" },
-                { icon: Activity, label: "Medical ICU and HDU" },
-                { icon: FileText, label: "24x7 pathology and radiology support" },
-                { icon: Building, label: "Seminar room" },
-                { icon: BookOpen, label: "Library and e-resources" },
-              ].map((tile, idx) => {
-                const Icon = tile.icon;
-                return (
-                  <div
-                    key={idx}
-                    className="bg-[#F7F0E8] rounded-2xl p-6 border border-[#efe6da] flex flex-col items-center text-center gap-3"
-                  >
-                    <span className="w-11 h-11 bvh-ring flex-shrink-0">
-                      <Icon className="w-5 h-5 text-[#2D4387]" />
-                    </span>
-                    <span className="font-semibold text-[15px] text-[#2D4387]">
-                      {tile.label}
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-
-            <p className="text-xs sm:text-sm mb-2">
-              <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
-                [bed strength and unit detail to be supplied]
-              </span>
-            </p>
-
-            <details className="mb-8 group">
-              <summary className="cursor-pointer font-semibold text-sm text-[#2D4387] hover:text-[#3C84C1] list-none inline-flex items-center gap-1.5 select-none">
-                <ChevronRight className="w-4 h-4 transition-transform group-open:rotate-90" />
-                <span>Approved copy behind this board</span>
-              </summary>
-              <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-[#1A1A1A] mt-3">
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Medical wards &amp; bed strength - placeholder ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Medical ICU / HDU - placeholder ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Diagnostic support: 24x7 pathology and radiology - confirm/expand ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Seminar room - placeholder ]</span></li>
-                <li>Library and e-resources access for all residents. <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ confirm details ]</span></li>
-              </ul>
-            </details>
-
-            {/* 4-Photo Gallery Strip matching ss1 */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {[
-                "Medical ward",
-                "Medical ICU or HDU",
-                "Seminar room in use",
-                "Library reading area",
-              ].map((title, idx) => (
-                <div
-                  key={idx}
-                  className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#dfe3ec] bg-[#EAEDF5]"
-                >
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt={`${title} - Bhaktivedanta Hospital`}
-                    fill
-                    className="object-cover opacity-35"
-                  />
-                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4 bg-[#EAEDF5]/55">
-                    <strong className="text-sm font-semibold text-[#2D4387] mb-1">
-                      {title}
-                    </strong>
-                    <span className="text-[11px] sm:text-xs text-[#5A5A5A] leading-snug">
-                      Photograph supplied by Bhaktivedanta Hospital &amp; Research Institute
-                    </span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <SpecialtyFacilitiesSection
+          code="GEN-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure. Phase 2; bed and unit detail are pending."
+          columns={3}
+          note="[bed strength and unit detail to be supplied]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: Bed, label: "Medical wards" },
+      { icon: MonitorActivity, label: "Medical ICU and HDU" },
+      { icon: FileText, label: "24x7 pathology and radiology support" },
+      { icon: Presentation, label: "Seminar room" },
+      { icon: BookOpen, label: "Library and e-resources" }
+          ]}
+          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]}
+        />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
         {/* Render as a faculty grid with photographs. Data below carried over from current site - verify and add photos. */}
@@ -675,7 +626,7 @@ export default function GeneralMedicineSpokePage() {
         </section>
 
         {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
@@ -775,13 +726,13 @@ export default function GeneralMedicineSpokePage() {
                 },
                 {
                   year: "Year 2 - Consolidation",
-                  icon: Activity,
+                  icon: ChartNoAxesCombined,
                   description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection, NBEMS Formative Assessment Test (FAT).",
                   marker: "NBEMS Formative Assessment Test (FAT)",
                 },
                 {
                   year: "Year 3 - Mastery",
-                  icon: Award,
+                  icon: GraduationCap,
                   description: "Independent clinical management under supervision, thesis completion and submission, preparation for the DNB Final (Exit) Examination.",
                   marker: "DNB Final (Exit) Examination",
                 },
@@ -822,7 +773,7 @@ export default function GeneralMedicineSpokePage() {
                     </div>
                     <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]"><BookOpen className="w-3.5 h-3.5" />Logbook checkpoint</span>
                     {index < 2 && (
-                      <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />
+                      <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />
                     )}
                   </div>
                 );

@@ -5,36 +5,47 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from "@/components/Footer";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 import {
-  Baby,
-  Activity,
   FileText,
   Heart,
-  Calendar,
-  Building,
   Microscope,
   CheckCircle2,
   ChevronRight,
   ChevronDown,
   User,
-  Mail,
-  Phone,
-  MapPin,
-  Bed,
   Sparkles,
   Send,
   Play,
   Quote,
-  Shield,
-  Stethoscope,
   BookOpen,
+  Stethoscope,
   Search,
-  Award,
-  Users
+  Bed,
+  PersonStanding,
+  Layers,
+  Presentation,
+  Ambulance,
+  MonitorActivity,
+  ChartNoAxesCombined,
+  GraduationCap,
+  Baby,
 } from "lucide-react";
 import { useState } from "react";
+
+function IncubatorIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 13a8 8 0 0 1 16 0" />
+      <path d="M3 14h18M5 14v4m14-4v4M4 18h16" />
+      <circle cx="12" cy="9.5" r="1.5" />
+      <path d="M9 13v-1a3 3 0 0 1 6 0v1" />
+    </svg>
+  );
+}
 
 // Section 7 Faculty Data
 const HOD_DATA = {
@@ -218,26 +229,18 @@ export default function PaediatricsSpokePage() {
         </section>
 
         {/* 3. The Programme at BVH (§3) */}
-        <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                The Programme at BVH
+                The Programme at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
 
-            {/* Week-at-a-glance strip */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
-              {ACADEMIC_SCHEDULE.map((s) => (
-                <div key={s.day} className="min-h-28 p-3.5 bg-white rounded-2xl border-t-[3px] border-[#E08538]">
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">{s.day}</h3>
-                  <p className="text-sm text-[#3b3b3b] leading-snug">{s.activity}</p>
-                </div>
-              ))}
-            </div>
+            <ProgrammeFactsGrid programme="DNB Paediatrics" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" accreditationNote="(DNB Paediatrics curriculum commenced June 2019)" />
             {/* Desktop Table View */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
+            <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
@@ -286,7 +289,7 @@ export default function PaediatricsSpokePage() {
             </div>
 
             {/* Mobile Stacked View */}
-            <div className="md:hidden space-y-3 mb-6">
+            <div style={{ display: "none" }} className="programme-legacy-view md:hidden space-y-3 mb-6">
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Programme</span>
                 <span className="text-sm font-bold text-[#2D4387]">DNB Paediatrics</span>
@@ -347,8 +350,8 @@ export default function PaediatricsSpokePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Activity className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <PersonStanding className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Tertiary Referral Caseload
@@ -361,8 +364,8 @@ export default function PaediatricsSpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Baby className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <IncubatorIcon className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Advanced Level III NICU
@@ -375,8 +378,8 @@ export default function PaediatricsSpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Heart className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Layers className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Broad Sub-Specialty Exposure
@@ -389,8 +392,8 @@ export default function PaediatricsSpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Calendar className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Presentation className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Structured Academics &amp; Research
@@ -514,99 +517,22 @@ export default function PaediatricsSpokePage() {
 
         {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use department/ward/ICU photographs from the 10 July shoot. NBEMS accreditation is judged on infrastructure, so showcase it well. */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Facilities &amp; Infrastructure
-              </h2>
-            <span className="bvh-rule" />
-            </div>
-
-            {/* 5 Icon Tiles matching ss1 */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-3">
-              {[
-                { icon: Bed, label: "Medical wards" },
-                { icon: Activity, label: "Medical ICU and HDU" },
-                { icon: FileText, label: "24x7 pathology and radiology support" },
-                { icon: Building, label: "Seminar room" },
-                { icon: BookOpen, label: "Library and e-resources" },
-              ].map((tile, idx) => {
-                const Icon = tile.icon;
-                return (
-                  <div
-                    key={idx}
-                    className="bg-white rounded-2xl p-6 border border-[#efe6da] flex flex-col items-center text-center gap-3"
-                  >
-                    <span className="w-11 h-11 bvh-ring flex-shrink-0">
-                      <Icon className="w-5 h-5 text-[#2D4387]" />
-                    </span>
-                    <span className="font-semibold text-[15px] text-[#2D4387]">
-                      {tile.label}
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-
-            <p className="text-xs sm:text-sm mb-2">
-              <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
-                [bed strength and unit detail to be supplied]
-              </span>
-            </p>
-
-            <details className="mb-8 group">
-              <summary className="cursor-pointer font-semibold text-sm text-[#2D4387] hover:text-[#3C84C1] list-none inline-flex items-center gap-1.5 select-none">
-                <ChevronRight className="w-4 h-4 transition-transform group-open:rotate-90" />
-                <span>Approved copy behind this board</span>
-              </summary>
-              <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-[#1A1A1A] mt-3">
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Medical wards &amp; bed strength - placeholder ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Medical ICU / HDU - placeholder ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Diagnostic support: 24x7 pathology and radiology - confirm/expand ]</span></li>
-                <li><span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ Seminar room - placeholder ]</span></li>
-                <li>Library and e-resources access for all residents. <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[ confirm details ]</span></li>
-              </ul>
-            </details>
-
-            {/* 4-Photo Gallery Strip matching ss1 */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {[
-                "Medical ward",
-                "Medical ICU or HDU",
-                "Seminar room in use",
-                "Library reading area",
-              ].map((title, idx) => (
-                <div
-                  key={idx}
-                  className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-dashed border-[#c6d1e4] bg-[repeating-linear-gradient(135deg,#e4e9f2_0px,#e4e9f2_12px,#edf0f6_12px,#edf0f6_24px)]"
-                >
-                  {idx === 0 ? (
-                    <iframe
-                      className="absolute inset-0 h-full w-full"
-                      src="https://www.youtube-nocookie.com/embed/1O7jUVysaAU"
-                      title="Paediatrics facilities video - medical ward"
-                      loading="lazy"
-                      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerPolicy="strict-origin-when-cross-origin"
-                      allowFullScreen
-                    />
-                  ) : (
-                    <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                      <Search aria-hidden="true" className="w-7 h-7 text-[#8291af] mb-2" />
-                      <strong className="text-sm font-semibold text-[#2D4387] mb-1">
-                        {title}
-                      </strong>
-                      <span className="text-[11px] sm:text-xs text-[#5A5A5A] leading-snug">
-                        Photograph supplied by Bhaktivedanta Hospital &amp; Research Institute
-                      </span>
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <SpecialtyFacilitiesSection
+          code="PAE-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
+          columns={4}
+          videoId="1O7jUVysaAU"
+          videoTitle="Paediatrics facilities at Bhaktivedanta Hospital"
+          note="[bed counts to be supplied; site narrative notes 35 beds, verify]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: Baby, label: "State-of-the-art NICU and PICU" },
+      { icon: Bed, label: "Paediatric ward" },
+      { icon: FileText, label: "24x7 radiology and pathology" },
+      { icon: Ambulance, label: "Emergency ambulance services" }
+          ]}
+          gallery={["NICU", "PICU", "Paediatric ward", "Paediatric OPD or immunisation clinic"]}
+        />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
                 <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -639,13 +565,22 @@ export default function PaediatricsSpokePage() {
         </section>
 
         {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
             <span className="bvh-rule" />
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
+              {ACADEMIC_SCHEDULE.map((s) => (
+                <div key={s.day} className="min-h-[106px] rounded-xl border-t-2 border-[#E08538] bg-white p-3">
+                  <h3 className="mb-1 font-serif text-sm font-bold text-[#2D4387]">{s.day}</h3>
+                  <p className="text-xs leading-snug text-[#3b3b3b]">{s.activity}</p>
+                </div>
+              ))}
             </div>
 
             {/* Desktop Table (hidden on mobile) */}
@@ -718,12 +653,12 @@ export default function PaediatricsSpokePage() {
             <div className="relative grid grid-cols-1 md:grid-cols-3 gap-4">
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
-                { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 1 - Foundation", icon: Stethoscope, description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
+                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
+                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><stage.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -733,18 +668,18 @@ export default function PaediatricsSpokePage() {
             <h3 className="font-serif font-bold text-xl text-[#2D4387] mt-7 mb-2">How Your Responsibility Grows</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
               {[
-                { step: "1", text: "Observe and assist under a consultant" },
-                { step: "2", text: "Manage assigned cases under supervision" },
-                { step: "3", text: "Lead the care team under supervision" },
+                { step: "1", icon: Bed, text: "Observe and assist on the ward" },
+                { step: "2", icon: MonitorActivity, text: "Manage ward and PICU patients under supervision" },
+                { step: "3", icon: PersonStanding, text: "Lead neonatal and paediatric care under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><item.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Activity } from "lucide-react";
+import SpecialtyIcon from "@/components/SpecialtyIcon";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 
 type SpecialtyPageHeroProps = {
@@ -35,8 +35,8 @@ export default function SpecialtyPageHero({ title, description }: SpecialtyPageH
           </p>
 
           <div className="flex items-center gap-3.5 mb-2">
-            <span className="w-12 h-12 bvh-ring flex-shrink-0">
-              <Activity className="w-6 h-6 text-[#2D4387]" aria-hidden="true" />
+            <span className="h-12 w-12 flex-shrink-0 overflow-hidden rounded-full">
+              <SpecialtyIcon name={title} className="h-full w-full" />
             </span>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif font-semibold !text-white tracking-tight leading-tight">
               {title}

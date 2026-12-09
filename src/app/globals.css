@@ -67,6 +67,70 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
 }
 
+/* Shared compact layout for specialty programme facts and weekly schedules. */
+.programme-reference,
+.schedule-reference {
+  padding-block: 28px !important;
+}
+
+.programme-reference > div,
+.schedule-reference > div {
+  width: 100%;
+  max-width: none;
+}
+
+.programme-reference h2,
+.schedule-reference h2 {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.programme-reference > div > div:first-child,
+.schedule-reference > div > div:first-child {
+  margin-bottom: 14px;
+}
+
+.programme-reference [class*="lg:grid-cols-4"] {
+  gap: 9px;
+  margin-bottom: 12px;
+}
+
+.programme-reference [class*="lg:grid-cols-4"] > div {
+  min-height: 80px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.schedule-reference [class*="lg:grid-cols-6"] {
+  margin-bottom: 14px;
+}
+
+.schedule-reference [class*="lg:grid-cols-6"] > div {
+  min-height: 106px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.schedule-reference table {
+  width: 100%;
+}
+
+.programme-legacy-view {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .programme-reference > div,
+  .schedule-reference > div {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .programme-reference [class*="lg:grid-cols-4"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 /* Specific scale classes for exact compliance */
 .spec-h1 {
   font-size: clamp(28px, 3.5vw, 36px); /* ~32px */

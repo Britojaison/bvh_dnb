@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { DNB_PROGRAMMES } from '@/lib/constants';
+import SpecialtyIcon from '@/components/SpecialtyIcon';
 import {
   ChevronLeft,
   ChevronRight,
@@ -85,7 +86,10 @@ export default function LateralProgrammesMenu() {
                         : 'border-transparent text-[#24375e] hover:border-[#E08538] hover:bg-[#F7F0E8] hover:text-[#2D4387]'
                     }`}
                   >
-                    <span className="min-w-0 flex-1 whitespace-normal break-words pr-2 leading-snug">{prog.shortTitle}</span>
+                    <span className="flex min-w-0 flex-1 items-center gap-2 whitespace-normal break-words pr-2 leading-snug">
+                      <SpecialtyIcon name={prog.shortTitle} className="h-7 w-7 shrink-0" />
+                      <span>{prog.shortTitle}</span>
+                    </span>
                     <span
                         className={`shrink-0 rounded px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${
                         isActive
@@ -216,7 +220,10 @@ export default function LateralProgrammesMenu() {
                           : 'text-[#1C2D4A] hover:bg-[#EAF0F7] font-medium'
                       }`}
                     >
-                      <span className="min-w-0 flex-1 whitespace-normal break-words pr-2 leading-snug">{prog.title}</span>
+                      <span className="flex min-w-0 flex-1 items-center gap-2 whitespace-normal break-words pr-2 leading-snug">
+                        <SpecialtyIcon name={prog.shortTitle} className="h-7 w-7 shrink-0" />
+                        <span>{prog.title}</span>
+                      </span>
                       <span
                         className={`text-[9px] uppercase px-1.5 py-0.5 rounded font-mono ${
                           isActive

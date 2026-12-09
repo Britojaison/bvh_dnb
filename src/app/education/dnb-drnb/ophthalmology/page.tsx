@@ -5,14 +5,12 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from "@/components/Footer";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 import {
   Eye,
-  Activity,
-  Heart,
-  Calendar,
-  Building,
   Microscope,
   CheckCircle2,
   ChevronRight,
@@ -22,11 +20,19 @@ import {
   Phone,
   MapPin,
   Bed,
+  Layers,
+  LampCeiling,
+  Glasses,
+  Stethoscope,
+  ChartNoAxesCombined,
+  GraduationCap,
+  PenLine,
+  Syringe,
+  BookOpen,
   Sparkles,
   Send,
   Play,
   Quote,
-  Users
 } from "lucide-react";
 import { useState } from "react";
 
@@ -155,7 +161,7 @@ export default function OphthalmologySpokePage() {
                 {/* Sub-Specialty Callout: Community Outreach */}
                 <div className="mt-8 p-6 bg-[#EAEDF5] rounded-xl border border-[#dfe3ec] shadow-sm">
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3 flex items-center gap-2">
-                    <Heart className="w-5 h-5 text-[#E08538]" />
+                    <MapPin className="w-5 h-5 text-[#E08538]" />
                     <span>Community Outreach</span>
                   </h3>
                   <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -190,26 +196,18 @@ export default function OphthalmologySpokePage() {
         </section>
 
         {/* 3. The Programme at BVH (§3) */}
-        <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                The Programme at BVH
+                The Programme at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
 
-            {/* Week-at-a-glance strip */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
-              {ACADEMIC_SCHEDULE.map((s) => (
-                <div key={s.day} className="min-h-28 p-3.5 bg-white rounded-2xl border-t-[3px] border-[#E08538]">
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">{s.day}</h3>
-                  <p className="text-sm text-[#3b3b3b] leading-snug">{s.activity}</p>
-                </div>
-              ))}
-            </div>
+            <ProgrammeFactsGrid programme="DNB Ophthalmology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" />
             {/* Desktop Table View */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
+            <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
@@ -253,7 +251,7 @@ export default function OphthalmologySpokePage() {
             </div>
 
             {/* Mobile Stacked View */}
-            <div className="md:hidden space-y-3 mb-6">
+            <div style={{ display: "none" }} className="programme-legacy-view md:hidden space-y-3 mb-6">
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Programme</span>
                 <span className="text-sm font-bold text-[#2D4387]">DNB Ophthalmology</span>
@@ -313,8 +311,8 @@ export default function OphthalmologySpokePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Activity className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Eye className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Exceptional Surgical Volume
@@ -327,8 +325,8 @@ export default function OphthalmologySpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Eye className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <Layers className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Full Sub-Specialty Spread
@@ -341,8 +339,8 @@ export default function OphthalmologySpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Heart className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <MapPin className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Community-Outreach Surgical Exposure
@@ -355,8 +353,8 @@ export default function OphthalmologySpokePage() {
 
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Building className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex items-center justify-center mb-4 border border-[#E08538] group-hover:bg-[#2D4387] group-hover:text-white transition">
+                    <LampCeiling className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Dedicated Ophthalmic Infrastructure
@@ -461,12 +459,12 @@ export default function OphthalmologySpokePage() {
           title="Sub-specialty rotation wheel"
           code="OPH-SUB-01"
           description="Scope diagram in wheel form; specialist areas are shown as a responsive scope wheel."
-          centerTitle="DNB Ophthalmology"
+          centerTitle="DNB|Ophthalmology"
           centerCaption="Sub-specialty rotation wheel"
           items={[
             { label: "Cornea" }, { label: "Vitreo-retina|and ROP" },
             { label: "Glaucoma" }, { label: "Oculoplasty" },
-            { label: "Paediatric ophthalmology|and squint" }, { label: "Comprehensive|ophthalmology" },
+            { label: "Paediatric|ophthalmology|and squint" }, { label: "Comprehensive|ophthalmology" },
           ]}
           panel={{
             title: "Community outreach in the field",
@@ -481,106 +479,21 @@ export default function OphthalmologySpokePage() {
 
         {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use ophthalmic theatre, OPD and equipment photographs from the 10 July shoot. */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Facilities &amp; Infrastructure
-              </h2>
-            <span className="bvh-rule" />
-            </div>
-
-            {/* Showcase Grid with Photographic Cards from 10 July Shoot */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-              {/* Facility 1: Dedicated Ophthalmic Operation Theatre */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <iframe
-                    className="absolute inset-0 h-full w-full"
-                    src="https://www.youtube-nocookie.com/embed/dhh3hTUPGuA"
-                    title="Ophthalmology facilities video"
-                    loading="lazy"
-                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Eye className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Ophthalmic OT Suite</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Surgical Facilities</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Dedicated, state-of-the-art ophthalmic operation theatre.
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 2: Ophthalmic OPD & Diagnostics */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Ophthalmic Out-Patient Department & Diagnostics - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Activity className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Modern Diagnostics</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">OPD &amp; Equipment</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Well-equipped OPD with modern ophthalmic diagnostics. <span className="font-mono text-xs text-[#5A5A5A]">[ list key equipment - placeholder ]</span>
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 3: Ophthalmic Wards & Optical Shop */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Ophthalmic Wards and Optical Shop - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Bed className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">In-Patient &amp; Optical</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Patient Amenities</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Paying and community ophthalmic wards; modern optical shop.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Surgical Wet-Lab */}
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Skills &amp; Wet-Lab Facilities
-                </h3>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-white p-3 rounded-lg border border-[#dfe3ec] mt-2">
-                  [ Skills/wet-lab facilities for surgical training - placeholder ]
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+        <SpecialtyFacilitiesSection
+          code="OPH-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
+          columns={4}
+          videoId="dhh3hTUPGuA"
+          videoTitle="Ophthalmology facilities at Bhaktivedanta Hospital"
+          note="[list key OPD diagnostic equipment ? to be supplied]"
+          equipment={[
+      { icon: LampCeiling, label: "Dedicated state-of-the-art ophthalmic operation theatre" },
+      { icon: Microscope, label: "Well-equipped OPD with modern ophthalmic diagnostics" },
+      { icon: Bed, label: "Paying and community ophthalmic wards" },
+      { icon: Glasses, label: "In-house optical shop" }
+          ]}
+          gallery={["Ophthalmic operation theatre in use", "OPD with diagnostic equipment", "Ophthalmic ward", "Optical shop"]}
+        />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
                 <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -613,13 +526,22 @@ export default function OphthalmologySpokePage() {
         </section>
 
         {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
             <span className="bvh-rule" />
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
+              {ACADEMIC_SCHEDULE.map((s) => (
+                <div key={s.day} className="min-h-[106px] rounded-xl border-t-2 border-[#E08538] bg-white p-3">
+                  <h3 className="mb-1 font-serif text-sm font-bold text-[#2D4387]">{s.day}</h3>
+                  <p className="text-xs leading-snug text-[#3b3b3b]">{s.activity}</p>
+                </div>
+              ))}
             </div>
 
             {/* Desktop Table (hidden on mobile) */}
@@ -693,12 +615,12 @@ export default function OphthalmologySpokePage() {
             <div className="relative grid grid-cols-1 md:grid-cols-3 gap-4">
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
-                { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 1 - Foundation", icon: Stethoscope, description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
+                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
+                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><stage.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -708,18 +630,18 @@ export default function OphthalmologySpokePage() {
             <h3 className="font-serif font-bold text-xl text-[#2D4387] mt-7 mb-2">How Your Responsibility Grows</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
               {[
-                { step: "1", text: "Observe and assist under a consultant" },
-                { step: "2", text: "Manage assigned cases under supervision" },
-                { step: "3", text: "Lead the care team under supervision" },
+                { step: "1", icon: Eye, text: "Observe" },
+                { step: "2", icon: Syringe, text: "Assist" },
+                { step: "3", icon: PenLine, text: "Surgeon under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><item.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 

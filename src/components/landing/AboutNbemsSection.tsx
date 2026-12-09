@@ -1,4 +1,4 @@
-import { Award, BookOpen, ShieldCheck, GraduationCap, CheckCircle2 } from "lucide-react";
+import { Award, FileText, ShieldCheck, Layers, CheckCircle2 } from "lucide-react";
 
 export default function AboutNbemsSection() {
   return (
@@ -21,7 +21,7 @@ export default function AboutNbemsSection() {
             {/* DNB */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#dfe3ec] text-center flex flex-col items-center gap-2 hover:border-[#3C84C1] transition">
               <div className="w-14 h-14 bvh-ring mb-2">
-                <BookOpen className="w-6 h-6" />
+                <FileText className="w-6 h-6" />
               </div>
               <h3 className="font-serif font-semibold text-2xl sm:text-[28px] text-[#2D4387] leading-tight">
                 DNB (Diplomate of National Board)
@@ -53,7 +53,7 @@ export default function AboutNbemsSection() {
             {/* Diploma */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#dfe3ec] text-center flex flex-col items-center gap-2 hover:border-[#3C84C1] transition">
               <div className="w-14 h-14 bvh-ring mb-2">
-                <GraduationCap className="w-6 h-6" />
+                <Layers className="w-6 h-6" />
               </div>
               <h3 className="font-serif font-semibold text-2xl sm:text-[28px] text-[#2D4387] leading-tight">
                 Diploma

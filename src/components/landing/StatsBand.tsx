@@ -35,7 +35,7 @@ const SPEC_STATS: SpecStatItem[] = [
     label: "Eye OPD / yr",
   },
   {
-    icon: Activity,
+    icon: Eye,
     value: 15400,
     suffix: "+",
     label: "Eye surgeries",

@@ -1,30 +1,25 @@
 import {
-  Award,
-  Activity,
-  Hospital,
-  Microscope,
-  CalendarCheck,
-  UserCheck,
-  Heart,
   Building,
   Bed,
+  Award,
   GraduationCap
 } from "lucide-react";
+import Image from "next/image";
 
 interface WhyItem {
-  icon: any;
+  icon: string;
   heading: string;
   line: React.ReactNode;
 }
 
 const WHY_POINTS: WhyItem[] = [
   {
-    icon: Award,
+    icon: "/icons/HUB-ICN-01a.svg",
     heading: "Comprehensive NBEMS Breadth",
     line: "NBEMS-accredited programmes across broad specialties, super-specialties and a diploma - a wide academic spread in one institution.",
   },
   {
-    icon: Activity,
+    icon: "/icons/HUB-ICN-01b.svg",
     heading: "High Clinical Volumes",
     line: (
       <span>
@@ -36,27 +31,27 @@ const WHY_POINTS: WhyItem[] = [
     ),
   },
   {
-    icon: Hospital,
+    icon: "/icons/HUB-ICN-01c.svg",
     heading: "NABH Referral Centre",
     line: "NABH-accredited tertiary-care referral centre serving the Borivali-Dahanu belt of North Mumbai.",
   },
   {
-    icon: Microscope,
+    icon: "/icons/HUB-ICN-01d.svg",
     heading: "Active Research Ecosystem",
     line: "A strong, well-resourced research ecosystem - dedicated Medical Research Department, dual registered Ethics Committees, and extensive clinical-trial experience - giving residents real research training as per NBEMS requirements.",
   },
   {
-    icon: CalendarCheck,
+    icon: "/icons/HUB-ICN-01e.svg",
     heading: "Structured Academics",
     line: "Structured, mentor-led academics with a fixed weekly teaching calendar in every department.",
   },
   {
-    icon: UserCheck,
+    icon: "/icons/HUB-ICN-01f.svg",
     heading: "Resident-First Support",
     line: "Resident-first support: stipend as per (or above) NBEMS norms, accommodation, library and learning resources, and robust welfare and grievance mechanisms.",
   },
   {
-    icon: Heart,
+    icon: "/icons/HUB-ICN-01g.svg",
     heading: "Compassionate Holistic Care",
     line: "A values-driven, patient-centred environment that integrates compassionate, holistic care alongside modern medicine.",
   },
@@ -78,7 +73,6 @@ export default function WhyTrainSection() {
           {/* Grid of Icon Cards: Gold-ringed circular icons on warm cream surface */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
             {WHY_POINTS.map((pt, idx) => {
-              const Icon = pt.icon;
               return (
                 <div
                   key={idx}
@@ -86,9 +80,7 @@ export default function WhyTrainSection() {
                     idx === WHY_POINTS.length - 1 && WHY_POINTS.length % 3 === 1 ? "lg:col-start-2" : ""
                   }`}
                 >
-                  <div className="w-14 h-14 bvh-ring flex-shrink-0 group-hover:bg-[#2D4387] group-hover:text-white group-hover:border-[#2D4387] transition">
-                    <Icon className="w-6 h-6" />
-                  </div>
+                  <Image src={pt.icon} alt="" width={48} height={48} className="h-12 w-12 flex-shrink-0" />
                   <div className="max-w-[38ch]">
                     <h3 className="font-serif font-semibold text-lg text-[#2D4387] mb-2 leading-snug">
                       {pt.heading}

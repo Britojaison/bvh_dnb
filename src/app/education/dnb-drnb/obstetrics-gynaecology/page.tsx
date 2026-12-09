@@ -5,28 +5,36 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from "@/components/Footer";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 import {
-  Heart,
   Activity,
-  Calendar,
-  Building,
+  PersonStanding,
+  Home,
+  MoveUpRight,
+  Presentation,
+  FlaskConical,
+  Bot,
+  LampCeiling,
+  Baby,
+  MonitorActivity,
+  Stethoscope,
+  ChartNoAxesCombined,
+  GraduationCap,
+  Bed,
+  PenLine,
+  BookOpen,
   Microscope,
   CheckCircle2,
   ChevronRight,
   ChevronDown,
   User,
-  Mail,
-  Phone,
-  MapPin,
-  Bed,
-  Sparkles,
   Send,
   Play,
   Quote,
-  Shield,
-  Users
+  Search,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -148,26 +156,18 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 3. The Programme at BVH (§3) */}
-        <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                The Programme at BVH
+                The Programme at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
 
-            {/* Week-at-a-glance strip */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
-              {ACADEMIC_SCHEDULE.map((s) => (
-                <div key={s.day} className="min-h-28 p-3.5 bg-white rounded-2xl border-t-[3px] border-[#E08538]">
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">{s.day}</h3>
-                  <p className="text-sm text-[#3b3b3b] leading-snug">{s.activity}</p>
-                </div>
-              ))}
-            </div>
+            <ProgrammeFactsGrid programme="DNB Obstetrics &amp; Gynaecology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" />
             {/* Desktop Table View */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
+            <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
@@ -211,7 +211,7 @@ export default function ObstetricsGynaecologySpokePage() {
             </div>
 
             {/* Mobile Stacked View */}
-            <div className="md:hidden space-y-3 mb-6">
+            <div style={{ display: "none" }} className="programme-legacy-view md:hidden space-y-3 mb-6">
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Programme</span>
                 <span className="text-sm font-bold text-[#2D4387]">DNB Obstetrics &amp; Gynaecology</span>
@@ -258,137 +258,126 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 4. Why Train in Obstetrics & Gynaecology at BVH (§4) */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Why Train in Obstetrics &amp; Gynaecology at BVH
+        <section className="py-8 sm:py-9 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-4 sm:px-10 lg:px-12">
+            <div className="mb-5">
+              <h2 className="text-[28px] leading-tight font-serif font-semibold text-[#2D4387] tracking-tight">
+                Why Train in Obstetrics &amp; Gynaecology at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
 
             {/* Render as icon cards */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-              <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Heart className="w-6 h-6" />
+            <div className="grid grid-cols-1 gap-3 mb-2.5 md:grid-cols-2 xl:grid-cols-4">
+              <div className="min-h-[120px] p-4 bg-[#F7F0E8] rounded-xl flex items-start gap-3">
+                <div className="flex items-start gap-3">
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex shrink-0 items-center justify-center border border-[#E08538]">
+                    <PersonStanding className="w-5 h-5" />
                   </div>
-                  <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
-                    Full Continuum of Care
+                  <div>
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                    High-volume obstetric exposure
                   </h3>
-                  <p className="text-sm leading-relaxed text-[#1A1A1A]">
+                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
                     High-volume obstetric and gynaecological exposure across the full continuum of women&apos;s healthcare.
                   </p>
+                  </div>
                 </div>
               </div>
 
-              <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Building className="w-6 h-6" />
+              <div className="min-h-[120px] p-4 bg-[#F7F0E8] rounded-xl flex items-start gap-3">
+                <div className="flex items-start gap-3">
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex shrink-0 items-center justify-center border border-[#E08538]">
+                    <Home className="w-5 h-5" />
                   </div>
-                  <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
-                    Dedicated Mother &amp; Child Centre
+                  <div>
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                    Dedicated mother-and-child centre
                   </h3>
-                  <p className="text-sm leading-relaxed text-[#1A1A1A]">
+                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
                     Dedicated mother-and-child centre with modern OTs, NICU and ICU backup.
                   </p>
+                  </div>
                 </div>
               </div>
 
-              <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Activity className="w-6 h-6" />
+              <div className="min-h-[120px] p-4 bg-[#F7F0E8] rounded-xl flex items-start gap-3">
+                <div className="flex items-start gap-3">
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex shrink-0 items-center justify-center border border-[#E08538]">
+                    <MoveUpRight className="w-5 h-5" />
                   </div>
-                  <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
-                    Advanced Laparoscopic Training
+                  <div>
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                    Advanced laparoscopic surgery
                   </h3>
-                  <p className="text-sm leading-relaxed text-[#1A1A1A]">
+                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
                     Strong training in advanced laparoscopic and minimally invasive gynaecological surgery.
                   </p>
+                  </div>
                 </div>
               </div>
 
-              <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Calendar className="w-6 h-6" />
+              <div className="min-h-[120px] p-4 bg-[#F7F0E8] rounded-xl flex items-start gap-3">
+                <div className="flex items-start gap-3">
+                  <div className="w-11 h-11 rounded-full bg-white text-[#2D4387] flex shrink-0 items-center justify-center border border-[#E08538]">
+                    <Presentation className="w-5 h-5" />
                   </div>
-                  <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
-                    Structured Academics &amp; Perinatology
+                  <div>
+                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                    Structured academics and research
                   </h3>
-                  <p className="text-sm leading-relaxed text-[#1A1A1A]">
+                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
                     Structured academics with perinatology meets jointly with Paediatrics, plus research and thesis support.
                   </p>
+                  </div>
                 </div>
               </div>
             </div>
 
             {/* Numbers to confirm */}
-            <div className="p-6 bg-[#EAEDF5] rounded-xl border border-[#dfe3ec] shadow-sm">
-              <h3 className="font-serif font-bold text-sm sm:text-base text-[#2D4387] mb-3 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-[#E08538]" />
-                <span>Numbers to confirm</span>
-              </h3>
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
-                [ Add metrics - annual deliveries, caesarean/normal split, gynae surgeries - placeholders. ]
-              </p>
+            <div className="w-full rounded-lg border border-dashed border-[#d8c4ae] px-3 py-2 text-[11px] leading-relaxed text-[#666] flex items-center gap-1">
+              <Search className="h-4 w-4 shrink-0" />
+              <span>Numbers to confirm: <span className="text-[#9e3028] bg-[#f8e9e7] px-1">[ Add metrics — annual deliveries, caesarean/normal split, gynae surgeries — placeholders. ]</span></span>
             </div>
           </div>
         </section>
 
         {/* 5. Clinical Exposure & Caseload (§5) */}
-        {/* Render as a compact stat strip where figures are supplied. */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-10">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+        {/* Caseload strip remains visibly blocked until approved figures are supplied. */}
+        <section className="py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-4 sm:px-10 lg:px-12">
+            <div className="mb-4">
+              <h2 className="text-[28px] leading-tight font-serif font-semibold text-[#2D4387] tracking-tight">
                 Clinical Exposure &amp; Caseload
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
-            {/* Stat Strip */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
-              <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
-                <span className="text-xs font-semibold text-[#5A5A5A] uppercase tracking-wider block">
-                  Annual deliveries:
-                </span>
-                <span className="text-xl font-bold font-mono text-[#5A5A5A] mt-3 block bg-[#EAEDF5]/60 py-2 px-3 rounded-lg border border-[#dfe3ec]">
-                  [ placeholder ]
-                </span>
-              </div>
-
-              <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
-                <span className="text-xs font-semibold text-[#5A5A5A] uppercase tracking-wider block">
-                  High-risk pregnancies managed / year:
-                </span>
-                <span className="text-xl font-bold font-mono text-[#5A5A5A] mt-3 block bg-[#EAEDF5]/60 py-2 px-3 rounded-lg border border-[#dfe3ec]">
-                  [ placeholder ]
-                </span>
-              </div>
-
-              <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
-                <span className="text-xs font-semibold text-[#5A5A5A] uppercase tracking-wider block">
-                  Gynaecological &amp; laparoscopic surgeries / year:
-                </span>
-                <span className="text-xl font-bold font-mono text-[#5A5A5A] mt-3 block bg-[#EAEDF5]/60 py-2 px-3 rounded-lg border border-[#dfe3ec]">
-                  [ placeholder ]
-                </span>
+            <div className="w-full mb-2.5 rounded-md border-l-[3px] border-[#e08a00] bg-[#fff2dc] px-2.5 py-1.5 text-[11px] leading-relaxed text-[#704b18]">
+              <strong className="mr-1.5">BLOCKED · OBG-STA-01</strong>OBG-STA-01 blocked — no caseload figures supplied yet (OBG HOD). Design the slot now; populate later.
+            </div>
+            <div className="w-full rounded-xl border border-dashed border-[#d8b78b] p-3.5" style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,255,255,.62) 0 8px, transparent 8px 16px)" }}>
+              <span className="mb-1 inline-block rounded-sm border border-dashed border-[#e08a00] px-1.5 py-0.5 text-[9px] font-semibold text-[#704b18]">Blocked — data pending</span>
+              <h3 className="mb-2 font-serif text-base font-semibold text-[#2D4387]">Clinical exposure strip</h3>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                {[
+                  ["Annual deliveries:", "[ placeholder ]"],
+                  ["High-risk pregnancies managed / year:", "[ placeholder ]"],
+                  ["Gynaecological & laparoscopic surgeries / year:", "[ placeholder ]"],
+                ].map(([label, value]) => (
+                  <div key={label} className="min-h-[86px] rounded-lg bg-white p-2.5 text-[11px] leading-relaxed text-[#333]">
+                    <span className="mb-1 block text-lg font-semibold leading-none text-[#b9a17b]">—</span>
+                    {label} <span className="text-[#9e3028] bg-[#f8e9e7] px-1">{value}</span>
+                  </div>
+                ))}
               </div>
             </div>
-
-            {/* Exposure Scope */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl border border-[#dfe3ec] shadow-sm">
-              <strong className="text-base font-serif font-bold text-[#2D4387] block mb-2">
-                Clinical Exposure Scope:
-              </strong>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                antenatal &amp; high-risk obstetrics, labour ward, operative obstetrics, infertility/IUI, minimal-access gynaecology, perinatology.
-              </p>
-            </div>
+            <ul className="w-full list-disc space-y-2 pl-8 pt-3 text-sm leading-relaxed text-[#333]">
+              <li>Annual deliveries: <span className="text-[#9e3028]">[ placeholder ]</span></li>
+              <li>High-risk pregnancies managed / year: <span className="text-[#9e3028]">[ placeholder ]</span></li>
+              <li>Gynaecological &amp; laparoscopic surgeries / year: <span className="text-[#9e3028]">[ placeholder ]</span></li>
+              <li>Exposure: antenatal &amp; high-risk obstetrics, labour ward, operative obstetrics, infertility/IUI, minimal-access gynaecology and perinatology.</li>
+            </ul>
           </div>
         </section>
 
@@ -400,17 +389,17 @@ export default function ObstetricsGynaecologySpokePage() {
           centerCaption="Clinical exposure map"
           layout="map"
           items={[
-            { label: "Antenatal and high-risk obstetrics" }, { label: "Labour ward" },
-            { label: "Operative obstetrics" }, { label: "Infertility and IUI" },
-            { label: "Minimal-access gynaecology" }, { label: "Robotic gynaecological surgery" },
-            { label: "Perinatology" },
+            { label: "Antenatal and high-risk obstetrics", icon: PersonStanding }, { label: "Labour ward", icon: Bed },
+            { label: "Operative obstetrics", icon: LampCeiling }, { label: "Infertility and IUI", icon: FlaskConical },
+            { label: "Minimal-access gynaecology", icon: MoveUpRight }, { label: "Robotic gynaecological surgery", icon: Bot },
+            { label: "Perinatology", icon: PersonStanding },
           ]}
           panel={{
             title: "Gynaecological & Minimal-Access Surgery",
             notice: "Surgical approach comparison and robotic-surgery details require approval before publication.",
             cards: [
-              { label: "Open" }, { label: "Laparoscopic" },
-              { label: "Hysteroscopic" }, { label: "Robotic" },
+              { label: "Open", icon: PenLine }, { label: "Laparoscopic", icon: MoveUpRight },
+              { label: "Hysteroscopic", icon: MoveUpRight }, { label: "Robotic", icon: Bot },
             ],
             closing: "A broad spectrum of gynaecological surgery, including advanced laparoscopic and minimally invasive procedures. Confirm the robotic programme wording before publication.",
           }}
@@ -418,106 +407,23 @@ export default function ObstetricsGynaecologySpokePage() {
 
         {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use labour-ward, OT and mother-and-child photographs from the 10 July shoot. */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Facilities &amp; Infrastructure
-              </h2>
-            <span className="bvh-rule" />
-            </div>
-
-            {/* Showcase Grid with Photographic Cards from 10 July Shoot */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-              {/* Facility 1: Mother & Child Floor */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <iframe
-                  className="absolute inset-0 h-full w-full"
-                  src="https://www.youtube-nocookie.com/embed/qW5e-F1T_tE"
-                  title="Obstetrics and Gynaecology facilities video"
-                  loading="lazy"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Bed className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Mother-and-Child Floor</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">In-Patient Setup</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Dedicated mother-and-child floor with spacious wards.
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 2: Modern Obstetric & Gynaecological OTs */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Obstetric and Gynaecological Operation Theatres - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Activity className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Modern OBG Theatres</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Operative Infrastructure</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Modern obstetric and gynaecological operation theatres.
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 3: NICU & ICU Support */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="NICU and ICU Critical Support - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Building className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Critical Care Support</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Intensive Care</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Excellent NICU and ICU support for high-risk maternal and neonatal cases.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Labour-Room & Diagnostic Infrastructure */}
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Labour-Room Capacity &amp; Monitoring Suites
-                </h3>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-white p-3 rounded-lg border border-[#dfe3ec] mt-2">
-                  [ Labour-room capacity, ultrasound, fetal monitoring, laparoscopy suite - placeholders ]
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+        <SpecialtyFacilitiesSection
+          code="OBG-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
+          columns={3}
+          videoId="qW5e-F1T_tE"
+          videoTitle="Gynaecology facilities at Bhaktivedanta Hospital"
+          note="[labour-room capacity, ultrasound and fetal monitoring to be supplied]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: Home, label: "Dedicated mother-and-child floor with spacious wards" },
+      { icon: LampCeiling, label: "Modern obstetric and gynaecological operation theatres" },
+      { icon: MoveUpRight, label: "Laparoscopy and hysteroscopy" },
+      { icon: Bot, label: "A live robotic surgery programme" },
+      { icon: MonitorActivity, label: "NICU and ICU support" }
+          ]}
+          gallery={["Labour ward", "Obstetric or gynaecological operation theatre", "Mother-and-child ward", "Laparoscopy or robotic console in use"]}
+        />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
                 <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -550,13 +456,22 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
             <span className="bvh-rule" />
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
+              {ACADEMIC_SCHEDULE.map((s) => (
+                <div key={s.day} className="min-h-[106px] rounded-xl border-t-2 border-[#E08538] bg-white p-3">
+                  <h3 className="mb-1 font-serif text-sm font-bold text-[#2D4387]">{s.day}</h3>
+                  <p className="text-xs leading-snug text-[#3b3b3b]">{s.activity}</p>
+                </div>
+              ))}
             </div>
 
             {/* Desktop Table (hidden on mobile) */}
@@ -630,12 +545,12 @@ export default function ObstetricsGynaecologySpokePage() {
             <div className="relative grid grid-cols-1 md:grid-cols-3 gap-4">
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
-                { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 1 - Foundation", icon: Stethoscope, description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
+                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
+                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><stage.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -645,18 +560,18 @@ export default function ObstetricsGynaecologySpokePage() {
             <h3 className="font-serif font-bold text-xl text-[#2D4387] mt-7 mb-2">How Your Responsibility Grows</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
               {[
-                { step: "1", text: "Observe and assist under a consultant" },
-                { step: "2", text: "Manage assigned cases under supervision" },
-                { step: "3", text: "Lead the care team under supervision" },
+                { step: "1", icon: Bed, text: "Observe and assist in the labour ward" },
+                { step: "2", icon: PersonStanding, text: "Conduct deliveries and assist in theatre under supervision" },
+                { step: "3", icon: PenLine, text: "Manage high-risk obstetrics and operate under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><item.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 

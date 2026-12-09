@@ -5,6 +5,8 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import SpecialtyPageHero from "@/components/SpecialtyPageHero";
 import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
+import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
+import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from "@/components/Footer";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 import {
@@ -27,7 +29,18 @@ import {
   Shield,
   Stethoscope,
   Heart,
-  Users
+  Users,
+  BookOpen,
+  LampCeiling,
+  MonitorActivity,
+  Presentation,
+  Search,
+  ChartNoAxesCombined,
+  GraduationCap, Bone, Globe, CircleDot, ScanLine, Ribbon, PersonStanding, Baby,
+  MoveUpRight, Bot, ClipboardCheck, Droplet, PenLine, Eye, Waves, HeartPulse,
+  CalendarDays,
+  Zap,
+  Layers,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -152,26 +165,18 @@ export default function AnaesthesiologySpokePage() {
         </section>
 
         {/* 3. The Programme at BVH (§3) */}
-        <section id="programme-details" className="py-16 sm:py-20 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                The Programme at BVH
+                The Programme at Bhaktivedanta Hospital
               </h2>
             <span className="bvh-rule" />
             </div>
 
-            {/* Week-at-a-glance strip */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
-              {ACADEMIC_SCHEDULE.map((s) => (
-                <div key={s.day} className="min-h-28 p-3.5 bg-white rounded-2xl border-t-[3px] border-[#E08538]">
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">{s.day}</h3>
-                  <p className="text-sm text-[#3b3b3b] leading-snug">{s.activity}</p>
-                </div>
-              ))}
-            </div>
+            <ProgrammeFactsGrid programme="DNB Anaesthesiology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" accreditationNote="(recognised by NBEMS)" />
             {/* Desktop Table View */}
-            <div className="bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
+            <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
@@ -220,7 +225,7 @@ export default function AnaesthesiologySpokePage() {
             </div>
 
             {/* Mobile Stacked View */}
-            <div className="md:hidden space-y-3 mb-6">
+            <div style={{ display: "none" }} className="programme-legacy-view md:hidden space-y-3 mb-6">
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Programme</span>
                 <span className="text-sm font-bold text-[#2D4387]">DNB Anaesthesiology</span>
@@ -296,7 +301,7 @@ export default function AnaesthesiologySpokePage() {
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
                   <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Building className="w-6 h-6" />
+                    <LampCeiling className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Ten Advanced Operation Theatres
@@ -310,7 +315,7 @@ export default function AnaesthesiologySpokePage() {
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
                   <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Heart className="w-6 h-6" />
+                    <MonitorActivity className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Beyond the Operating Room
@@ -324,7 +329,7 @@ export default function AnaesthesiologySpokePage() {
               <div className="p-6 bg-[#F7F0E8] rounded-xl border border-[#dfe3ec] hover:border-[#3C84C1]/50 transition group shadow-sm flex flex-col justify-between">
                 <div>
                   <div className="w-12 h-12 rounded-lg bg-white text-[#3C84C1] flex items-center justify-center mb-4 shadow-sm border border-[#dfe3ec] group-hover:bg-[#2D4387] group-hover:text-white transition">
-                    <Calendar className="w-6 h-6" />
+                    <Presentation className="w-5 h-5" />
                   </div>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2 leading-snug">
                     Active Academic Environment
@@ -339,7 +344,7 @@ export default function AnaesthesiologySpokePage() {
             {/* Numbers to confirm */}
             <div className="p-6 bg-[#EAEDF5] rounded-xl border border-[#dfe3ec] shadow-sm">
               <h3 className="font-serif font-bold text-sm sm:text-base text-[#2D4387] mb-3 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-[#E08538]" />
+                <Search className="w-4 h-4 text-[#5A5A5A]" />
                 <span>Numbers to confirm</span>
               </h3>
               <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
@@ -415,117 +420,36 @@ export default function AnaesthesiologySpokePage() {
           centerCaption="Clinical exposure map"
           layout="map"
           items={[
-            { label: "General surgery" }, { label: "Obstetric anaesthesia" },
-            { label: "Ophthalmic and ENT surgery" }, { label: "Onco and orthopaedic surgery" },
-            { label: "Urology, neuro and cardiovascular surgery" },
-            { label: "Paediatric and neonatal anaesthesia" },
-            { label: "Endoscopy, IR and cath-lab suites" },
-            { label: "Pre-operative assessment" },
+            { label: "General surgery", icon: LampCeiling }, { label: "Obstetric anaesthesia", icon: PersonStanding },
+            { label: "Ophthalmic and ENT surgery", icon: Eye }, { label: "Onco and orthopaedic surgery", icon: Bone },
+            { label: "Urology, neuro and cardiovascular surgery", icon: HeartPulse },
+            { label: "Paediatric and neonatal anaesthesia", icon: Baby },
+            { label: "Endoscopy, IR and cath-lab suites", icon: ScanLine },
+            { label: "Pre-operative assessment", icon: ClipboardCheck },
           ]}
         />
 
         {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use operation-theatre and equipment photographs from the 10 July shoot. */}
-        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl mb-12">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                Facilities &amp; Infrastructure
-              </h2>
-            <span className="bvh-rule" />
-            </div>
-
-            {/* Showcase Grid with Photographic Cards from 10 July Shoot */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-              {/* Facility 1: Ten State-of-the-Art Operation Theatres */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <iframe
-                  className="absolute inset-0 h-full w-full"
-                  src="https://www.youtube-nocookie.com/embed/ypJpDiEw34Y"
-                  title="Anaesthesiology facilities video"
-                  loading="lazy"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Building className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">10 Major OT Complex</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Surgical Suites</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Ten state-of-the-art operation theatres.
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 2: Advanced Anaesthesia & Monitoring Technology */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Advanced Anaesthesia Workstations and Monitoring - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Activity className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Advanced Workstations</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Equipment &amp; Airway</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Modern anaesthesia machines, multi-para monitors, ultrasound, peripheral nerve stimulators, video and fibre-optic laryngoscopes.
-                  </p>
-                </div>
-              </div>
-
-              {/* Facility 3: Suites Coverage */}
-              <div className="bg-white rounded-2xl border border-[#dfe3ec] overflow-hidden shadow-sm hover:shadow-md transition group">
-                <div className="relative aspect-[16/10] bg-gray-100 overflow-hidden">
-                  <Image
-                    src={PLACEHOLDER_IMAGE}
-                    alt="Endoscopy and Cath-Lab Anaesthesia - Bhaktivedanta Hospital"
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center gap-2">
-                    <Stethoscope className="w-5 h-5 text-[#E08538]" />
-                    <span className="font-semibold text-sm drop-shadow">Suites Coverage</span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold text-[#2D4387] block mb-1 uppercase tracking-wider">Beyond the OT</span>
-                  <p className="text-sm text-gray-700 bg-[#EAEDF5]/60 p-3 rounded-lg border border-[#dfe3ec]">
-                    Anaesthesia coverage for endoscopy, interventional radiology and cath-lab suites.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* PACU & Pre-Anaesthesia Clinic */}
-            <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#dfe3ec] shadow-sm flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#3C84C1] flex items-center justify-center flex-shrink-0 shadow-sm border border-[#dfe3ec]">
-                <Sparkles className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <div className="flex-grow">
-                <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1">
-                  Post-Anaesthesia Care Unit &amp; Pre-Anaesthesia Clinic
-                </h3>
-                <p className="text-sm font-mono text-[#5A5A5A] bg-white p-3 rounded-lg border border-[#dfe3ec] mt-2">
-                  [ Post-anaesthesia care unit / pre-anaesthesia clinic details - placeholders ]
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+        <SpecialtyFacilitiesSection
+          code="ANA-EQP-01"
+          description="Facilities and equipment board: icon tiles built in HTML. The supplied PNG lists fifteen theatres, nine modular; the confirmed total is ten."
+          columns={4}
+          videoId="ypJpDiEw34Y"
+          videoTitle="Anaesthesiology facilities at Bhaktivedanta Hospital"
+          note="[post-anaesthesia care unit and pre-anaesthesia clinic detail to be supplied]"
+          approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
+          equipment={[
+      { icon: LampCeiling, label: "Ten state-of-the-art operation theatres" },
+      { icon: Activity, label: "Modern anaesthesia machines" },
+      { icon: MonitorActivity, label: "Multi-para monitors" },
+      { icon: Stethoscope, label: "Ultrasound" },
+      { icon: Zap, label: "Peripheral nerve stimulators" },
+      { icon: MoveUpRight, label: "Video and fibre-optic laryngoscopes" },
+      { icon: Layers, label: "Anaesthesia coverage for endoscopy, interventional radiology and cath-lab suites" }
+          ]}
+          gallery={["Modular operation theatre", "Anaesthesia workstation and monitors", "Ultrasound-guided regional technique", "Pre-anaesthesia assessment clinic"]}
+        />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
                 <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -558,13 +482,22 @@ export default function AnaesthesiologySpokePage() {
         </section>
 
         {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
-        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
             <span className="bvh-rule" />
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
+              {ACADEMIC_SCHEDULE.map((s) => (
+                <div key={s.day} className="min-h-[106px] rounded-xl border-t-2 border-[#E08538] bg-white p-3">
+                  <h3 className="mb-1 font-serif text-sm font-bold text-[#2D4387]">{s.day}</h3>
+                  <p className="text-xs leading-snug text-[#3b3b3b]">{s.activity}</p>
+                </div>
+              ))}
             </div>
 
             {/* Desktop Table (hidden on mobile) */}
@@ -643,7 +576,7 @@ export default function AnaesthesiologySpokePage() {
                 { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
-                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
+                  <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring">{stage.year.startsWith("Year 1") ? <Stethoscope className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : stage.year.startsWith("Year 2") ? <ChartNoAxesCombined className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <GraduationCap className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span>
                   <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-2">{stage.year}</h3>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed">{stage.description}</p>
                   {stage.marker && <span className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387] leading-tight"><span className="w-1.5 h-1.5 rounded-full bg-[#E08538] flex-shrink-0" />{stage.marker}</span>}
@@ -658,13 +591,13 @@ export default function AnaesthesiologySpokePage() {
                 { step: "3", text: "Lead the care team under supervision" },
               ].map((item, index) => (
                 <div key={item.step} className={`relative p-4 bg-[#EAEDF5] rounded-2xl ${index === 0 ? "md:mb-0" : index === 1 ? "md:mb-5" : "md:mb-10"}`}>
-                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
+                  <div className="flex items-center gap-2.5"><span className="w-7 h-7 rounded-full bg-[#2D4387] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">{item.step}</span><span className="w-11 h-11 bvh-ring flex-shrink-0">{index === 0 ? <Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : index === 1 ? <PenLine className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <MonitorActivity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span><p className="font-semibold text-sm text-[#2D4387] leading-snug">{item.text}</p></div>
                   <span className="inline-flex items-center gap-1.5 mt-3 ml-9 px-3 py-1 rounded-full border border-[#2D4387] bg-white text-xs font-semibold text-[#2D4387]">Logbook checkpoint</span>
-                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-5 top-1/2 z-20 w-6 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
+                  {index < 2 && <span aria-hidden="true" className="hidden md:block absolute -right-3 top-1/2 z-20 w-2 h-0.5 bg-[#3C84C1] rotate-[-25deg]" />}
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><Activity className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
           </div>
         </section>
 
