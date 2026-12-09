@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import SpecialtyIcon from "@/components/SpecialtyIcon";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 
 type SpecialtyPageHeroProps = {
@@ -34,14 +33,9 @@ export default function SpecialtyPageHero({ title, description }: SpecialtyPageH
             <span>{title}</span>
           </p>
 
-          <div className="flex items-center gap-3.5 mb-2">
-            <span className="h-12 w-12 flex-shrink-0 overflow-hidden rounded-full">
-              <SpecialtyIcon name={title} className="h-full w-full" />
-            </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif font-semibold !text-white tracking-tight leading-tight">
-              {title}
-            </h1>
-          </div>
+          <h1 className="mb-2 text-2xl font-serif font-semibold !text-white tracking-tight leading-tight sm:text-3xl md:text-4xl">
+            {title}
+          </h1>
           <span className="bvh-grule mb-4" />
           <p className="text-base sm:text-[17px] text-[#e6ebf7] font-normal leading-relaxed max-w-3xl mb-5">
             {description}

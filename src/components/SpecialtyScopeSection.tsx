@@ -16,6 +16,7 @@ type ExtraPanel = {
   notice?: string;
   cards: ScopeItem[];
   closing?: string;
+  closingIcon?: ScopeIcon;
 };
 
 type SpecialtyScopeSectionProps = {
@@ -89,7 +90,20 @@ function wrapLines(values: string[], maxChars: number) {
   const lines: string[] = [];
   for (const value of values) {
     let line = "";
-    for (const word of value.trim().split(/\s+/)) {
+    const words = value.trim().split(/\s+/).flatMap((word) => {
+      if (word.length <= maxChars) return [word];
+      const hyphen = word.indexOf("-");
+      if (hyphen > 0 && hyphen < word.length - 1) {
+        const firstPart = `${word.slice(0, hyphen)}-`;
+        const secondPart = word.slice(hyphen + 1);
+        if (firstPart.length <= maxChars && secondPart.length <= maxChars) {
+          return [firstPart, secondPart];
+        }
+      }
+      const chunks = word.match(new RegExp(`.{1,${maxChars}}`, "g")) ?? [word];
+      return chunks;
+    });
+    for (const word of words) {
       const candidate = line ? `${line} ${word}` : word;
       if (line && candidate.length > maxChars) {
         lines.push(line);
@@ -105,7 +119,7 @@ function wrapLines(values: string[], maxChars: number) {
 
 function ScopeWheel({ title, centerTitle, centerCaption, items }: Pick<SpecialtyScopeSectionProps, "title" | "centerTitle" | "centerCaption" | "items">) {
   const slice = 360 / items.length;
-  const labelMaxChars = items.length <= 6 ? 15 : items.length <= 8 ? 12 : 10;
+  const labelMaxChars = items.length <= 6 ? 15 : items.length <= 8 ? 14 : 10;
   const labelFontSize = items.length <= 6 ? 9 : 8;
   return (
     <div className="mx-auto w-full max-w-[560px]">
@@ -180,6 +194,7 @@ function ScopeMap({ centerTitle, centerCaption, items }: Pick<SpecialtyScopeSect
 }
 
 function FollowUpPanel({ panel }: { panel: ExtraPanel }) {
+  const ClosingIcon = panel.closingIcon ?? iconForLabel(panel.closing ?? "");
   return (
     <div className="mx-auto mt-5 max-w-5xl">
       {panel.notice && <div className="mb-4 rounded-md border-l-4 border-[#e8792e] bg-[#fff2dc] px-3 py-2 text-xs text-[#704b18]"><strong className="mr-2">AWAITING CONFIRMATION</strong>{panel.notice}</div>}
@@ -196,7 +211,7 @@ function FollowUpPanel({ panel }: { panel: ExtraPanel }) {
           );
         })}
       </div>
-      {panel.closing && <p className="mt-3 rounded-xl bg-[#F7F0E8] px-4 py-3 text-sm text-[#333]">{panel.closing}</p>}
+      {panel.closing && <div className="mt-3 flex items-center gap-3 rounded-xl bg-[#F7F0E8] px-4 py-3 text-sm text-[#333]"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#e8792e] bg-white text-[#2D4387]"><ClosingIcon size={18} aria-hidden={true} /></span><p>{panel.closing}</p></div>}
     </div>
   );
 }

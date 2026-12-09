@@ -10,13 +10,28 @@ import SpecialtyScopeSection from "@/components/SpecialtyScopeSection";
 import SpecialtyFacilitiesSection from "@/components/SpecialtyFacilitiesSection";
 import ProgrammeFactsGrid from "@/components/ProgrammeFactsGrid";
 import Footer from '@/components/Footer';
+import {
+  RadClock,
+  RadDexa,
+  RadDrainage,
+  RadEmbolisation,
+  RadFaculty,
+  RadMammography,
+  RadModality,
+  RadMonitor,
+  RadMri,
+  RadPetCt,
+  RadUltrasound,
+  RadVascular,
+  RadVessel,
+  RadXray,
+} from "@/components/radio-diagnosis-icons";
 
 import {
   ChevronRight,
   ChevronDown,
   Quote,
   Calendar,
-  Clock,
   Award,
   CheckCircle2,
   FileText,
@@ -38,17 +53,11 @@ import {
   Scan,
   Radio,
   FileCheck,
-  Stethoscope,
   Microscope,
-  MoveUpRight,
   Presentation,
-  CircleDot,
   ChartNoAxesCombined,
   PenLine,
   MonitorActivity,
-  Users,
-  Droplet,
-  Bone,
 } from 'lucide-react';
 
 interface AcademicScheduleItem {
@@ -311,7 +320,7 @@ export default function RadioDiagnosisPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Scan className="w-6 h-6 text-[#E08538]" />
+                <RadClock className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 High-volume, round-the-clock exposure across X-ray, ultrasound, CT, mammography, DEXA and PET-CT.
@@ -320,7 +329,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <MoveUpRight className="w-6 h-6 text-[#E08538]" />
+                <RadVessel className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Dedicated interventional radiology services, including DSA and vascular/neuro-interventional procedures.
@@ -329,7 +338,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Users className="w-6 h-6 text-[#E08538]" />
+                <RadFaculty className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 Fellowship-trained faculty and a structured, examination-oriented academic schedule.
@@ -338,7 +347,7 @@ export default function RadioDiagnosisPage() {
 
             <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
               <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <CircleDot className="w-6 h-6 text-[#E08538]" />
+                <RadModality className="w-6 h-6 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
                 An expanding modality base, including the introduction of MRI.
@@ -374,19 +383,20 @@ export default function RadioDiagnosisPage() {
   centerTitle="Diploma in|Radio Diagnosis"
   centerCaption="Modality map"
   items={[
-    { label: "X-ray", icon: Scan }, { label: "Ultrasound and|Doppler", icon: Scan },
-    { label: "CT", icon: Scan }, { label: "MRI", icon: CircleDot },
-    { label: "PET-CT", icon: CircleDot }, { label: "DSA and|interventional", icon: MoveUpRight },
-    { label: "DEXA", icon: Activity }, { label: "Mammography", icon: Scan },
+    { label: "X-ray", icon: RadXray }, { label: "Ultrasound and|Doppler", icon: RadUltrasound },
+    { label: "CT", icon: RadModality }, { label: "MRI", icon: RadMri },
+    { label: "PET-CT", icon: RadPetCt }, { label: "DSA and|interventional", icon: RadVessel },
+    { label: "DEXA", icon: RadDexa }, { label: "Mammography", icon: RadMammography },
   ]}
   panel={{
     title: "Interventional Radiology",
     notice: "Interventional capabilities need confirmation against the approved diploma scope.",
     cards: [
-      { label: "Image-guided biopsy", icon: CircleDot }, { label: "Drainage", icon: Droplet },
-      { label: "Embolisation", icon: Droplet }, { label: "Angiography", icon: MoveUpRight },
-      { label: "Vascular and neuro-interventional work", icon: Activity },
+      { label: "Image-guided biopsy", icon: RadMri }, { label: "Drainage", icon: RadDrainage },
+      { label: "Embolisation", icon: RadEmbolisation }, { label: "Angiography", icon: RadVessel },
+      { label: "Vascular and neuro-interventional work", icon: RadVascular },
     ],
+    closingIcon: RadMonitor,
     closing: "A dedicated interventional service may include image-guided biopsy, drainage, embolisation and angiography. Confirm the available services before publication.",
   }}
 />
@@ -401,16 +411,16 @@ export default function RadioDiagnosisPage() {
           note="[PACS, reporting workstations and teaching archive to be supplied]"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: Scan, label: "X-ray" },
-      { icon: CircleDot, label: "CT" },
-      { icon: CircleDot, label: "PET-CT" },
-      { icon: Stethoscope, label: "Ultrasound" },
-      { icon: Bone, label: "DEXA" },
-      { icon: User, label: "Mammography" },
-      { icon: Clock, label: "24x7 imaging" },
-      { icon: CircleDot, label: "MRI now in service" },
-      { icon: MoveUpRight, label: "Digital subtraction angiography" },
-      { icon: MonitorActivity, label: "Interventional radiology suite" }
+      { icon: RadXray, label: "X-ray" },
+      { icon: RadModality, label: "CT" },
+      { icon: RadPetCt, label: "PET-CT" },
+      { icon: RadUltrasound, label: "Ultrasound" },
+      { icon: RadDexa, label: "DEXA" },
+      { icon: RadMammography, label: "Mammography" },
+      { icon: RadClock, label: "24x7 imaging" },
+      { icon: RadMri, label: "MRI now in service" },
+      { icon: RadVessel, label: "Digital subtraction angiography" },
+      { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
           gallery={["CT suite", "MRI suite", "Ultrasound room", "Interventional radiology suite or reporting room"]}
         />

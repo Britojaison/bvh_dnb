@@ -193,15 +193,6 @@ export default function ExploreProgrammesWheel() {
                           {line}
                         </text>
                       ))}
-                      <text
-                        x={w.cx}
-                        y={w.subY}
-                        textAnchor="middle"
-                        fill="#5A5A5A"
-                        fontSize="14.5"
-                      >
-                        {w.shortPath}
-                      </text>
                     </Link>
 
                     <line
