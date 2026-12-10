@@ -41,32 +41,25 @@ import { useState } from "react";
 // Section 7 Faculty Data from document
 const HOD_DATA = {
   name: "Dr. Yogini Patil",
-  designation: "HOD & Consultant Obstetrician & Gynaecologist",
-  qualification: "MS (OBG), DGO, FCPS (Obstetrics & Gynaecology)",
-  experience: "20 years+",
+  designation: "Senior Consultant & Head",
+  qualification: "MBBS, MS (Obstetrics & Gynaecology), DGO, FCPS",
+  experience: "21+ years",
   photo: PLACEHOLDER_IMAGE,
 };
 
 const FACULTY_MEMBERS = [
   {
     name: "Dr. Kamalapriya Thiyagarajan",
-    designation: "Consultant Obstetrician & Gynaecologist",
-    qualification: "MD (Obstetrics & Gynaecology), DGO",
-    experience: "20 years+",
+    designation: "Senior Consultant",
+    qualification: "MBBS, MD (Obstetrics & Gynaecology), DGO",
+    experience: "24+ years",
     photo: PLACEHOLDER_IMAGE,
   },
   {
     name: "Dr. Vaishali Choudhari",
-    designation: "Consultant Obstetrician & Gynaecologist",
-    qualification: "MD (Obstetrics & Gynaecology)",
-    experience: "17 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Prashant Bhamre",
-    designation: "Consultant Gynaecologist & Laparoscopic Surgeon",
-    qualification: "MBBS, MD (Obstetrics & Gynaecology), DGO; Dip. Endoscopic Gynaecology",
-    experience: "29 years+",
+    designation: "Consultant",
+    qualification: "MBBS, MD (Obstetrics & Gynaecology)",
+    experience: "19+ years",
     photo: PLACEHOLDER_IMAGE,
   },
 ];

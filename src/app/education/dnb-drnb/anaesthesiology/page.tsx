@@ -47,46 +47,18 @@ import { useState } from "react";
 // Section 7 Faculty Data from document
 const HOD_DATA = {
   name: "Dr. Kshama Shah",
-  designation: "Head of Department & Consultant Anaesthesiologist",
-  qualification: "MBBS, MD (Anaesthesia); BLS & ACLS Instructor (American Heart Association)",
-  experience: "25 years+",
+  designation: "Senior Consultant & Head",
+  qualification: "MBBS, MD, DA",
+  experience: "29+ years",
   photo: PLACEHOLDER_IMAGE,
 };
 
 const FACULTY_MEMBERS = [
   {
     name: "Dr. Shilpa Tiwaskar",
-    designation: "Consultant Anaesthesiologist",
-    qualification: "MBBS, MD (Anaesthesia); BLS & ACLS Instructor (American Heart Association)",
-    experience: "23 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Jyotsna Karande",
-    designation: "Consultant Anaesthesiologist",
-    qualification: "MBBS, DA; BLS, ACLS Provider",
-    experience: "16 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Vivek Kulkarni",
-    designation: "Consultant Anaesthesiologist",
-    qualification: "MBBS, MD (Anaesthesia & Critical Care)",
-    experience: "15 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Rahul Ranade",
-    designation: "Consultant Anaesthesiologist",
-    qualification: "MBBS, MD (Anaesthesia)",
-    experience: "9 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Priyanka Reddy",
-    designation: "Consultant Anaesthesiologist",
-    qualification: "MBBS, MD (Anaesthesia)",
-    experience: "11 years+",
+    designation: "Senior Consultant",
+    qualification: "MBBS, MD (Anaesthesiology)",
+    experience: "27+ years",
     photo: PLACEHOLDER_IMAGE,
   },
 ];

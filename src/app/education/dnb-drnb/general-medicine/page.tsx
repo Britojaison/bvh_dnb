@@ -62,60 +62,25 @@ function MortarPestleMark({ className }: { className?: string }) {
 // Section 7 Faculty Data from document
 const HOD_DATA = {
   name: "Dr. Dhaval Dalal",
-  designation: "HOD & Senior Consultant, Internal Medicine",
-  qualification: "MD (Internal Medicine)",
-  experience: "32 years+",
+  designation: "Senior Consultant & Head",
+  qualification: "MBBS, MD (General Medicine)",
+  experience: "36+ years",
   photo: PLACEHOLDER_IMAGE,
 };
 
 const FACULTY_MEMBERS = [
   {
-    name: "Dr. Suraj Purushotthaman",
-    designation: "Consultant Internal Medicine and Chief Intensivist",
-    qualification: "MD, DNB, EDIC (European Diploma in Intensive Care)",
-    experience: "18 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Falguni Parikh",
-    designation: "Senior Consultant, General Medicine",
-    qualification: "MBBS, MD (General Medicine), DNB (General Medicine)",
-    experience: "29 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Prashant Patil",
-    designation: "Consultant Physician & Intensivist",
-    qualification: "MBBS, DNB (Internal Medicine), FCPS, MD; Fellowship in General Infectious Diseases (CMC Vellore)",
-    experience: "15 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Priyank Dumade",
-    designation: "Consultant Physician & Intensivist",
-    qualification: "MD (Medicine)",
-    experience: "5 years+",
+    name: "Dr. Suraj Purushothaman",
+    designation: "Senior Consultant & Head (Critical Care Medicine)",
+    qualification: "MBBS, MD (General Medicine), DNB (Internal Medicine), EDIC",
+    experience: "22+ years",
     photo: PLACEHOLDER_IMAGE,
   },
   {
     name: "Dr. Namrata Rao",
-    designation: "Consultant, Internal Medicine",
-    qualification: "MD (Internal Medicine)",
-    experience: "12 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Swapnil Gautam",
-    designation: "Consultant, General Medicine; Infectious Disease Specialist & Intensivist",
-    qualification: "MD, DNB, MRCP (London), MRCPE (Edinburgh), MRCPS (Glasgow), PG Diploma in Infectious Diseases",
-    experience: "14 years+",
-    photo: PLACEHOLDER_IMAGE,
-  },
-  {
-    name: "Dr. Pramodini Shankaran",
-    designation: "Consultant Rheumatologist",
-    qualification: "MD, Rheumatologist",
-    experience: "25 years+",
+    designation: "Consultant",
+    qualification: "MBBS, MD (General Medicine)",
+    experience: "17+ years",
     photo: PLACEHOLDER_IMAGE,
   },
 ];

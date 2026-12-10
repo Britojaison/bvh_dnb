@@ -69,30 +69,24 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Sandeep Patil',
-  designation: 'HOD, Cardiology & Consultant Interventional Cardiologist',
-  qualification: 'MD (Internal Medicine), DNB (Internal Medicine), DM (Cardiology), FESC',
-  experience: '15 years+',
+  designation: 'Consultant & Head',
+  qualification: 'MBBS, MD (General Medicine), DM (Cardiology)',
+  experience: '17+ years',
   isHod: true,
 };
 
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Harminder Singh',
-    designation: 'Consultant Interventional Cardiologist',
-    qualification: 'MD (Medicine), DM (Cardiology - AIIMS), FACC, FCSI, FESC',
-    experience: '40 years+',
+    designation: 'Senior Consultant',
+    qualification: 'MBBS, MD (General Medicine), DM (Cardiology-AIIMS), FACC',
+    experience: '26+ years',
   },
   {
     name: 'Dr. Nitinkumar Abdagire',
-    designation: 'Consultant Interventional Cardiologist',
-    qualification: 'MD, DM (Cardiology), DNB (Cardiology)',
-    experience: '5 years+',
-  },
-  {
-    name: 'Dr. Yogesh Shilimkar',
-    designation: 'Associate Consultant, Cardiology',
-    qualification: 'MBBS, MD (General Medicine), DM (Cardiology)',
-    experience: '3 years+',
+    designation: 'Consultant',
+    qualification: 'MBBS, MD (Pediatrics), DM (Cardiology), DNB (Cardiology)',
+    experience: '8+ years',
   },
 ];
 
@@ -356,8 +350,8 @@ export default function CardiologyPage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">hodData.name</h3>
-                <p className="text-sm text-[#1A1A1A]">hodData.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{hodData.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{hodData.qualification}</p><p>{hodData.experience}</p></div>
               </div>
             </div>

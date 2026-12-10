@@ -99,24 +99,24 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Vikash Kumar',
-  designation: 'HOD & Consultant Urologist',
-  qualification: 'MS (General Surgery), DNB (Surgery), MCh (Urology)',
-  experience: '14 years+',
+  designation: 'Consultant & Head',
+  qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
+  experience: '18+ years',
   isHod: true,
 };
 
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Siva Prasad Gourabathini',
-    designation: 'Consultant Urologist',
-    qualification: 'MS (General Surgery), MCh (Urology)',
-    experience: '20 years+',
+    designation: 'Senior Consultant',
+    qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
+    experience: '21+ years',
   },
   {
     name: 'Dr. Ajaykumar Gajengi',
-    designation: 'Consultant Urologist',
-    qualification: 'MS (General Surgery), MCh (Urology)',
-    experience: '7 years+',
+    designation: 'Consultant',
+    qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
+    experience: '12+ years',
   },
 ];
 
@@ -384,8 +384,8 @@ export default function UrologyPage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">hodData.name</h3>
-                <p className="text-sm text-[#1A1A1A]">hodData.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{hodData.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{hodData.qualification}</p><p>{hodData.experience}</p></div>
               </div>
             </div>

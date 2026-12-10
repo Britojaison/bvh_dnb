@@ -100,72 +100,18 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Ankush Govindwar',
-  designation: 'HOD & Consultant Radiologist',
-  qualification: 'MBBS, DMRD, DNB (Radiology)',
-  experience: '8 years+',
+  designation: 'Consultant & Head',
+  qualification: 'MBBS, DMRD, DNB (Radio Diagnosis)',
+  experience: '12+ years',
   isHod: true,
 };
 
 const facultyList: FacultyMember[] = [
   {
-    name: 'Dr. Gaurav Gangwani',
-    designation: 'Consultant Interventional Radiologist',
-    qualification: 'MBBS, DNB, FIVR',
-    experience: '7 years+',
-  },
-  {
-    name: 'Dr. Nikhil Karnik',
-    designation: 'Consultant Interventional Neuro-Radiologist',
-    qualification: 'MBBS, DNB (Radio Diagnosis), DMRE; Fellowship in Interventional Neuroradiology (KEM)',
-    experience: '17 years+',
-  },
-  {
-    name: 'Dr. Khushal Pawar',
-    designation: 'Consultant Interventional Radiologist',
-    qualification: 'MBBS, MD (Radio Diagnosis)',
-    experience: '10 years+',
-  },
-  {
-    name: 'Dr. Abhijeet Soni',
-    designation: 'Consultant Interventional Radiologist',
-    qualification: 'MBBS, DNB (Radio Diagnosis)',
-    experience: '29 years+',
-  },
-  {
-    name: 'Dr. Ruchi Garg',
-    designation: 'Consultant Radiologist',
-    qualification: 'MBBS, DNB (Radio Diagnosis)',
-    experience: '6 years+',
-  },
-  {
-    name: 'Dr. Pawan Parmar',
-    designation: 'Consultant Radiologist',
-    qualification: 'MBBS, DMRD',
-    experience: '5 years+',
-  },
-  {
-    name: 'Dr. Chandrakant Kamble',
-    designation: 'Consultant Vascular & Interventional Radiologist',
-    qualification: 'MBBS, MD, DNB, FVIR',
-    experience: '7 years+',
-  },
-  {
-    name: 'Dr. Amarsingh Yadav',
-    designation: 'Consultant Radiologist',
-    qualification: 'MBBS, DMRE',
-    experience: '8 years+',
-  },
-  {
     name: 'Dr. Nilesh Suryawanshi',
-    designation: 'Associate Consultant, Radiology',
-    qualification: 'MBBS, DNB (Radio-Diagnosis)',
-    experience: '4 years+',
-  },
-  {
-    name: 'Dr. Anoop Shetty',
-    designation: 'Consultant Radiologist',
+    designation: 'Associate Consultant',
     qualification: 'MBBS, DNB (Radio Diagnosis)',
-    experience: '17 years+',
+    experience: '6+ years',
   },
 ];
 
@@ -436,8 +382,8 @@ export default function RadioDiagnosisPage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">hodData.name</h3>
-                <p className="text-sm text-[#1A1A1A]">hodData.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{hodData.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{hodData.qualification}</p><p>{hodData.experience}</p></div>
               </div>
             </div>
