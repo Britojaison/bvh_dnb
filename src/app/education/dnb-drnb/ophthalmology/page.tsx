@@ -638,7 +638,6 @@ export default function OphthalmologySpokePage() {
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
             <span className="bvh-rule" />
             <div className="mt-5">
-              <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
@@ -675,7 +674,6 @@ export default function OphthalmologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
               <span className="bvh-rule" />
             </div>
-            <div className="mb-3 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs sm:text-sm text-[#24466b]"><strong className="mr-2">GEN-CRD-01</strong>Testimonial wall: resident and faculty films, captions, and transcript placeholders. No autoplay.</div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { type: "video", videoId: "1oNNqv1wny0", name: "Ophthalmology resident", title: "Resident testimonial", kind: "YouTube video" },
@@ -720,7 +718,6 @@ export default function OphthalmologySpokePage() {
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>
               <span className="bvh-rule mb-5" />
-              <div className="mb-3 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs sm:text-sm text-[#24466b]"><strong className="mr-2">GEN-CTA-01</strong>Academic Apply / Enquire block and form - replaces the clinical "Book Appointment" button. Routes to the academic email.</div>
               <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.92fr] gap-6 items-start">
                 <div>
                   <ol className="list-decimal pl-10 space-y-4 text-base sm:text-lg text-[#1A1A1A] mb-5">

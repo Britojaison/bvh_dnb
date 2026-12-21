@@ -228,9 +228,6 @@ export default function SpecialtyScopeSection(props: SpecialtyScopeSectionProps)
           <h2 className="text-2xl font-serif font-semibold tracking-tight text-[#2D4387] sm:text-3xl">{title}</h2>
           <span className="bvh-rule" />
         </div>
-        <div className="mb-4 rounded-md border-l-4 border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-xs text-[#24466b] sm:text-sm">
-          <strong className="mr-2">{code}</strong>{description}
-        </div>
         {layout === "wheel" ? <ScopeWheel title={title} centerTitle={centerTitle} centerCaption={centerCaption} items={items} /> : <ScopeMap centerTitle={centerTitle} centerCaption={centerCaption} items={items} />}
         {panel && <FollowUpPanel panel={panel} />}
       </div>

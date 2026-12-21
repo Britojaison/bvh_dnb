@@ -37,10 +37,6 @@ export default function NBEMSMandatoryDisclosuresPage() {
           </div>
         </div>
 
-        <div className="mb-2 rounded border-l-[3px] border-[#b42318] bg-[#fce8e6] px-2.5 py-2 text-[10px] leading-[1.45] text-[#7a271a]">
-          <strong className="mr-1">HOLD - NBEMS DISCLOSURE PAGE</strong>
-          Standalone page linked from the hospital homepage with the exact title &ldquo;NBEMS Mandatory Disclosures&rdquo;. Part B of the pack published verbatim - plain, table-led, house style only, no decoration. Stable direct URL (no redirects) - submitted to the NBEMS portal under Update Profile. Goes live only when every bracket is resolved; quarterly review in the first week of Jan / Apr / Jul / Oct. Build this page FIRST.
-        </div>
         <h1 className="mb-2 font-serif text-[26px] font-semibold leading-tight text-[#2D4387]">NBEMS Mandatory Disclosures</h1>
         <p className="mb-4 text-[13px] leading-[1.55]">
           In compliance with the directive of the National Board of Examinations in Medical Sciences (NBEMS), New Delhi - &ldquo;Mandatory disclosure by NBEMS Accredited Hospitals / Medical Institutions&rdquo; - Bhaktivedanta Hospital &amp; Research Institute publishes below the essential information relating to its training infrastructure, clinical workload and other prescribed particulars, in the proforma notified by NBEMS. This page is reviewed and updated during the first week of every quarter, or immediately upon any material change, whichever is earlier.
@@ -75,7 +71,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
                 <span className="font-semibold text-[#2D4387]">Name of the Head of the Institute (HOI)</span>
-                <span className="sm:col-span-1 text-[#1A1A1A]">[Name and designation of the HOI]</span>
+                <span className="sm:col-span-1 text-[#1A1A1A]">Dr. Ajay Sankhe</span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
                 <span className="font-semibold text-[#2D4387]">Contact Details of HOI (Email ID & Official Phone)</span>
@@ -108,32 +104,32 @@ export default function NBEMSMandatoryDisclosuresPage() {
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">General Medicine</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DNB General Medicine</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">April 2019</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2028</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Paediatrics</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DNB Paediatrics</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">January 2019</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2028</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Ophthalmology</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DNB Ophthalmology</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">March 2021</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2030</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Obstetrics & Gynaecology</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DNB Obstetrics & Gynaecology</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">January 2023</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2027</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Anaesthesiology</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DNB Anaesthesiology</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2023</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">December 2028</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Radio Diagnosis</td>
@@ -143,23 +139,20 @@ export default function NBEMSMandatoryDisclosuresPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Urology</td>
-                      <td className="py-2 px-2 text-[#1A1A1A]">[DNB Urology / DrNB Urology - as per accreditation letter]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">DrNB Urology</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">June 2023</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">June 2028</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Cardiology</td>
                       <td className="py-2 px-2 text-[#1A1A1A]">DrNB Cardiology</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
-                      <td className="py-2 px-2 text-gray-600">[DD-MM-YYYY]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">February 2025</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">June 2029</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
             </div>
-            <p className="text-xs text-gray-500 mt-2">
-              [Add any further NBEMS-accredited courses (e.g., post-diploma DNB seats), exactly as named in the accreditation letters - confirm.]
-            </p>
           </div>
         </div>
       </section>
@@ -179,21 +172,21 @@ export default function NBEMSMandatoryDisclosuresPage() {
             <div className="divide-y divide-[#dfe3ec] text-[12px]">
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
                 <span className="font-semibold text-[#2D4387]">Total operational beds in the hospital (as per SPCB / MPCB certificate/letter)</span>
-                <span className="sm:col-span-1 text-[#1A1A1A]">[Insert exact bed count as per the current SPCB (MPCB) certificate/letter]</span>
+                <span className="sm:col-span-1 text-[#1A1A1A]">300</span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
                 <span className="font-semibold text-[#2D4387]">Total ICU / Critical Care Beds</span>
                 <span className="sm:col-span-1 text-[#1A1A1A]">
-                  [Insert total critical-care beds across all units] <span className="text-xs text-gray-500 font-normal">(component units include an Intensive Coronary Care Unit of 17 beds; [add ICU, NICU, PICU and other unit-wise figures])</span>
+                  65 (MICU 22, SICU 11, ICCU 11, NICU 9, PICU 4, Cardio Thoracic Surgery ICU 4, Neuro ICU 4)
                 </span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
                 <span className="font-semibold text-[#2D4387]">24×7 Emergency Department Availability (Yes/No)</span>
-                <span className="sm:col-span-1 text-[#1A1A1A]">[Yes / No - confirm]</span>
+                <span className="sm:col-span-1 text-[#1A1A1A]">Yes</span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
                 <span className="font-semibold text-[#2D4387]">24×7 Blood Bank Availability (Yes/No) - In-house / Out-sourced</span>
-                <span className="sm:col-span-1 text-[#1A1A1A]">[Yes / No - confirm] &nbsp;·&nbsp; [In-house / Out-sourced - confirm]</span>
+                <span className="sm:col-span-1 text-[#1A1A1A]">Yes / Out-sourced</span>
               </div>
             </div>
           </div>
@@ -278,91 +271,88 @@ export default function NBEMSMandatoryDisclosuresPage() {
                   <tbody className="divide-y divide-[#dfe3ec]">
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB General Medicine</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">30</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">46,338</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">3,903</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 15 &nbsp;·&nbsp; Left: 9 &nbsp;·&nbsp; Passed: 9 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Paediatrics</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">30</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">15,614</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,849</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 16 &nbsp;·&nbsp; Left: 10 &nbsp;·&nbsp; Passed: 10 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 2</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Ophthalmology</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">10</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">77,469</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">5,781</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">5,579</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">289</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 12 &nbsp;·&nbsp; Left: 6 &nbsp;·&nbsp; Passed: 4 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Obstetrics & Gynaecology</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">30</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">26,610</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,902</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,370</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">85</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 6 &nbsp;·&nbsp; Left: 1 &nbsp;·&nbsp; Passed: 1 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Anaesthesiology</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">0</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">2,209</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 4 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">Diploma in Radio Diagnosis (DRD)</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">0</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">47,513</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">21,639</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 8 &nbsp;·&nbsp; Left: 4 &nbsp;·&nbsp; Passed: 4 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
-                      <td className="py-3.5 px-4 font-semibold text-[#2D4387]">[DNB / DrNB] Urology</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DrNB Urology</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">20</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">8,490</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,083</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">654</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,032</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 3 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DrNB Cardiology</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-500">[ ]</td>
-                      <td className="py-3.5 px-3 text-gray-600">[In-house / Outsourced]</td>
-                      <td className="py-3.5 px-4 text-gray-600 text-xs">Registered: [ ] &nbsp;·&nbsp; Left: [ ] &nbsp;·&nbsp; Passed: [ ] &nbsp;·&nbsp; Failed: [ ] &nbsp;·&nbsp; Result awaited: [ ]</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">20</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">8,649</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,770</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">617</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">1,282</td>
+                      <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 1 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
             </div>
-            <p className="text-xs text-gray-500 mt-2">
-              [All figures to be drawn from Medical Records / HIS for calendar year 2025 exactly as recorded. For predominantly non-surgical specialties, enter the applicable procedure/investigation counts or “Not applicable” in the surgery columns - confirm the entry convention before publication.]
-            </p>
           </div>
         </div>
       </section>
@@ -397,34 +387,34 @@ export default function NBEMSMandatoryDisclosuresPage() {
                   <tbody className="divide-y divide-[#dfe3ec]">
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">DNB - Broad Specialty (Post-MBBS)</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 82,769</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 83,303</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 83,837</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">DNB - Broad Specialty (Post-Diploma), if applicable</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 83,303</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 83,837</td>
                       <td className="py-2 px-2 text-gray-400">-</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">Diploma in Radio Diagnosis (DRD)</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 82,769</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 83,303</td>
                       <td className="py-2 px-2 text-gray-400">-</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-2 px-2 font-semibold text-[#2D4387]">DrNB - Super Specialty</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
-                      <td className="py-2 px-2 text-gray-600">Rs [ ]</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 95,000</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 97,000</td>
+                      <td className="py-2 px-2 text-[#1A1A1A]">Rs 1,00,000</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
             </div>
             <p className="text-xs text-gray-500 mt-2">
-              Stipend is paid for the entire duration of training, including eligible leave, in accordance with NBEMS norms. [Insert BVH’s exact monthly stipend figures above - not below the NBEMS-prescribed national minimum or the applicable State Government rate, whichever is higher.]
+              Stipend is paid for the entire duration of training, including eligible leave, in accordance with NBEMS norms.
             </p>
           </div>
 
@@ -434,7 +424,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
               Accommodation Provided (Yes/No)
             </h3>
             <p className="text-[12px] text-[#1A1A1A] leading-relaxed">
-              Yes - secure resident accommodation with dining facilities is provided. <span className="text-xs text-gray-500 font-normal">[Add: location (on-/off-campus), room type (single/shared), capacity, and charges if any - accommodation charges, where levied, are as capped under NBEMS norms - confirm details.]</span>
+              Yes - secure resident accommodation with dining facilities is provided. Shared hostel accommodation is available near the hospital premises. Hostel fees are included in the academic fees.
             </p>
           </div>
         </div>
@@ -456,13 +446,13 @@ export default function NBEMSMandatoryDisclosuresPage() {
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
                 <span className="font-semibold text-[#2D4387]">Availability of Physical Medical Library</span>
                 <span className="sm:col-span-1 text-[#1A1A1A]">
-                  Yes - a well-stocked medical library with current textbooks, journals and periodicals, accessible to all NBEMS trainees. <span className="text-xs text-gray-500 font-normal">[Add: holdings, seating capacity and working hours - confirm.]</span>
+                  Yes - a well-stocked medical library with current textbooks, journals and periodicals, accessible to all NBEMS trainees. Library hours: 8 AM to 8 PM. Seating for 10 students at a time.
                 </span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
                 <span className="font-semibold text-[#2D4387]">Access to Digital / E-Library Resources</span>
                 <span className="sm:col-span-1 text-[#1A1A1A]">
-                  Yes - e-books, e-journals and evidence-based clinical resources are available to all trainees. <span className="text-xs text-gray-500 font-normal">[Add: named databases/subscriptions and mode of access - confirm.]</span>
+                  Yes - e-books, e-journals and evidence-based clinical resources are available to all trainees. UpToDate, a digital clinical library from Wolters Kluwer Health.
                 </span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
@@ -513,17 +503,17 @@ export default function NBEMSMandatoryDisclosuresPage() {
                   A constituted institutional Grievance Redressal Committee receives and resolves trainee grievances in a time-bound, confidential and impartial manner.
                 </p>
 
-                <div className="space-y-2 text-xs sm:text-sm text-[#5A5A5A] border-t border-[#dfe3ec] pt-4 mb-4">
+                <div className="space-y-2 text-xs sm:text-sm text-[#1A1A1A] border-t border-[#dfe3ec] pt-4 mb-4">
                   <p>
-                    <span className="font-semibold text-gray-700">Chairperson:</span> [name and designation - confirm]. &nbsp;
-                    <span className="font-semibold text-gray-700">Members:</span> [names and designations - confirm].
+                    <span className="font-semibold text-[#2D4387]">Chairperson:</span> Dr. Ajay Sankhe (Head of the Institute). &nbsp;
+                    <span className="font-semibold text-[#2D4387]">Members:</span> Dr. Dhaval Dalal (HOD, General Medicine), Dr. B.C. Shah (HOD, General Surgery), Dr. Vijaykumar Gawali (Medical Superintendent, Research, Education &amp; Centre of Excellence), Dr. Bhakti Bhatt (Manager, Medical Administration), Dr. Sivaprasad Gourabathini (Deputy Director, Medical Services), Dr. Saumya Tiwari (Resident, DNB Ophthalmology), Dr. Yuvaraj B. Chavan (Assistant Professor in Community Medicine, Seth GSMC and KEMH, Mumbai).
                   </p>
                   <p>
-                    <span className="font-semibold text-gray-700">Grievance helpline:</span> [phone number] &nbsp;·&nbsp;
-                    <span className="font-semibold text-gray-700">Email:</span> [email ID]
+                    <span className="font-semibold text-[#2D4387]">Grievance helpline:</span> [phone number] &nbsp;·&nbsp;
+                    <span className="font-semibold text-[#2D4387]">Email:</span> dnb@bhaktivedantahospital.com
                   </p>
                   <p>
-                    <span className="font-semibold text-gray-700">How to raise a grievance:</span> [submission channel - email / online form / register].
+                    <span className="font-semibold text-[#2D4387]">How to raise a grievance:</span> Written complaint to any committee member, or email to dnb@bhaktivedantahospital.com
                   </p>
                 </div>
               </div>
@@ -547,12 +537,12 @@ export default function NBEMSMandatoryDisclosuresPage() {
                   The institute maintains zero tolerance towards ragging, in line with the applicable UGC/NMC anti-ragging regulations. A constituted Anti-Ragging Committee and Anti-Ragging Squad monitor, prevent and act upon any incident.
                 </p>
 
-                <div className="space-y-2 text-xs sm:text-sm text-[#5A5A5A] border-t border-[#dfe3ec] pt-4 mb-4">
+                <div className="space-y-2 text-xs sm:text-sm text-[#1A1A1A] border-t border-[#dfe3ec] pt-4 mb-4">
                   <p>
-                    <span className="font-semibold text-gray-700">Chairperson, Anti-Ragging Committee:</span> [name and designation - confirm].
+                    <span className="font-semibold text-[#2D4387]">Chairperson, Anti-Ragging Committee:</span> Dr. Ajay Sankhe (Head of the Institute)
                   </p>
                   <p>
-                    <span className="font-semibold text-gray-700">Institutional anti-ragging contact:</span> [name, phone and email - confirm].
+                    <span className="font-semibold text-[#2D4387]">Institutional anti-ragging contact:</span> Dr. Bhakti Bhatt, 9920203950, dnb@bhaktivedantahospital.com
                   </p>
                 </div>
               </div>
