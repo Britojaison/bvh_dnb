@@ -74,7 +74,10 @@ function iconForLabel(label: string): ScopeIcon {
 
 function polar(radius: number, angle: number) {
   const radians = (angle * Math.PI) / 180;
-  return { x: 200 + radius * Math.cos(radians), y: 200 + radius * Math.sin(radians) };
+  return {
+    x: Number((200 + radius * Math.cos(radians)).toFixed(2)),
+    y: Number((200 + radius * Math.sin(radians)).toFixed(2)),
+  };
 }
 
 function wedgePath(start: number, end: number) {

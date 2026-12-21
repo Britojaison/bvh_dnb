@@ -118,7 +118,7 @@ export default function PaediatricsSpokePage() {
 
                 <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
-                    The Department of Paediatrics at Bhaktivedanta Hospital &amp; Research Institute, established on 11 January 1998, has grown from 4 beds to 35 beds with the availability of all major paediatric sub-specialties - making it one of the leading centres for neonatal and child healthcare in North Mumbai.
+                    The Department of Paediatrics at Bhaktivedanta Hospital &amp; Research Institute, established on 11 January 1998, has grown from 4 beds to 30 beds with the availability of all major paediatric sub-specialties - making it one of the leading centres for neonatal and child healthcare in North Mumbai.
                   </p>
                   <p>
                     State-of-the-art NICU, PICU and ward facilities, backed by 24x7 radiology and pathology and emergency ambulance services, allow the department to manage any paediatric emergency. It serves as a tertiary-care referral centre for hospitals and nursing homes from Borivali to Dahanu for complex neonatal (NICU) and paediatric (PICU) cases.
@@ -175,7 +175,16 @@ export default function PaediatricsSpokePage() {
             <span className="bvh-rule" />
             </div>
 
-            <ProgrammeFactsGrid programme="DNB Paediatrics" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" accreditationNote="(DNB Paediatrics curriculum commenced June 2019)" />
+            <ProgrammeFactsGrid
+              programme="DNB Paediatrics"
+              level="Broad specialty (Post-MBBS)"
+              duration="3 years (post-MBBS) / 2 years (post-diploma)"
+              seats="2 (3-year, post-MBBS) + 1 (2-year, post-diploma)"
+              entrance="NEET-PG"
+              accreditationStatus="Accredited since January 2019. Valid up to December 2028"
+              commencementSession="After MCC allotment process"
+              accreditationNote="(DNB Paediatrics curriculum commenced June 2019)"
+            />
             {/* Desktop Table View */}
             <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
@@ -197,11 +206,11 @@ export default function PaediatricsSpokePage() {
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Duration</td>
-                      <td className="py-3.5 px-6 font-mono font-bold text-[#3C84C1]">3 years</td>
+                      <td className="py-3.5 px-6 font-semibold text-[#2D4387]">3 years (post-MBBS) / 2 years (post-diploma)</td>
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Seats per session</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[seats - placeholder]</td>
+                      <td className="py-3.5 px-6 font-semibold text-[#2D4387]">2 (3-year, post-MBBS) + 1 (2-year, post-diploma)</td>
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Entrance</td>
@@ -210,7 +219,7 @@ export default function PaediatricsSpokePage() {
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">NBEMS accreditation status</td>
                       <td className="py-3.5 px-6 text-[#1A1A1A]">
-                        <span className="font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>{" "}
+                        <span className="font-semibold text-[#2D4387]">Accredited since January 2019. Valid up to December 2028</span>{" "}
                         <span className="text-xs text-gray-600 block sm:inline sm:ml-2">
                           (DNB Paediatrics curriculum commenced June 2019)
                         </span>
@@ -218,7 +227,7 @@ export default function PaediatricsSpokePage() {
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Commencement session</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[January / July - confirm]</td>
+                      <td className="py-3.5 px-6 font-semibold text-[#2D4387]">After MCC allotment process</td>
                     </tr>
                   </tbody>
                 </table>
@@ -237,11 +246,11 @@ export default function PaediatricsSpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Duration</span>
-                <span className="text-sm font-mono font-bold text-[#3C84C1]">3 years</span>
+                <span className="text-sm font-semibold text-[#2D4387]">3 years (post-MBBS) / 2 years (post-diploma)</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Seats per session</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[seats - placeholder]</span>
+                <span className="text-sm font-semibold text-[#2D4387]">2 (3-year, post-MBBS) + 1 (2-year, post-diploma)</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Entrance</span>
@@ -249,12 +258,12 @@ export default function PaediatricsSpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">NBEMS accreditation status</span>
-                <span className="text-sm text-gray-900 block font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>
+                <span className="text-sm font-semibold text-[#2D4387] block">Accredited since January 2019. Valid up to December 2028</span>
                 <span className="text-xs text-gray-600 block mt-0.5">(DNB Paediatrics curriculum commenced June 2019)</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Commencement session</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[January / July - confirm]</span>
+                <span className="text-sm font-semibold text-[#2D4387]">After MCC allotment process</span>
               </div>
             </div>
 
@@ -375,9 +384,6 @@ export default function PaediatricsSpokePage() {
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
                   1,100+
                 </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 1,000+]
-                </span>
               </div>
 
               <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
@@ -387,9 +393,6 @@ export default function PaediatricsSpokePage() {
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
                   110+
                 </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 100+]
-                </span>
               </div>
 
               <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
@@ -397,10 +400,7 @@ export default function PaediatricsSpokePage() {
                   In-patient paediatric cases / year:
                 </span>
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
-                  1,650+
-                </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 1,500+]
+                  1,800+
                 </span>
               </div>
 
@@ -410,9 +410,6 @@ export default function PaediatricsSpokePage() {
                 </span>
                 <span className="text-base font-bold text-[#2D4387] mt-2 block">
                   From 700 g / 27 wks
-                </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify]
                 </span>
               </div>
             </div>
@@ -460,7 +457,7 @@ export default function PaediatricsSpokePage() {
           columns={4}
           videoId="1O7jUVysaAU"
           videoTitle="Paediatrics facilities at Bhaktivedanta Hospital"
-          note="[bed counts to be supplied; site narrative notes 35 beds, verify]"
+          note="30 beds | NICU: 9 beds | PICU: 4 beds"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
       { icon: Baby, label: "State-of-the-art NICU and PICU" },
@@ -482,8 +479,8 @@ export default function PaediatricsSpokePage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">HOD_DATA.name</h3>
-                <p className="text-sm text-[#1A1A1A]">HOD_DATA.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{HOD_DATA.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{HOD_DATA.qualification}</p><p>{HOD_DATA.experience}</p></div>
               </div>
             </div>
@@ -616,7 +613,7 @@ export default function PaediatricsSpokePage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
@@ -641,9 +638,17 @@ export default function PaediatricsSpokePage() {
                   Department Research Highlights
                 </h3>
               </div>
-              <p className="text-xs sm:text-sm text-[#5A5A5A] font-mono bg-white p-4 rounded-xl border border-[#dfe3ec]">
-                [ Add department-specific research highlights - recent resident publications/presentations - placeholders. ]
-              </p>
+              <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-[#1A1A1A] bg-white p-4 rounded-xl border border-[#dfe3ec] leading-relaxed">
+                <li>
+                  Dr. Riddhi Jadhav: Recognizing Mycoplasma pneumoniae early in children: a clinico-laboratory pattern and a simple hematology clue. International Journal of Contemporary Pediatrics, 2026.
+                </li>
+                <li>
+                  Dr. Anurag Yenkar: Reliability of Point-of-care Urine Dipstick Nitrite and Leukocyte Esterase Test in Detecting Pediatric Urinary Tract Infections. Journal of Pediatric Nephrology, 2025.
+                </li>
+                <li>
+                  Dr. Megha M: Study of Sleep Parameters on Respiratory Health and School Performance in Urban Children. Asian Journal of Pediatric Research, 2024.
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -661,11 +666,20 @@ export default function PaediatricsSpokePage() {
                   {[
                     { value: "00%", label: "DNB Paediatrics final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
+                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">
+                        {metric.label}:{" "}
+                        {"href" in metric && metric.href ? (
+                          <Link href={metric.href} className="text-[#3C84C1] underline hover:text-[#2D4387]">
+                            {metric.linkText}
+                          </Link>
+                        ) : (
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                        )}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -738,8 +752,8 @@ export default function PaediatricsSpokePage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>

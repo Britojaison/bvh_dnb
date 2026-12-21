@@ -4,6 +4,8 @@ type ProgrammeFactsGridProps = {
   duration: string;
   entrance: string;
   seats?: string;
+  accreditationStatus?: string;
+  commencementSession?: string;
   accreditationNote?: string;
 };
 
@@ -14,22 +16,28 @@ export default function ProgrammeFactsGrid({
   level,
   duration,
   entrance,
-  seats = "[seats — placeholder]",
+  seats,
+  accreditationStatus,
+  commencementSession,
   accreditationNote,
 }: ProgrammeFactsGridProps) {
   const facts = [
     { label: "Programme", value: programme, type: "approved" },
     { label: "Level", value: level, type: "approved" },
     { label: "Duration", value: duration, type: "approved" },
-    { label: "Seats per session", value: seats, type: "placeholder" },
+    { label: "Seats per session", value: seats ?? "[seats — placeholder]", type: seats ? "approved" : "placeholder" },
     { label: "Entrance", value: entrance, type: "approved" },
     {
       label: "NBEMS accreditation status",
-      value: "[accredited since / validity — placeholder]",
-      type: "placeholder",
+      value: accreditationStatus ?? "[accredited since / validity — placeholder]",
+      type: accreditationStatus ? "approved" : "placeholder",
       note: accreditationNote,
     },
-    { label: "Commencement session", value: "[January / July — confirm]", type: "placeholder" },
+    {
+      label: "Commencement session",
+      value: commencementSession ?? "[January / July — confirm]",
+      type: commencementSession ? "approved" : "placeholder",
+    },
   ];
 
   return (
