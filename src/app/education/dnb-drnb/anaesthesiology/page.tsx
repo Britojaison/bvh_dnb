@@ -65,12 +65,12 @@ const FACULTY_MEMBERS = [
 
 // Section 8 Weekly Academic Schedule
 const ACADEMIC_SCHEDULE = [
-  { day: "Monday", activity: "Basic rounds" },
-  { day: "Tuesday", activity: "Case presentation" },
-  { day: "Wednesday", activity: "Faculty teaching; clinical audit" },
-  { day: "Thursday", activity: "Journal club; seminar / symposia" },
-  { day: "Friday", activity: "Interdepartmental meeting (once a month)" },
-  { day: "Saturday", activity: "Thesis update; research methodology / biostatistics" },
+  { day: "Monday", activity: "Case presentation & discussion" },
+  { day: "Wednesday", activity: "Seminar" },
+  { day: "Thursday", activity: "Journal club" },
+  { day: "Friday", activity: "Faculty tutorial / lecture" },
+  { day: "Once a week", activity: "Grand rounds" },
+  { day: "Once a month", activity: "Clinical audit" },
 ];
 
 export default function AnaesthesiologySpokePage() {
@@ -96,7 +96,7 @@ export default function AnaesthesiologySpokePage() {
                 <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                   About the Department
                 </h2>
-<span className="bvh-rule" />
+                <span className="bvh-rule" />
 
                 <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
@@ -143,10 +143,19 @@ export default function AnaesthesiologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 The Programme at Bhaktivedanta Hospital
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
-            <ProgrammeFactsGrid programme="DNB Anaesthesiology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" accreditationNote="(recognised by NBEMS)" />
+            <ProgrammeFactsGrid
+              programme="DNB Anaesthesiology"
+              level="Broad specialty (Post-MBBS)"
+              duration="3 years (post-MBBS) / 2 years (post-diploma)"
+              seats="1 (3-year, post-MBBS) + 1 (2-year, post-diploma)"
+              entrance="NEET-PG"
+              accreditationStatus="Accredited since December 2023. Valid up to December 2028"
+              commencementSession="After MCC allotment process"
+              accreditationNote="(recognised by NBEMS)"
+            />
             {/* Desktop Table View */}
             <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
@@ -251,7 +260,7 @@ export default function AnaesthesiologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Why Train in Anaesthesiology at BVH
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             {/* Render as icon cards */}
@@ -334,7 +343,7 @@ export default function AnaesthesiologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Clinical Exposure &amp; Caseload
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             {/* Stat Strip */}
@@ -346,9 +355,6 @@ export default function AnaesthesiologySpokePage() {
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
                   7,700+
                 </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 7,000+]
-                </span>
               </div>
 
               <div className="p-6 bg-white rounded-2xl border border-[#dfe3ec] shadow-sm flex flex-col justify-between">
@@ -357,9 +363,6 @@ export default function AnaesthesiologySpokePage() {
                 </span>
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
                   10 State-of-the-Art OTs
-                </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify]
                 </span>
               </div>
             </div>
@@ -412,19 +415,19 @@ export default function AnaesthesiologySpokePage() {
           note="[post-anaesthesia care unit and pre-anaesthesia clinic detail to be supplied]"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: LampCeiling, label: "Ten state-of-the-art operation theatres" },
-      { icon: Activity, label: "Modern anaesthesia machines" },
-      { icon: MonitorActivity, label: "Multi-para monitors" },
-      { icon: Stethoscope, label: "Ultrasound" },
-      { icon: Zap, label: "Peripheral nerve stimulators" },
-      { icon: MoveUpRight, label: "Video and fibre-optic laryngoscopes" },
-      { icon: Layers, label: "Anaesthesia coverage for endoscopy, interventional radiology and cath-lab suites" }
+            { icon: LampCeiling, label: "Ten state-of-the-art operation theatres" },
+            { icon: Activity, label: "Modern anaesthesia machines" },
+            { icon: MonitorActivity, label: "Multi-para monitors" },
+            { icon: Stethoscope, label: "Ultrasound" },
+            { icon: Zap, label: "Peripheral nerve stimulators" },
+            { icon: MoveUpRight, label: "Video and fibre-optic laryngoscopes" },
+            { icon: Layers, label: "Anaesthesia coverage for endoscopy, interventional radiology and cath-lab suites" }
           ]}
           gallery={["Modular operation theatre", "Anaesthesia workstation and monitors", "Ultrasound-guided regional technique", "Pre-anaesthesia assessment clinic"]}
         />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
-                <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
@@ -434,8 +437,8 @@ export default function AnaesthesiologySpokePage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">HOD_DATA.name</h3>
-                <p className="text-sm text-[#1A1A1A]">HOD_DATA.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{HOD_DATA.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{HOD_DATA.qualification}</p><p>{HOD_DATA.experience}</p></div>
               </div>
             </div>
@@ -460,7 +463,7 @@ export default function AnaesthesiologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
@@ -509,9 +512,8 @@ export default function AnaesthesiologySpokePage() {
                     >
                       <span>{s.day}</span>
                       <ChevronDown
-                        className={`w-4 h-4 text-[#3C84C1] transition-transform duration-200 ${
-                          isOpen ? "rotate-180" : ""
-                        }`}
+                        className={`w-4 h-4 text-[#3C84C1] transition-transform duration-200 ${isOpen ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
                     {isOpen && (
@@ -534,7 +536,7 @@ export default function AnaesthesiologySpokePage() {
         </section>
 
         {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
-                <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+        <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
@@ -544,8 +546,8 @@ export default function AnaesthesiologySpokePage() {
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
                 { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment.", marker: "NBEMS Formative Assessment Test (FAT)" },
+                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination" },
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
                   <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring">{stage.year.startsWith("Year 1") ? <Stethoscope className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : stage.year.startsWith("Year 2") ? <ChartNoAxesCombined className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <GraduationCap className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span>
@@ -569,7 +571,7 @@ export default function AnaesthesiologySpokePage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
@@ -601,35 +603,11 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 11. Outcomes (§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
-                <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
-            <span className="bvh-rule" />
-            <div className="mt-5">
-              <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
-              <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
-                  {[
-                    { value: "00%", label: "DNB Anaesthesiology final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
-                  ].map((metric) => (
-                    <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+
 
         {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
         {/* Embed Anaesthesiology faculty and resident testimonial films from the 10 July shoot; add 1-2 text pull-quotes. */}
-                <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
@@ -675,7 +653,7 @@ export default function AnaesthesiologySpokePage() {
         </section>
 
         {/* 13. How to Apply / Enquire (§13 - Spec 5.10: Academic CTA + Form) */}
-                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>
@@ -691,8 +669,8 @@ export default function AnaesthesiologySpokePage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>
