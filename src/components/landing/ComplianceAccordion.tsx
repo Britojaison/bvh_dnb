@@ -27,12 +27,33 @@ export default function ComplianceAccordion() {
           <div className="p-3.5 bg-[#EAEDF5] rounded-xl text-[#2D4387] font-medium border border-[#dfe3ec]">
             Clear escalation: department/mentor level &rarr; Academic Cell / DNB Coordinator &rarr; Grievance Redressal Committee &rarr; institutional leadership, with recourse to NBEMS where applicable.
           </div>
-          <p className="text-[#5A5A5A]">
-            Committee composition and contact: <span className="italic font-mono text-xs text-[#8E201A]">[ names, designations, email, phone - placeholders ].</span>
-          </p>
-          <p className="text-[#5A5A5A]">
-            How to raise a grievance: <span className="italic font-mono text-xs text-[#8E201A]">[ describe the submission channel - email / form / register - placeholder ].</span>
-          </p>
+          <div className="space-y-2 text-[#1A1A1A]">
+            <p className="font-semibold text-[#2D4387]">Committee composition and contact:</p>
+            <p>Chairman: Dr. Ajay Sankhe (Head of the Institute)</p>
+            <div>
+              <p className="font-medium">Members:</p>
+              <ul className="list-disc pl-5 space-y-0.5 mt-1">
+                <li>Dr. Dhaval Dalal (HOD, General Medicine)</li>
+                <li>Dr. B.C. Shah (HOD, General Surgery)</li>
+                <li>Dr. Vijaykumar Gawali (Medical Superintendent, Research, Education &amp; Centre of Excellence)</li>
+                <li>Dr. Bhakti Bhatt (Manager, Medical Administration)</li>
+                <li>Dr. Sivaprasad Gourabathini (Deputy Director, Medical Services)</li>
+                <li>Dr. Saumya Tiwari (Resident, DNB Ophthalmology)</li>
+                <li>Dr. Yuvaraj B. Chavan (Assistant Professor in Community Medicine, Seth GSMC and KEMH, Mumbai)</li>
+              </ul>
+            </div>
+            <p>Contact: Dr. Bhakti Bhatt, 9920203950, dnb@bhaktivedantahospital.com</p>
+          </div>
+          <div className="space-y-1.5 text-[#1A1A1A]">
+            <p className="font-semibold text-[#2D4387]">How to raise a grievance:</p>
+            <ol className="list-decimal pl-5 space-y-1">
+              <li>Give a written complaint to any member of the Grievance Redressal Committee, or email it to dnb@bhaktivedantahospital.com. Explain clearly what happened.</li>
+              <li>The Committee will call you to understand the matter in detail.</li>
+              <li>The Committee will try to resolve it within 8 days, depending on circumstances.</li>
+              <li>The decision will be communicated to you.</li>
+              <li>If you are not satisfied, you can approach the Appellate Authority (Director).</li>
+            </ol>
+          </div>
         </div>
       ),
     },
@@ -42,22 +63,8 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03b.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p>
-            BVH maintains a strict zero-tolerance policy on ragging in line with UGC/NMC anti-ragging regulations.
-          </p>
-          <p>
-            A constituted Anti-Ragging Committee and Anti-Ragging Squad monitor, prevent and act on any incident.
-          </p>
-          <div className="p-4 bg-red-50 border border-red-200 rounded-xl space-y-1 text-red-900">
-            <div className="font-serif font-bold text-sm">
-              National Anti-Ragging Helpline (24x7)
-            </div>
-            <div className="font-mono font-bold text-base text-red-700">
-              1800-180-5522 | helpline@antiragging.in
-            </div>
-          </div>
-          <p className="text-[#5A5A5A]">
-            Institutional anti-ragging contact: <span className="italic font-mono text-xs text-[#8E201A]">[ name, designation, phone, email - placeholder ].</span>
+          <p className="text-[#1A1A1A]">
+            Institutional anti-ragging contact: Dr. Bhakti Bhatt, 9920203950, dnb@bhaktivedantahospital.com
           </p>
         </div>
       ),
@@ -104,15 +111,22 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03e.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p>
-            Leave is granted as per NBEMS leave guidelines; stipend continues during eligible leave.
-          </p>
-          <p>
-            Leave availed in excess of the prescribed limit extends the training period correspondingly and may affect eligibility for the Final Examination.
-          </p>
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ Add BVH-specific leave details - casual/academic/maternity leave, application process - placeholders. ]</span>
-          </p>
+          <div className="space-y-1.5 text-[#1A1A1A]">
+            <p>Residents are entitled to 30 days of leave per year of training, plus a weekly / duty off. Weekly offs that fall during leave are counted as leave.</p>
+            <p>Maternity leave is as per the applicable Government policy. Paternity leave is up to 2 weeks.</p>
+            <p>There is no study leave. Unused leave lapses at the end of the year.</p>
+            <p>Leave beyond 30 days a year needs prior NBEMS approval and extends the training period.</p>
+            <p className="pt-1">
+              <a
+                href="/docs/NBEMS_Leave_Rule_22.11.2024.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#2D4387] font-semibold underline hover:text-[#3C84C1]"
+              >
+                NBEMS Leave Rules (PDF)
+              </a>
+            </p>
+          </div>
         </div>
       ),
     },
@@ -125,9 +139,6 @@ export default function ComplianceAccordion() {
           <p>
             Duty rosters are structured to balance rigorous clinical exposure with resident well-being and safe patient care.
           </p>
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ State BVH&apos;s duty-hour framework, on-call and rest provisions - placeholders. ]</span>
-          </p>
         </div>
       ),
     },
@@ -137,11 +148,8 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03g.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ Hostel availability, single/shared rooms, capacity, on-/off-campus, duty rooms, mess/canteen, and whether accommodation is free or charged (charges, if any, are capped per NBEMS) - placeholders. ]</span>
-          </p>
-          <p className="text-xs text-[#3C84C1]">
-            <em>[[ Note: Real hostel, duty-room, mess and campus photographs will be updated from the scheduled shoot. ]]</em>
+          <p className="text-[#1A1A1A]">
+            Shared hostel accommodation is available near the hospital premises. Hostel fees are included in the academic fees, and no additional charges are applicable.
           </p>
         </div>
       ),
@@ -152,15 +160,10 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03h.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p>
-            A well-equipped library with current textbooks, journals and periodicals, plus e-books and e-journals, accessible to all DNB/DrNB residents.
-          </p>
-          <p>
-            Computing, internet and access to evidence-based resources for academics and research.
-          </p>
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ Add library hours, seating, digital-library details - placeholders. ]</span>
-          </p>
+          <div className="space-y-1 text-[#1A1A1A]">
+            <p>Library hours: 8 AM to 8 PM. Seating for 10 students at a time.</p>
+            <p>Digital library: UpToDate, an evidence-based clinical decision support resource from Wolters Kluwer Health.</p>
+          </div>
         </div>
       ),
     },
@@ -170,9 +173,21 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03i.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ Resident health cover / medical benefits, occupational-safety provisions, immunisation, and any insurance - placeholders. ]</span>
-          </p>
+          <div className="space-y-2 text-[#1A1A1A]">
+            <p>Hepatitis B vaccination is provided by the hospital.</p>
+            <div>
+              <p className="font-semibold text-[#2D4387]">Medical benefits for DNB residents (self):</p>
+              <ul className="list-disc pl-5 space-y-0.5 mt-1">
+                <li>OPD and IPD consultation: Free</li>
+                <li>IPD: up to Rs 50,000 a year, over and above the medical insurance claim (excluding pharmacy and consumables), twin-sharing bed</li>
+                <li>Diagnostics (lab and radiology, OPD): up to Rs 5,000 a year, then 20% discount</li>
+                <li>Pharmacy (OPD, self and family together): up to Rs 2,000 a year, then 20% discount</li>
+              </ul>
+            </div>
+            <p>
+              <span className="font-semibold text-[#2D4387]">Family (spouse, and children up to 21 years or unmarried):</span> 20% discount on OPD consultation, IPD consultation and IPD
+            </p>
+          </div>
         </div>
       ),
     },
@@ -182,12 +197,20 @@ export default function ComplianceAccordion() {
       icon: "/icons/HUB-ICN-03j.svg",
       content: (
         <div className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
-          <p>
-            Each resident is assigned a faculty guide/mentor who oversees academic progress and logbook review.
-          </p>
-          <p className="text-[#5A5A5A]">
-            <span className="italic font-mono text-xs text-[#8E201A]">[ Add details of academic counselling, wellness/psychological support, and pastoral/spiritual-care support available to residents - placeholders. ]</span>
-          </p>
+          <div className="space-y-2 text-[#1A1A1A]">
+            <p>
+              Residents can approach their Heads of Departments for academic guidance, clinical support and department-related concerns. For academic coordination and administrative help, they can reach Dr. Bhakti Bhatt, Academic In-charge, Medical Administration.
+            </p>
+            <p>
+              The hospital also offers spiritual counselling to support residents&apos; emotional, mental and spiritual well-being.
+            </p>
+            <div className="pt-1">
+              <p className="font-semibold text-[#2D4387]">Complete Doctor Course Certificate program (CDCC):</p>
+              <p className="mt-1">
+                Along with the robust training program in clinical medicine, the founders of the BVHRI also feel morally responsible to educate students in to the tenets of a holistic lifestyle. Doctors who are sturdy physically, endowed with a high emotional quotient and strong spiritual foundation are a decisive force to navigate society through its seemingly insurmountable health care challenges. At Bhaktivedanta Hospital and Research Institute, this training is not a chore but a sacred mission.
+              </p>
+            </div>
+          </div>
         </div>
       ),
     },

@@ -1,25 +1,32 @@
-import { GraduationCap, Layers, Award } from "lucide-react";
+import { GraduationCap, Layers, Award, FileText } from "lucide-react";
 
 const STIPEND_ROWS = [
   {
-    programme: "Post-MBBS DNB (Broad)",
-    year1: "Rs 35,000",
-    year2: "Rs 37,000",
-    year3: "Rs 39,000",
+    programme: "Primary DNB (post-MBBS)",
+    year1: "Rs 82,769",
+    year2: "Rs 83,303",
+    year3: "Rs 83,837",
     icon: GraduationCap,
   },
   {
-    programme: "Post-diploma DNB (Broad)",
-    year1: "Rs 37,000",
-    year2: "Rs 39,000",
-    year3: "not applicable",
+    programme: "Secondary DNB (post-diploma)",
+    year1: "Rs 83,303",
+    year2: "Rs 83,837",
+    year3: "-",
     icon: Layers,
   },
   {
-    programme: "DrNB (Super-specialty)",
-    year1: "Rs 41,000",
-    year2: "Rs 43,000",
-    year3: "Rs 45,000",
+    programme: "Diploma",
+    year1: "Rs 82,769",
+    year2: "Rs 83,303",
+    year3: "-",
+    icon: FileText,
+  },
+  {
+    programme: "DrNB (super-specialty)",
+    year1: "Rs 95,000",
+    year2: "Rs 97,000",
+    year3: "Rs 1,00,000",
     icon: Award,
   },
 ];
@@ -40,27 +47,27 @@ export default function StipendSection() {
             </p>
           </div>
 
-          {/* Caption above table matching ss1 */}
+          {/* Caption above table */}
           <h3 className="font-serif font-semibold text-sm sm:text-base text-[#2D4387] mb-2.5">
-            NBEMS national minimum monthly stipend
+            Monthly Stipend
           </h3>
 
-          {/* Stipend Table matching ss1 */}
-          <div className="bg-white rounded-xl border border-[#dfe3ec] overflow-hidden mb-5">
+          {/* Stipend Table */}
+          <div className="bg-white rounded-xl border border-[#dfe3ec] overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[600px] text-sm sm:text-[15px]">
                 <thead>
                   <tr className="bg-[#2D4387] text-white font-sans font-semibold">
-                    <th className="py-3.5 px-5">Programme</th>
-                    <th className="py-3.5 px-5 text-right">Year 1</th>
-                    <th className="py-3.5 px-5 text-right">Year 2</th>
-                    <th className="py-3.5 px-5 text-right">Year 3</th>
+                    <th className="py-3.5 px-5">Course</th>
+                    <th className="py-3.5 px-5 text-right">1st Year</th>
+                    <th className="py-3.5 px-5 text-right">2nd Year</th>
+                    <th className="py-3.5 px-5 text-right">3rd Year</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#dfe3ec] text-[#1A1A1A]">
                   {STIPEND_ROWS.map((row, idx) => {
                     const Icon = row.icon;
-                    const isNa = row.year3 === "not applicable";
+                    const isNa = row.year3 === "-";
                     return (
                       <tr key={idx} className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                         <td className="py-3.5 px-5 font-semibold text-[#2D4387]">
@@ -91,14 +98,6 @@ export default function StipendSection() {
               </table>
             </div>
           </div>
-
-          {/* BVH Stipend Policy inline italic note matching ss1 */}
-          <p className="text-sm sm:text-[15px] text-[#5A5A5A] italic leading-relaxed max-w-5xl">
-            <span className="not-italic text-[#1A1A1A]">BVH stipend policy: </span>
-            <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
-              [ State whether BVH pays the NBEMS minimum, the Maharashtra State rate, or above - and any additional allowances. If BVH pays above the minimum, this should be highlighted prominently as a key advantage. ]
-            </span>
-          </p>
         </div>
       </div>
     </section>

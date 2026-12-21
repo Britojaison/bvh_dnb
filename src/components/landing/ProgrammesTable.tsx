@@ -23,7 +23,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     slug: "/education/dnb-drnb/general-medicine",
     level: "Broad (Post-MBBS)",
     duration: "3 years",
-    seats: "[seats]",
+    seats: "2",
     entrance: "NEET-PG",
     icon: "general-medicine",
   },
@@ -32,8 +32,8 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     programme: "DNB Paediatrics",
     slug: "/education/dnb-drnb/paediatrics",
     level: "Broad (Post-MBBS)",
-    duration: "3 years",
-    seats: "[seats]",
+    duration: "3 years (post-MBBS) / 2 years (post-diploma)",
+    seats: "2 (3-year, post-MBBS) + 1 (2-year, post-diploma)",
     entrance: "NEET-PG",
     icon: "paediatrics",
   },
@@ -42,8 +42,8 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     programme: "DNB Ophthalmology",
     slug: "/education/dnb-drnb/ophthalmology",
     level: "Broad (Post-MBBS)",
-    duration: "3 years",
-    seats: "[seats]",
+    duration: "3 years (post-MBBS) / 2 years (post-diploma)",
+    seats: "2 (3-year, post-MBBS) + 2 (2-year, post-diploma)",
     entrance: "NEET-PG",
     icon: "ophthalmology",
   },
@@ -52,8 +52,8 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     programme: "DNB Obstetrics & Gynaecology",
     slug: "/education/dnb-drnb/obstetrics-gynaecology",
     level: "Broad (Post-MBBS)",
-    duration: "3 years",
-    seats: "[seats]",
+    duration: "3 years (post-MBBS) / 2 years (post-diploma)",
+    seats: "1 (3-year, post-MBBS) + 1 (2-year, post-diploma)",
     entrance: "NEET-PG",
     icon: "obstetrics-gynaecology",
   },
@@ -62,8 +62,8 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     programme: "DNB Anaesthesiology",
     slug: "/education/dnb-drnb/anaesthesiology",
     level: "Broad (Post-MBBS)",
-    duration: "3 years",
-    seats: "[seats]",
+    duration: "3 years (post-MBBS) / 2 years (post-diploma)",
+    seats: "1 (3-year, post-MBBS) + 1 (2-year, post-diploma)",
     entrance: "NEET-PG",
     icon: "anaesthesiology",
   },
@@ -73,7 +73,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     slug: "/education/dnb-drnb/radio-diagnosis",
     level: "Diploma",
     duration: "2 years",
-    seats: "[seats]",
+    seats: "2",
     entrance: "NEET-PG",
     icon: "radio-diagnosis",
   },
@@ -83,7 +83,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     slug: "/education/dnb-drnb/urology",
     level: "Super-specialty",
     duration: "3 years",
-    seats: "[seats]",
+    seats: "1",
     entrance: "NEET-SS",
     icon: "urology",
   },
@@ -93,7 +93,7 @@ const PROGRAMMES_DATA: ProgrammeRow[] = [
     slug: "/education/dnb-drnb/cardiology",
     level: "Super-specialty",
     duration: "3 years",
-    seats: "[seats]",
+    seats: "1",
     entrance: "NEET-SS",
     icon: "cardiology",
   },
@@ -162,10 +162,8 @@ export default function ProgrammesTable() {
                         <td className="py-3.5 px-5 text-[#1A1A1A] whitespace-nowrap">
                           {row.duration}
                         </td>
-                        <td className="py-3.5 px-5 whitespace-nowrap">
-                          <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded text-sm">
-                            {row.seats}
-                          </span>
+                        <td className="py-3.5 px-5 text-[#1A1A1A]">
+                          {row.seats}
                         </td>
                         <td className="py-3.5 px-5 text-[#1A1A1A] whitespace-nowrap">
                           {row.entrance}
@@ -214,7 +212,7 @@ export default function ProgrammesTable() {
                     </div>
                     <div>
                       <span className="text-[#5A5A5A] block text-[11px]">Seats:</span>
-                      <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">{row.seats}</span>
+                      <span className="font-medium text-[#1A1A1A]">{row.seats}</span>
                     </div>
                   </div>
                 </Link>
@@ -224,10 +222,7 @@ export default function ProgrammesTable() {
 
           {/* Exact Note from the document below the table */}
           <p className="mt-4 text-sm sm:text-[15px] text-[#5A5A5A] italic leading-relaxed">
-            Note: A post-diploma route (2-year DNB for candidates already holding a recognised diploma) may also be available where seats are accredited; admission for that route is through the DNB-PDCET.{" "}
-            <span className="not-italic text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-              [ Confirm whether BVH offers any post-diploma seats. ]
-            </span>
+            Note: A post-diploma route (2-year DNB for candidates already holding a recognised diploma) is available in Paediatrics, Ophthalmology, Obstetrics &amp; Gynaecology and Anaesthesiology. Admission for that route is through the DNB-PDCET.
           </p>
         </div>
       </div>

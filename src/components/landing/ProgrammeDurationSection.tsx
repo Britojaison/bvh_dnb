@@ -85,7 +85,7 @@ export default function ProgrammeDurationSection() {
                   Cross-cutting central sessions on basic sciences, biostatistics, research methodology, teaching methodology, health economics, and medical ethics and legal issues.
                 </li>
                 <li>
-                  Every trainee maintains the mandatory e-Doctor Logbook of cases and academic activities, reviewed regularly by the assigned guide/mentor.
+                  Every trainee maintains the mandatory Logbook of cases and academic activities, reviewed regularly by the assigned guide/mentor.
                 </li>
               </ul>
             </div>

@@ -113,10 +113,7 @@ export default function EligibilitySection() {
 
           {/* Exact Note from the document below the bullets */}
           <p className="text-sm sm:text-base text-[#5A5A5A] italic leading-relaxed max-w-5xl">
-            Note: Candidates already pursuing a DrNB/DM/MCh are not eligible to take up another super-specialty seat for the duration of the course already joined. Age and other criteria are as per the prevailing NBEMS bulletin.{" "}
-            <span className="not-italic text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-              [ Confirm any institute-specific eligibility notes. ]
-            </span>
+            Note: Candidates already pursuing a DrNB/DM/MCh are not eligible to take up another super-specialty seat for the duration of the course already joined. Age and other criteria are as per the prevailing NBEMS bulletin.
           </p>
         </div>
       </div>

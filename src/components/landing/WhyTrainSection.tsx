@@ -100,18 +100,14 @@ export default function WhyTrainSection() {
               <Building className="w-5 h-5 text-[#E08538]" />
               Numeric Claims
             </h4>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-[#d3d9e8] text-xs text-[#5A5A5A]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-[#d3d9e8] text-xs text-[#5A5A5A]">
               <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
                 <Bed className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
-                <span><strong className="text-[#2D4387]">Hospital Beds:</strong> [ Total beds - to be confirmed by BVH ]</span>
+                <span><strong className="text-[#2D4387]">Hospital Beds:</strong> 300</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
                 <Award className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
-                <span><strong className="text-[#2D4387]">Accredited Specialties:</strong> [ 8 DNB/DrNB/DRD Spokes ]</span>
-              </div>
-              <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-[#dfe3ec]">
-                <GraduationCap className="w-4 h-4 text-[#2D4387] flex-shrink-0" />
-                <span><strong className="text-[#2D4387]">Teaching Experience:</strong> [ Years of PG Teaching - to be supplied ]</span>
+                <span><strong className="text-[#2D4387]">Accredited Specialties:</strong> 8 (5 DNB, 2 DrNB, 1 Diploma)</span>
               </div>
             </div>
           </div>

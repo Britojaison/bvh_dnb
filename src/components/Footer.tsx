@@ -110,7 +110,7 @@ export default function Footer() {
               <div className="pt-2 border-t border-white/15">
                 <span className="text-white font-semibold block">Academic Cell Coordinator</span>
                 <span className="text-[#dfe5f5]">DNB &amp; DrNB Secretariat</span>
-                <span className="block text-[#dfe5f5] text-[11px]">Direct: admissions-dnb@bhaktivedantahospital.com</span>
+                <span className="block text-[#dfe5f5] text-[11px]">Direct: dnb@bhaktivedantahospital.com</span>
               </div>
             </div>
           </div>

@@ -29,21 +29,33 @@ const SERPENTINE_STEPS = [
   { num: "9", icon: Pencil, label: "Manuscript-writing training for publication", gridPos: "lg:col-start-2 lg:row-start-2", arrow: null },
 ];
 
-const TIER_1 = [
+const TIER_1: { icon: typeof ShieldCheck; label: string; sublabel?: string }[] = [
   { icon: FlaskConical, label: "Medical Research Department" },
   { icon: Scale, label: "Registered Ethics Committees" },
   { icon: Users, label: "Scientific Research Committee" },
   { icon: Award, label: "GCP-trained investigators" },
 ];
 
-const TIER_2 = [
-  { icon: ShieldCheck, label: "Recognised as a Scientific and Industrial Research Organisation (SIRO)" },
-  { icon: CheckSquare, label: "Ethics Committee registered with the Drugs Controller General of India" },
-  { icon: Award, label: "NABH Ethics Committee accreditation" },
+const TIER_2: { icon: typeof ShieldCheck; label: string; sublabel?: string }[] = [
+  {
+    icon: ShieldCheck,
+    label: "Recognised as a Scientific and Industrial Research Organisation (SIRO)",
+    sublabel: "Valid up to 31 March 2029",
+  },
+  {
+    icon: CheckSquare,
+    label: "Ethics Committee registered with the Drugs Controller General of India",
+    sublabel: "Registration No. ECR/396/Inst/MH/2013/RR-24",
+  },
+  {
+    icon: Award,
+    label: "NABH Ethics Committee accreditation",
+    sublabel: "Valid up to 4 March 2027",
+  },
   { icon: Globe, label: "Registered with the US Food and Drug Administration" },
 ];
 
-const TIER_3 = [
+const TIER_3: { icon: typeof ShieldCheck; label: string; sublabel?: string }[] = [
   { icon: FileText, label: "Protocol development" },
   { icon: Scale, label: "Ethics approval" },
   { icon: Globe, label: "CTRI registration" },
@@ -77,9 +89,7 @@ export default function ThesisResearchSection() {
               <li>Support for publishing thesis-based work in indexed journals - building each resident&apos;s academic profile.</li>
             </ul>
             <p>
-              <span className="inline-block italic text-sm text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded">
-                [ Add a one-line statement of BVH&apos;s research scale once confirmed - e.g. number of publications, ongoing trials, research staff - placeholders. ]
-              </span>
+              Bhaktivedanta Hospital &amp; Research Institute has contributed 268 research publications (181 international), with 10 sponsored clinical trials and 10 investigator-initiated trials currently ongoing, and a research team of 11 employees and 21 students/interns.
             </p>
           </div>
 
@@ -154,9 +164,16 @@ export default function ThesisResearchSection() {
                       <span className="bvh-ring w-10 h-10 flex-shrink-0">
                         <Icon className="w-4 h-4 text-[#2D4387]" />
                       </span>
-                      <span className="font-semibold text-[#2D4387] text-sm leading-snug">
-                        {item.label}
-                      </span>
+                      <div>
+                        <span className="font-semibold text-[#2D4387] text-sm leading-snug block">
+                          {item.label}
+                        </span>
+                        {item.sublabel && (
+                          <span className="text-xs text-[#5A5A5A] mt-0.5 block">
+                            {item.sublabel}
+                          </span>
+                        )}
+                      </div>
                     </div>
                   );
                 })}
@@ -173,9 +190,6 @@ export default function ThesisResearchSection() {
                 <span className="text-[11px] font-bold tracking-wider uppercase text-[#3C84C1]">
                   Tier 2 &middot; The Recognitions
                 </span>
-                <span className="text-[11px] text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
-                  [verify each recognition and its validity]
-                </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
                 {TIER_2.map((item, idx) => {
@@ -188,9 +202,16 @@ export default function ThesisResearchSection() {
                       <span className="bvh-ring w-10 h-10 flex-shrink-0">
                         <Icon className="w-4 h-4 text-[#2D4387]" />
                       </span>
-                      <span className="font-semibold text-[#2D4387] text-sm leading-snug">
-                        {item.label}
-                      </span>
+                      <div>
+                        <span className="font-semibold text-[#2D4387] text-sm leading-snug block">
+                          {item.label}
+                        </span>
+                        {item.sublabel && (
+                          <span className="text-xs text-[#5A5A5A] mt-0.5 block">
+                            {item.sublabel}
+                          </span>
+                        )}
+                      </div>
                     </div>
                   );
                 })}
@@ -217,9 +238,16 @@ export default function ThesisResearchSection() {
                       <span className="bvh-ring w-10 h-10 flex-shrink-0">
                         <Icon className="w-4 h-4 text-[#2D4387]" />
                       </span>
-                      <span className="font-semibold text-[#2D4387] text-sm leading-snug">
-                        {item.label}
-                      </span>
+                      <div>
+                        <span className="font-semibold text-[#2D4387] text-sm leading-snug block">
+                          {item.label}
+                        </span>
+                        {item.sublabel && (
+                          <span className="text-xs text-[#5A5A5A] mt-0.5 block">
+                            {item.sublabel}
+                          </span>
+                        )}
+                      </div>
                     </div>
                   );
                 })}

@@ -50,10 +50,7 @@ export default function FeesSection() {
                 Fee heads comprise tuition, library and annual appraisal charges, plus accommodation charges (only where accommodation is provided) and GST at the prevailing rate.
               </li>
               <li>
-                Indicative amounts:{" "}
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-                  [ insert current figures as per the latest NBEMS bulletin - verify. The NBEMS manuals in our project quote differing tuition figures, so the published number must be confirmed before going live. ]
-                </span>
+                Indicative amounts: Rs 1,25,000 per year
               </li>
               <li>
                 Accredited hospitals cannot charge any capitation fee, security deposit, security bond or caution deposit in any form - an important assurance of fair, transparent admission.
@@ -79,34 +76,26 @@ export default function FeesSection() {
                 <tbody className="divide-y divide-[#dfe3ec] text-[#1A1A1A]">
                   <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                     <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">Tuition Fees</td>
-                    <td className="py-3.5 px-5 text-right">
-                      <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded text-sm">
-                        [ To be confirmed - as fixed by NBEMS ]
-                      </span>
+                    <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A]">
+                      Rs 75,000
                     </td>
                   </tr>
                   <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                     <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">Library &amp; Learning Resources</td>
-                    <td className="py-3.5 px-5 text-right">
-                      <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded text-sm">
-                        [ Standard NBEMS head ]
-                      </span>
+                    <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A]">
+                      Rs 15,000
                     </td>
                   </tr>
                   <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                     <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">Annual Appraisal Charges</td>
-                    <td className="py-3.5 px-5 text-right">
-                      <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded text-sm">
-                        [ Standard NBEMS head ]
-                      </span>
+                    <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A]">
+                      Rs 15,000
                     </td>
                   </tr>
                   <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                     <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">Accommodation Charges</td>
-                    <td className="py-3.5 px-5 text-right">
-                      <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded text-sm">
-                        [ Where provided; strictly capped per NBEMS ]
-                      </span>
+                    <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A]">
+                      Rs 20,000
                     </td>
                   </tr>
                   <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">

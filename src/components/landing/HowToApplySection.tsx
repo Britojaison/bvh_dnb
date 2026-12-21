@@ -49,28 +49,16 @@ export default function HowToApplySection() {
 
               <ul className="list-disc pl-5 space-y-2.5 text-sm sm:text-base text-[#1A1A1A] leading-relaxed">
                 <li>
-                  Name &amp; designation:{" "}
-                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-                    [ placeholder ]
-                  </span>
+                  Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration
                 </li>
                 <li>
-                  Email (academic enquiries):{" "}
-                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-                    [ placeholder ]
-                  </span>
+                  Email (academic enquiries): dnb@bhaktivedantahospital.com
                 </li>
                 <li>
-                  Phone:{" "}
-                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-                    [ placeholder ]
-                  </span>
+                  Phone: 9920203950
                 </li>
                 <li>
-                  Address: Bhaktivedanta Hospital &amp; Research Institute, Mira Road (E), Mumbai.{" "}
-                  <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-sm">
-                    [ confirm full address &amp; map link ]
-                  </span>
+                  Address: Bhaktivedanta Hospital &amp; Research Institute, Srishti Complex, Bhaktivedanta Swami Marg, Mira Road (E), Thane - 401107.
                 </li>
               </ul>
             </div>

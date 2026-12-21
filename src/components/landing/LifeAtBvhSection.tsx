@@ -23,13 +23,17 @@ export default function LifeAtBvhSection() {
             <p className="text-base sm:text-[17px] text-[#1A1A1A] mt-4 leading-relaxed mb-4">
               Beyond clinical training, BVH offers a supportive, values-driven community. Alongside modern, evidence-based medicine, the institute is known for its compassionate, patient-centred ethos and an integrative approach to care - an environment many residents find uniquely grounding.
             </p>
-            <ul className="list-disc pl-5 text-sm">
-              <li>
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">
-                  [ Add 2-3 short lines on campus life, community/outreach involvement, and the institute&apos;s culture - placeholders. ]
-                </span>
-              </li>
-            </ul>
+            <div className="space-y-3 text-base sm:text-[17px] text-[#1A1A1A] leading-relaxed">
+              <p>
+                Our DNB residents enthusiastically participate in various hospital and community service initiatives, embracing the institute&apos;s core philosophy of &ldquo;Serving in Devotion.&rdquo;
+              </p>
+              <p>
+                Life here goes beyond clinical training. It is an opportunity to develop compassion, teamwork, empathy and a spirit of selfless service while growing both professionally and personally.
+              </p>
+              <p>
+                We strive to create an enriching environment where residents learn, serve and grow together.
+              </p>
+            </div>
           </div>
 
           {/* 5-Photo Horizontal Strip matching ss1 */}

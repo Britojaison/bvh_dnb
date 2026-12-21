@@ -54,9 +54,8 @@ const SPEC_STATS: SpecStatItem[] = [
   },
   {
     icon: Bed,
-    value: null,
+    value: 300,
     suffix: "",
-    displayText: "[  ]",
     label: "Total beds",
   },
   {
@@ -69,12 +68,11 @@ const SPEC_STATS: SpecStatItem[] = [
 
 // Supplementary figures to be supplied by BVH (Spec §4)
 const BVH_SUPPLIED_PLACEHOLDERS = [
-  { icon: Bed, label: "Total Hospital Beds", placeholder: "[ Total beds ]" },
-  { icon: Layers, label: "ICU / NICU / PICU Beds", placeholder: "[ ICU/NICU/PICU beds ]" },
-  { icon: Activity, label: "Operation Theatres", placeholder: "[ Number of OTs ]" },
+  { icon: Bed, label: "Total Hospital Beds", placeholder: "300" },
+  { icon: Layers, label: "ICU / NICU / PICU Beds", placeholder: "65" },
+  { icon: Activity, label: "Operation Theatres", placeholder: "10" },
   { icon: Users, label: "Total DNB/DrNB/DRD Seats", placeholder: "[ Total seats / session ]" },
-  { icon: Building2, label: "Accredited Specialties", placeholder: "[ 8 DNB/DrNB/DRD Spokes ]" },
-  { icon: Calendar, label: "PG Teaching Experience", placeholder: "[ Years of PG teaching ]" },
+  { icon: Building2, label: "Accredited Specialties", placeholder: "8" },
 ];
 
 export default function StatsBand() {

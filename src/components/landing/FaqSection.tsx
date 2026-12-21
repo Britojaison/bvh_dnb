@@ -19,7 +19,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "Is a stipend paid?",
-    a: "Yes - a stipend is compulsory and paid for the full duration of training. [ State BVH's stipend figures once confirmed. ]",
+    a: "Yes - a stipend is compulsory and paid for the full duration of training. See the Stipend section above for the year-wise monthly stipend.",
   },
   {
     q: "Can the hospital charge a bond or capitation fee?",
@@ -27,7 +27,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "Is accommodation provided?",
-    a: "[ Answer once accommodation policy is confirmed. ]",
+    a: "Yes. Shared hostel accommodation is available near the hospital premises. Hostel fees are included in the academic fees, and no additional charges are applicable.",
   },
 ];
 

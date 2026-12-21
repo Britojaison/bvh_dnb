@@ -67,20 +67,30 @@ export default function ProgrammeOutcomesSection() {
             </div>
           </div>
 
-          {/* Resident Achievements Card (Seed Examples to be Expanded) */}
+          {/* Resident Achievements Card */}
           <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da]">
             <h3 className="font-serif font-semibold text-base sm:text-lg text-[#2D4387] mb-3">
-              Resident achievements (seed examples to be expanded)
+              Resident achievements
             </h3>
 
-            <div className="p-4 rounded-xl bg-white border border-[#dfe3ec] space-y-2 text-xs sm:text-sm text-[#1A1A1A]">
-              <p className="leading-relaxed">
-                <strong className="text-[#2D4387]">Dr. [name]</strong> - <span>[award/recognition], [conference/year].</span>{" "}
-                <span className="text-[#8E201A] italic">[ Replace and expand with the current, complete list. ]</span>
-              </p>
-              <p className="text-xs text-[#3C84C1] italic pt-2 border-t border-[#dfe3ec]">
-                <em>[[ Pull forward the strongest, most recent achievements; refresh annually. ]]</em>
-              </p>
+            <div className="p-4 rounded-xl bg-white border border-[#dfe3ec] text-xs sm:text-sm text-[#1A1A1A]">
+              <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                <li>
+                  Dr. Makbool Ali Agharia won 3rd prize for poster presentation at the Nephrology Semiweek Conference, 7-9 July 2023.
+                </li>
+                <li>
+                  Dr. Samit Doshi won 2nd prize in the Bi-Monthly Scientific Meeting of Mumbai Urological Society, 25 February 2024.
+                </li>
+                <li>
+                  Dr. Riddhi Jadhav received a Certificate of Commendation from NBEMS for her thesis, &ldquo;Study of Dyslipidemia in Overweight and Obese Children in Age Group 5-18 Years and its Correlation with Anthropometric Parameters and Visceral Fat&rdquo;, submitted towards the DNB Paediatrics degree.
+                </li>
+                <li>
+                  Dr. Ashwath Vasudevan won 2nd prize for poster presentation at the MARDCON Conference, 13 June 2024.
+                </li>
+                <li>
+                  Dr. Neha Nemani won 3rd prize in the IRA S. D. Deodhar Rheumatology Quiz 2026.
+                </li>
+              </ul>
             </div>
           </div>
         </div>

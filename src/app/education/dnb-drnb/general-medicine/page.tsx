@@ -277,7 +277,7 @@ export default function GeneralMedicineSpokePage() {
               </div>
               <div className="bg-white rounded-xl p-4 sm:p-5 border border-[#dfe3ec] border-t-[3px] border-t-[#2D4387]">
                 <span className="block text-xs text-[#5A5A5A] mb-1">Seats per session</span>
-                <span className="inline-block text-sm font-semibold text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[seats - placeholder]</span>
+                <strong className="text-[15px] font-semibold text-[#2D4387]">2</strong>
               </div>
               <div className="bg-white rounded-xl p-4 sm:p-5 border border-[#dfe3ec] border-t-[3px] border-t-[#2D4387]">
                 <span className="block text-xs text-[#5A5A5A] mb-1">Entrance</span>
@@ -285,11 +285,11 @@ export default function GeneralMedicineSpokePage() {
               </div>
               <div className="bg-white rounded-xl p-4 sm:p-5 border border-[#dfe3ec] border-t-[3px] border-t-[#2D4387]">
                 <span className="block text-xs text-[#5A5A5A] mb-1">NBEMS accreditation status</span>
-                <span className="inline-block text-sm font-semibold text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[accredited since / validity - placeholder]</span>
+                <strong className="text-[15px] font-semibold text-[#2D4387]">Accredited since April 2019. Valid up to December 2028</strong>
               </div>
               <div className="bg-white rounded-xl p-4 sm:p-5 border border-[#dfe3ec] border-t-[3px] border-t-[#2D4387]">
                 <span className="block text-xs text-[#5A5A5A] mb-1">Commencement session</span>
-                <span className="inline-block text-sm font-semibold text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded">[January / July - confirm]</span>
+                <strong className="text-[15px] font-semibold text-[#2D4387]">After MCC allotment process</strong>
               </div>
             </div>
 
@@ -409,8 +409,8 @@ export default function GeneralMedicineSpokePage() {
                 <Sparkles className="w-4 h-4 text-[#E08538]" />
                 <span>Numbers to confirm</span>
               </h3>
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
-                [ Add 2-3 department metrics - annual medical admissions, ICU exposure, OPD footfall - placeholders. ]
+              <p className="text-xs sm:text-sm font-medium text-[#2D4387] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
+                46,300+ OPD visits a year | 3,900+ in-patient admissions a year | 22 Medical ICU beds
               </p>
             </div>
           </div>
@@ -438,24 +438,21 @@ export default function GeneralMedicineSpokePage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="p-4 bg-white rounded-xl border border-[#dfe3ec]">
-                  <span className="block text-xl font-bold text-[#5A5A5A] mb-1">-</span>
+                  <span className="block text-xl font-bold text-[#2D4387] mb-1">3,900+</span>
                   <p className="text-sm text-[#1A1A1A]">
-                    Annual medical in-patient admissions:{" "}
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                    Annual medical in-patient admissions: 3,900+
                   </p>
                 </div>
                 <div className="p-4 bg-white rounded-xl border border-[#dfe3ec]">
-                  <span className="block text-xl font-bold text-[#5A5A5A] mb-1">-</span>
+                  <span className="block text-xl font-bold text-[#2D4387] mb-1">22 / 4</span>
                   <p className="text-sm text-[#1A1A1A]">
-                    Medical ICU / HDU beds and exposure:{" "}
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                    Medical ICU / HDU beds and exposure: 22 / 4
                   </p>
                 </div>
                 <div className="p-4 bg-white rounded-xl border border-[#dfe3ec]">
-                  <span className="block text-xl font-bold text-[#5A5A5A] mb-1">-</span>
+                  <span className="block text-xl font-bold text-[#2D4387] mb-1">46,300+</span>
                   <p className="text-sm text-[#1A1A1A]">
-                    General Medicine OPD footfall / year:{" "}
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                    General Medicine OPD footfall / year: 46,300+
                   </p>
                 </div>
               </div>
@@ -464,23 +461,19 @@ export default function GeneralMedicineSpokePage() {
             {/* Clean Bullet List below strip matching ss1 */}
             <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-[#1A1A1A] leading-relaxed max-w-4xl">
               <li>
-                Annual medical in-patient admissions:{" "}
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                Annual medical in-patient admissions: 3,900+
               </li>
               <li>
-                Medical ICU / HDU beds and exposure:{" "}
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                Medical ICU / HDU beds and exposure: 22 / 4
               </li>
               <li>
-                General Medicine OPD footfall / year:{" "}
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ placeholder ]</span>
+                General Medicine OPD footfall / year: 46,300+
               </li>
               <li>
                 Sub-specialty rotations available: pulmonology, critical care, gastroenterology, cardiology, neurology, oncology, endocrinology, emergency medicine, infectious diseases.
               </li>
               <li>
-                Common procedures residents are trained in:{" "}
-                <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">[ list - placeholder ]</span>
+                Common procedures residents are trained in: Intravenous (IV) cannula insertion; Foley&apos;s catheter insertion; Ryle&apos;s tube (RT) insertion; Arterial blood gas (ABG) sampling; Venepuncture; Ultrasound-guided central venous catheter insertion; Ultrasound-guided hemodialysis (HD) catheter insertion; Ultrasound-guided arterial line insertion; Ultrasound-guided ascitic fluid tapping; Ultrasound-guided pleural fluid tapping; Lumbar puncture (CSF collection); Bone marrow aspiration and biopsy; Minor wound management; Endotracheal intubation and mechanical ventilation
               </li>
             </ul>
           </div>
@@ -512,7 +505,7 @@ export default function GeneralMedicineSpokePage() {
           code="GEN-EQP-01"
           description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure. Phase 2; bed and unit detail are pending."
           columns={3}
-          note="[bed strength and unit detail to be supplied]"
+          note="30 beds"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
       { icon: Bed, label: "Medical wards" },
@@ -747,7 +740,7 @@ export default function GeneralMedicineSpokePage() {
 
             <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3">
               <span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
-              <p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and logged in the e-Doctor Logbook for guide review.</p>
+              <p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and logged in the Logbook for guide review.</p>
             </div>
           </div>
         </section>
@@ -766,9 +759,20 @@ export default function GeneralMedicineSpokePage() {
               <p className="text-base sm:text-lg text-[#1A1A1A] leading-relaxed mt-5">
                 A thesis is mandatory for DNB General Medicine. Residents are supported end-to-end by the Medical Research Department and a faculty guide — from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
               </p>
-              <p className="text-sm sm:text-base italic text-[#8E201A] mt-4">
-                [ Add department-specific research highlights — recent resident publications/presentations — placeholders. ]
-              </p>
+              <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-[#1A1A1A] leading-relaxed mt-4">
+                <li>
+                  Dr. Neha Nemani: Vibrio vulnificus Septicaemia with Cutaneous Vasculitis in a Patient with Autoimmune Hepatitis: A Rare Association. International Journal of Medical Science and Current Research, 2026.
+                </li>
+                <li>
+                  Dr. Puneet Jain: Prospective study on safety and efficacy of trimethylglycine in patients with non-alcoholic fatty liver disease with or without fibrosis. International Journal of Health Sciences and Research, 2024.
+                </li>
+                <li>
+                  Dr. Rakeshkumar Gurjar: Evaluation of impact of adherence to inhaled therapy and critical mistakes in inhalation technique on clinical outcomes in patients with obstructive airway diseases in India. IP Indian Journal of Immunology and Respiratory Medicine, 2024.
+                </li>
+                <li>
+                  Dr. Megha M: Study of Sleep Parameters on Respiratory Health and School Performance in Urban Children. Asian Journal of Pediatric Research, 2024.
+                </li>
+              </ul>
               <Link href="/education/dnb-drnb" className="inline-block mt-5 text-base font-semibold text-[#3C84C1] underline underline-offset-2 hover:text-[#2D4387]">
                 See the nine-step thesis workflow on the overview page →
               </Link>
@@ -799,14 +803,23 @@ export default function GeneralMedicineSpokePage() {
                   {[
                     { value: "00%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", placeholder: "[ % — placeholder ]" },
                     { value: "000", label: "Alumni trained & current positions:", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards / achievements:", placeholder: "[ placeholder ]" },
+                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]">
                         <strong className="text-3xl leading-none">{metric.value}</strong>
                         <span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span>
                       </div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label} <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
+                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">
+                        {metric.label}{" "}
+                        {"href" in metric && metric.href ? (
+                          <Link href={metric.href} className="text-[#3C84C1] underline hover:text-[#2D4387]">
+                            {metric.linkText}
+                          </Link>
+                        ) : (
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                        )}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -891,8 +904,8 @@ export default function GeneralMedicineSpokePage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>
