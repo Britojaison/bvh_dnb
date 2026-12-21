@@ -136,243 +136,239 @@ export default function RadioDiagnosisPage() {
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            <div className="lg:col-span-7">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                About the Department
-              </h2>
-              <span className="bvh-rule" />
-              <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
-                <p>
-                The Department of Radiology at Bhaktivedanta Hospital & Research Institute offers a wide range of diagnostic and advanced interventional radiology services. It is well equipped for CT, ultrasound, digital subtraction angiography (DSA) and interventional procedures, and functions 24x7 for routine and emergency imaging.
-              </p>
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              <div className="lg:col-span-7">
+                <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                  About the Department
+                </h2>
+                <span className="bvh-rule" />
+                <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
-                Established on 11 January 1998, the department is staffed by radiologists with fellowship training from leading institutions. Modalities available include X-ray, CT, PET-CT, ultrasound, DEXA and mammography, with a state-of-the-art MRI facility being introduced.
-              </p>
+                    The Department of Radiology at Bhaktivedanta Hospital & Research Institute offers a wide range of diagnostic and advanced interventional radiology services. It is well equipped for CT, ultrasound, digital subtraction angiography (DSA) and interventional procedures, and functions 24x7 for routine and emergency imaging.
+                  </p>
                   <p>
-                The department serves as a tertiary-care referral centre for hospitals and nursing homes from Borivali to Dahanu, supported by an experienced team of consultant and interventional radiologists, residents and trained nursing staff.
-              </p>
+                    Established on 11 January 1998, the department is staffed by radiologists with fellowship training from leading institutions. Modalities available include X-ray, CT, PET-CT, ultrasound, DEXA and mammography, with a state-of-the-art MRI facility being introduced.
+                  </p>
+                  <p>
+                    The department serves as a tertiary-care referral centre for hospitals and nursing homes from Borivali to Dahanu, supported by an experienced team of consultant and interventional radiologists, residents and trained nursing staff.
+                  </p>
+                </div>
               </div>
-            </div>
 
-            {/* Right: Department Photo Card */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Radio Diagnosis Department - Bhaktivedanta Hospital"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#22336a]/85 via-transparent to-transparent"></div>
-                <div className="absolute bottom-4 left-4 right-4 text-white p-3.5 bg-black/40 backdrop-blur-md rounded-xl border border-white/20">
-                  <span className="text-xs uppercase tracking-wider font-semibold text-[#dfe3ec] block">
-                    Radio Diagnosis Department
-                  </span>
-                  <span className="font-serif font-bold text-sm block">
-                    Advanced Clinical Care &amp; Resident Teaching
-                  </span>
+              {/* Right: Department Photo Card */}
+              <div className="lg:col-span-5">
+                <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
+                  <Image
+                    src={PLACEHOLDER_IMAGE}
+                    alt="Radio Diagnosis Department - Bhaktivedanta Hospital"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#22336a]/85 via-transparent to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4 text-white p-3.5 bg-black/40 backdrop-blur-md rounded-xl border border-white/20">
+                    <span className="text-xs uppercase tracking-wider font-semibold text-[#dfe3ec] block">
+                      Radio Diagnosis Department
+                    </span>
+                    <span className="font-serif font-bold text-sm block">
+                      Advanced Clinical Care &amp; Resident Teaching
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* SECTION 3: The Programme at BVH */}
-      <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-4">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              The Programme at Bhaktivedanta Hospital
-            </h2>
-            <span className="bvh-rule" />
-          </div>
+        {/* SECTION 3: The Programme at BVH */}
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-4">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                The Programme at Bhaktivedanta Hospital
+              </h2>
+              <span className="bvh-rule" />
+            </div>
 
-          <ProgrammeFactsGrid programme="Diploma in Radio Diagnosis (DRD)" level="Diploma (Post-MBBS)" duration="2 years" entrance="NEET-PG" />
-          <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
-            <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
-                    <th className="py-4 px-6 w-1/3">Attribute</th>
-                    <th className="py-4 px-6 w-2/3">Detail</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Programme</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">Diploma in Radio Diagnosis (DRD)</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Level</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">Diploma (Post-MBBS)</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Duration</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">2 years</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">NEET-PG</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
-                  </tr>
-                </tbody>
-              </table>
+            <ProgrammeFactsGrid
+              programme="Diploma in Radio Diagnosis (DRD)"
+              level="Diploma (Post-MBBS)"
+              duration="2 years"
+              seats="2"
+              entrance="NEET-PG"
+              commencementSession="After MCC allotment process"
+            />
+            <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse">
+                  <thead>
+                    <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
+                      <th className="py-4 px-6 w-1/3">Attribute</th>
+                      <th className="py-4 px-6 w-2/3">Detail</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Programme</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Diploma in Radio Diagnosis (DRD)</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Level</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Diploma (Post-MBBS)</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Duration</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">2 years</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">NEET-PG</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div className="bg-blue-50/80 border-l-4 border-[#2D4387] p-5 rounded-r-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium">
+                Admission is merit-based through NEET-PG and centralised counselling (MCC of DGHS). See the main DNB & DrNB page for the full pathway, stipend, fees and welfare.
+              </p>
+              <Link
+                href="/education/dnb-drnb"
+                className="inline-flex items-center text-sm font-semibold text-[#2D4387] hover:text-[#E08538] whitespace-nowrap transition"
+              >
+                View main landing page
+                <ArrowRight className="w-4 h-4 ml-1.5" />
+              </Link>
             </div>
           </div>
+        </section>
 
-          <div className="bg-blue-50/80 border-l-4 border-[#2D4387] p-5 rounded-r-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <p className="text-sm sm:text-base text-[#1A1A1A] font-medium">
-              Admission is merit-based through NEET-PG and centralised counselling (MCC of DGHS). See the main DNB & DrNB page for the full pathway, stipend, fees and welfare.
-            </p>
-            <Link
-              href="/education/dnb-drnb"
-              className="inline-flex items-center text-sm font-semibold text-[#2D4387] hover:text-[#E08538] whitespace-nowrap transition"
-            >
-              View main landing page
-              <ArrowRight className="w-4 h-4 ml-1.5" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 4: Why Train in Radio Diagnosis at BVH */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Why Train in Radio Diagnosis at BVH
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Distinguishing academic and clinical pillars that define our postgraduate radiology training.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <RadClock className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                High-volume, round-the-clock exposure across X-ray, ultrasound, CT, mammography, DEXA and PET-CT.
+        {/* SECTION 4: Why Train in Radio Diagnosis at BVH */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-12">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Why Train in Radio Diagnosis at BVH
+              </h2>
+              <span className="bvh-rule" />
+              <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
+                Distinguishing academic and clinical pillars that define our postgraduate radiology training.
               </p>
             </div>
 
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <RadVessel className="w-6 h-6 text-[#E08538]" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <RadClock className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  High-volume, round-the-clock exposure across X-ray, ultrasound, CT, mammography, DEXA and PET-CT.
+                </p>
               </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                Dedicated interventional radiology services, including DSA and vascular/neuro-interventional procedures.
-              </p>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <RadVessel className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  Dedicated interventional radiology services, including DSA and vascular/neuro-interventional procedures.
+                </p>
+              </div>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <RadFaculty className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  Fellowship-trained faculty and a structured, examination-oriented academic schedule.
+                </p>
+              </div>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <RadModality className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  An expanding modality base, including the introduction of MRI.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <RadFaculty className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                Fellowship-trained faculty and a structured, examination-oriented academic schedule.
-              </p>
-            </div>
-
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <RadModality className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                An expanding modality base, including the introduction of MRI.
-              </p>
+            <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
+              <span className="font-semibold text-[#2D4387]">Numbers to confirm: </span>
+              [ Add metrics - scans reported per resident, IR procedures - placeholders. ]
             </div>
           </div>
+        </section>
 
-          <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            <span className="font-semibold text-[#2D4387]">Numbers to confirm: </span>
-            [ Add metrics - scans reported per resident, IR procedures - placeholders. ]
+        {/* SECTION 5: Clinical Exposure & Caseload */}
+        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="max-w-4xl mb-8">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Clinical Exposure &amp; Caseload</h2>
+              <span className="bvh-rule" />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">47,500+ a year</p></div>
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">X-ray, CT procedures, USG-guided procedures</p></div>
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">Supervised by Junior Consultant</p></div>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+        <SpecialtyScopeSection
+          title="Modality map"
+          code="RAD-SUB-01"
+          description="Scope diagram in wheel form showing the imaging modalities in the Diploma in Radio Diagnosis."
+          centerTitle="Diploma in|Radio Diagnosis"
+          centerCaption="Modality map"
+          items={[
+            { label: "X-ray", icon: RadXray }, { label: "Ultrasound and|Doppler", icon: RadUltrasound },
+            { label: "CT", icon: RadModality }, { label: "MRI", icon: RadMri },
+            { label: "PET-CT", icon: RadPetCt }, { label: "DSA and|interventional", icon: RadVessel },
+            { label: "DEXA", icon: RadDexa }, { label: "Mammography", icon: RadMammography },
+          ]}
+        />
 
-      {/* SECTION 5: Clinical Exposure & Caseload */}
-            <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl mb-8">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Clinical Exposure &amp; Caseload</h2>
-            <span className="bvh-rule" />
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#8E201A] mt-2">[ Department-specific annual case volume to be supplied ]</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#8E201A] mt-2">[ Procedures and resident exposure to be supplied ]</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#8E201A] mt-2">[ Supervised responsibilities to be confirmed ]</p></div>
-          </div>
-        </div>
-      </section>
-<SpecialtyScopeSection
-  title="Modality map"
-  code="RAD-SUB-01"
-  description="Scope diagram in wheel form showing the imaging modalities in the Diploma in Radio Diagnosis."
-  centerTitle="Diploma in|Radio Diagnosis"
-  centerCaption="Modality map"
-  items={[
-    { label: "X-ray", icon: RadXray }, { label: "Ultrasound and|Doppler", icon: RadUltrasound },
-    { label: "CT", icon: RadModality }, { label: "MRI", icon: RadMri },
-    { label: "PET-CT", icon: RadPetCt }, { label: "DSA and|interventional", icon: RadVessel },
-    { label: "DEXA", icon: RadDexa }, { label: "Mammography", icon: RadMammography },
-  ]}
-  panel={{
-    title: "Interventional Radiology",
-    notice: "Interventional capabilities need confirmation against the approved diploma scope.",
-    cards: [
-      { label: "Image-guided biopsy", icon: RadMri }, { label: "Drainage", icon: RadDrainage },
-      { label: "Embolisation", icon: RadEmbolisation }, { label: "Angiography", icon: RadVessel },
-      { label: "Vascular and neuro-interventional work", icon: RadVascular },
-    ],
-    closingIcon: RadMonitor,
-    closing: "A dedicated interventional service may include image-guided biopsy, drainage, embolisation and angiography. Confirm the available services before publication.",
-  }}
-/>
-
-{/* SECTION 6: Facilities & Infrastructure */}
-      <SpecialtyFacilitiesSection
+        {/* SECTION 6: Facilities & Infrastructure */}
+        <SpecialtyFacilitiesSection
           code="RAD-EQP-01"
           description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
           columns={5}
           videoId="XyxFeGD8kvc"
           videoTitle="Radiology facilities at Bhaktivedanta Hospital"
-          note="[PACS, reporting workstations and teaching archive to be supplied]"
+          note="PACS system for reporting"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: RadXray, label: "X-ray" },
-      { icon: RadModality, label: "CT" },
-      { icon: RadPetCt, label: "PET-CT" },
-      { icon: RadUltrasound, label: "Ultrasound" },
-      { icon: RadDexa, label: "DEXA" },
-      { icon: RadMammography, label: "Mammography" },
-      { icon: RadClock, label: "24x7 imaging" },
-      { icon: RadMri, label: "MRI now in service" },
-      { icon: RadVessel, label: "Digital subtraction angiography" },
-      { icon: RadMonitor, label: "Interventional radiology suite" }
+            { icon: RadXray, label: "X-ray" },
+            { icon: RadModality, label: "CT" },
+            { icon: RadPetCt, label: "PET-CT" },
+            { icon: RadUltrasound, label: "Ultrasound" },
+            { icon: RadDexa, label: "DEXA" },
+            { icon: RadMammography, label: "Mammography" },
+            { icon: RadClock, label: "24x7 imaging" },
+            { icon: RadMri, label: "MRI now in service" },
+            { icon: RadVessel, label: "Digital subtraction angiography" },
+            { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
           gallery={["CT suite", "MRI suite", "Ultrasound room", "Interventional radiology suite or reporting room"]}
         />
 
-      {/* SECTION 7: Faculty */}
-              <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        {/* SECTION 7: Faculty */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
@@ -401,18 +397,18 @@ export default function RadioDiagnosisPage() {
           </div>
         </section>
 
-      {/* SECTION 8: Weekly Academic Schedule */}
-      <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Weekly Academic Schedule
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Structured teaching sessions, journal clubs, case presentations, and hands-on scanning duties.
-            </p>
-          </div>
+        {/* SECTION 8: Weekly Academic Schedule */}
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-10">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Weekly Academic Schedule
+              </h2>
+              <span className="bvh-rule" />
+              <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
+                Structured teaching sessions, journal clubs, case presentations, and hands-on scanning duties.
+              </p>
+            </div>
 
             {/* Week-at-a-glance strip */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
@@ -423,65 +419,65 @@ export default function RadioDiagnosisPage() {
                 </div>
               ))}
             </div>
-          {/* Desktop Table View */}
-          <div className="hidden sm:block bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-6">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
-                  <th className="py-4 px-6 w-1/3">Day / Frequency</th>
-                  <th className="py-4 px-6 w-2/3">Academic activities</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
-                {academicSchedule.map((item, idx) => (
-                  <tr key={idx} className={idx % 2 === 1 ? 'bg-gray-50/50 hover:bg-gray-50 transition' : 'hover:bg-gray-50 transition'}>
-                    <td className="py-4 px-6 font-semibold text-[#2D4387] whitespace-nowrap">
-                      {item.day}
-                    </td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">
-                      {item.activity}
-                    </td>
+            {/* Desktop Table View */}
+            <div className="hidden sm:block bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-6">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
+                    <th className="py-4 px-6 w-1/3">Day / Frequency</th>
+                    <th className="py-4 px-6 w-2/3">Academic activities</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
+                  {academicSchedule.map((item, idx) => (
+                    <tr key={idx} className={idx % 2 === 1 ? 'bg-gray-50/50 hover:bg-gray-50 transition' : 'hover:bg-gray-50 transition'}>
+                      <td className="py-4 px-6 font-semibold text-[#2D4387] whitespace-nowrap">
+                        {item.day}
+                      </td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">
+                        {item.activity}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
 
-          {/* Mobile Accordion View */}
-          <div className="sm:hidden space-y-3 mb-6">
-            {academicSchedule.map((item, idx) => {
-              const isOpen = activeAccordion === idx;
-              return (
-                <div
-                  key={idx}
-                  className="border border-[#dfe3ec] rounded-lg overflow-hidden bg-white shadow-sm"
-                >
-                  <button
-                    onClick={() => toggleAccordion(idx)}
-                    className="w-full flex items-center justify-between p-4 text-left font-semibold text-[#2D4387] bg-[#EAEDF5]/60 hover:bg-[#EAEDF5]/70 transition"
+            {/* Mobile Accordion View */}
+            <div className="sm:hidden space-y-3 mb-6">
+              {academicSchedule.map((item, idx) => {
+                const isOpen = activeAccordion === idx;
+                return (
+                  <div
+                    key={idx}
+                    className="border border-[#dfe3ec] rounded-lg overflow-hidden bg-white shadow-sm"
                   >
-                    <span>{item.day}</span>
-                    <ChevronDown className={`w-4 h-4 text-[#2D4387] transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-                  </button>
-                  {isOpen && (
-                    <div className="p-4 bg-white text-sm text-[#1A1A1A] border-t border-[#dfe3ec]">
-                      <p className="font-medium text-[#2D4387] mb-1">Academic activities:</p>
-                      <p>{item.activity}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+                    <button
+                      onClick={() => toggleAccordion(idx)}
+                      className="w-full flex items-center justify-between p-4 text-left font-semibold text-[#2D4387] bg-[#EAEDF5]/60 hover:bg-[#EAEDF5]/70 transition"
+                    >
+                      <span>{item.day}</span>
+                      <ChevronDown className={`w-4 h-4 text-[#2D4387] transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                    </button>
+                    {isOpen && (
+                      <div className="p-4 bg-white text-sm text-[#1A1A1A] border-t border-[#dfe3ec]">
+                        <p className="font-medium text-[#2D4387] mb-1">Academic activities:</p>
+                        <p>{item.activity}</p>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
 
-          <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            [ Confirm the current schedule. ]
+            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
+              [ Confirm the current schedule. ]
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* SECTION 9: Your Training Journey (Figure 6 - 2 Nodes for Diploma) */}
-              <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+        {/* SECTION 9: Your Training Journey (Figure 6 - 2 Nodes for Diploma) */}
+        <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
@@ -515,58 +511,69 @@ export default function RadioDiagnosisPage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
-      {/* SECTION 10: Thesis & Research */}
-      <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Thesis & Research
-            </h2>
-            <span className="bvh-rule" />
-            <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
-              <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
-                Research methodology and academic activity form part of the training. As this is an NBEMS Diploma, the thesis/research requirement differs from DNB programmes.
-              </p>
-            </div>
-            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              [ Confirm the exact research/thesis requirement for the Diploma from the current NBEMS Diploma bulletin, and add any department-specific research highlights - placeholders. ]
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 11: Outcomes (Spec 5.9 Dashboard) */
-              <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
+        {/* SECTION 10: Thesis & Research */}
+        <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
-            <span className="bvh-rule" />
-            <div className="mt-5">
-              <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
-              <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
-                  {[
-                    { value: "00%", label: "Diploma in Radio Diagnosis final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
-                  ].map((metric) => (
-                    <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
-                    </div>
-                  ))}
-                </div>
+            <div className="max-w-4xl">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Thesis & Research
+              </h2>
+              <span className="bvh-rule" />
+              <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
+                <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
+                  Research methodology and academic activity form part of the training. As this is an NBEMS Diploma, the thesis/research requirement differs from DNB programmes.
+                </p>
+              </div>
+              <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
+                [ Confirm the exact research/thesis requirement for the Diploma from the current NBEMS Diploma bulletin, and add any department-specific research highlights - placeholders. ]
               </div>
             </div>
           </div>
         </section>
-}
-      {/* SECTION 12: Resident & Faculty Voices */}
-              <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+
+        {/* SECTION 11: Outcomes (Spec 5.9 Dashboard) */
+          <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
+            <div className="w-full px-6 sm:px-10 lg:px-12">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
+              <span className="bvh-rule" />
+              <div className="mt-5">
+                <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
+                <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
+                  <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
+                    {[
+                      { value: "100%", label: "Diploma in Radio Diagnosis final examination pass rate", display: "100%" },
+                      { value: "4", label: "Alumni trained and current positions", display: "4" },
+                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
+                    ].map((metric) => (
+                      <div key={metric.label} className="flex flex-col items-center">
+                        <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">
+                          <strong className="text-3xl leading-none">{metric.value}</strong>
+                        </div>
+                        <p className="mt-2 text-sm font-semibold text-[#2D4387]">
+                          {metric.label}:{" "}
+                          {"href" in metric && metric.href ? (
+                            <Link href={metric.href} className="text-[#3C84C1] underline hover:text-[#2D4387]">
+                              {metric.linkText}
+                            </Link>
+                          ) : (
+                            <span className="text-[#1A1A1A] font-bold">{metric.display}</span>
+                          )}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        }
+        {/* SECTION 12: Resident & Faculty Voices */}
+        <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
@@ -580,7 +587,6 @@ export default function RadioDiagnosisPage() {
                 { type: "video", videoId: "ckXnizCsjPY", name: "Radio Diagnosis resident", title: "Resident testimonial", kind: "YouTube video" },
                 { type: "video", videoId: "G-xWmXYn9aY", name: "Head of Department, Radiology", title: "HOD testimonial", kind: "YouTube video" },
                 { type: "video", videoId: "R1dGn5XW75A", name: "Radiology consultant", title: "Consultant testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "Kh4Vwr8qgVg", name: "Radiology consultant", title: "Consultant testimonial", kind: "YouTube video" },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
@@ -612,8 +618,8 @@ export default function RadioDiagnosisPage() {
           </div>
         </section>
 
-      {/* SECTION 13: How to Apply / Enquire */}
-                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+        {/* SECTION 13: How to Apply / Enquire */}
+        <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>
@@ -629,8 +635,8 @@ export default function RadioDiagnosisPage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>
