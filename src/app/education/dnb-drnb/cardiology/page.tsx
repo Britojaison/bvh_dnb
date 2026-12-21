@@ -52,10 +52,12 @@ interface AcademicScheduleItem {
 }
 
 const academicSchedule: AcademicScheduleItem[] = [
-  {
-    day: '[ Confirm ]',
-    activity: "[ Provide the department's current weekly academic schedule - the PPT did not include a weekly timetable. ]",
-  },
+  { day: 'Monday', activity: 'Case presentation & discussion' },
+  { day: 'Wednesday', activity: 'Faculty tutorial / lecture' },
+  { day: 'Thursday', activity: 'Seminar' },
+  { day: 'Friday', activity: 'Journal club' },
+  { day: 'Once a week', activity: 'Grand rounds' },
+  { day: 'Once a month', activity: 'Clinical audit' },
 ];
 
 interface FacultyMember {
@@ -163,7 +165,15 @@ export default function CardiologyPage() {
             <span className="bvh-rule" />
           </div>
 
-          <ProgrammeFactsGrid programme="DrNB Cardiology" level="Super-specialty (Post-MD/DNB feeder)" duration="3 years" entrance="NEET-SS" />
+          <ProgrammeFactsGrid
+            programme="DrNB Cardiology"
+            level="Super-specialty (Post-MD/DNB feeder)"
+            duration="3 years"
+            seats="1"
+            entrance="NEET-SS"
+            accreditationStatus="Accredited since February 2025. Valid up to June 2029"
+            commencementSession="After MCC allotment process"
+          />
           <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
@@ -273,9 +283,8 @@ export default function CardiologyPage() {
             </div>
           </div>
 
-          <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            <span className="font-semibold text-[#2D4387]">Numbers to confirm: </span>
-            [ Add metrics - annual angiographies/angioplasties, device implants - placeholders. ]
+          <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-[#2D4387] font-medium">
+            1,293 angiographies | 580 angioplasties | 40 device implants
           </div>
         </div>
       </section>
@@ -288,9 +297,9 @@ export default function CardiologyPage() {
             <span className="bvh-rule" />
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#8E201A] mt-2">[ Department-specific annual case volume to be supplied ]</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#8E201A] mt-2">[ Procedures and resident exposure to be supplied ]</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#8E201A] mt-2">[ Supervised responsibilities to be confirmed ]</p></div>
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">OPD: 8,600+ | IPD: 1,700+</p></div>
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">Major surgeries: 600+ | Minor surgeries: 1,200+</p></div>
+            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">Supervised by teaching faculty</p></div>
           </div>
         </div>
       </section>
@@ -484,7 +493,7 @@ export default function CardiologyPage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
@@ -508,32 +517,7 @@ export default function CardiologyPage() {
         </div>
       </section>
 
-      {/* SECTION 11: Outcomes (Spec 5.9 Dashboard) */
-              <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
-          <div className="w-full px-6 sm:px-10 lg:px-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
-            <span className="bvh-rule" />
-            <div className="mt-5">
-              <div className="mb-3 p-2.5 rounded-md border-l-4 border-[#E08538] bg-[#FFF2DC] text-xs sm:text-sm text-[#704b18]"><strong className="mr-2">BLOCKED - GEN-DSH-01</strong>Outcomes mini-dashboard - Phase 2, NOT FOR RELEASE. Build the slot; leave unpopulated.</div>
-              <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
-                  {[
-                    { value: "00%", label: "DrNB Cardiology final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
-                  ].map((metric) => (
-                    <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-}
+
       {/* SECTION 12: Resident & Faculty Voices */}
               <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -597,8 +581,8 @@ export default function CardiologyPage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>
