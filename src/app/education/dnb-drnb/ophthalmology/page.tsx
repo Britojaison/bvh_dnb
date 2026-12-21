@@ -163,7 +163,15 @@ export default function OphthalmologySpokePage() {
             <span className="bvh-rule" />
             </div>
 
-            <ProgrammeFactsGrid programme="DNB Ophthalmology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" />
+            <ProgrammeFactsGrid
+              programme="DNB Ophthalmology"
+              level="Broad specialty (Post-MBBS)"
+              duration="3 years (post-MBBS) / 2 years (post-diploma)"
+              seats="2 (3-year, post-MBBS) + 2 (2-year, post-diploma)"
+              entrance="NEET-PG"
+              accreditationStatus="Accredited since March 2021. Valid up to December 2030"
+              commencementSession="After MCC allotment process"
+            />
             {/* Desktop Table View */}
             <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
@@ -355,10 +363,7 @@ export default function OphthalmologySpokePage() {
                   Ophthalmology out-patients / year:
                 </span>
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
-                  28,600+
-                </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 26,000+]
+                  77,400+
                 </span>
               </div>
 
@@ -381,9 +386,6 @@ export default function OphthalmologySpokePage() {
                 <span className="text-2xl font-serif font-bold text-[#2D4387] mt-2 block">
                   440+
                 </span>
-                <span className="text-xs text-[#5A5A5A] font-mono mt-1 block">
-                  [verify; previously 400+]
-                </span>
               </div>
             </div>
 
@@ -394,10 +396,7 @@ export default function OphthalmologySpokePage() {
                   At associate centre (Sheth P. V. Doshi Hospital):
                 </strong>
                 <p className="text-sm text-gray-800 leading-relaxed">
-                  24,200 out-patients, 6,930 camp surgeries, 1,155 concessional surgeries{" "}
-                  <span className="font-mono text-xs text-[#5A5A5A] bg-[#EAEDF5]/60 px-2 py-0.5 rounded border border-[#dfe3ec]">
-                    [verify; previously 22,000 / 6,300 / 1,050]
-                  </span>
+                  24,200 out-patients, 6,930 camp surgeries, 1,155 concessional surgeries
                 </p>
               </div>
 
@@ -464,8 +463,8 @@ export default function OphthalmologySpokePage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">HOD_DATA.name</h3>
-                <p className="text-sm text-[#1A1A1A]">HOD_DATA.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{HOD_DATA.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{HOD_DATA.qualification}</p><p>{HOD_DATA.experience}</p></div>
               </div>
             </div>
@@ -599,7 +598,7 @@ export default function OphthalmologySpokePage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
@@ -624,9 +623,11 @@ export default function OphthalmologySpokePage() {
                   Department Research Highlights
                 </h3>
               </div>
-              <p className="text-xs sm:text-sm text-[#5A5A5A] font-mono bg-white p-4 rounded-xl border border-[#dfe3ec]">
-                [ Add department-specific research highlights - recent resident publications/presentations - placeholders. ]
-              </p>
+              <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-[#1A1A1A] bg-white p-4 rounded-xl border border-[#dfe3ec] leading-relaxed">
+                <li>
+                  Dr. Vishakha Patil: Clinical morphology and anterior segment optical coherence tomography analysis of trabeculectomy blebs. International Journal of Ophthalmology Research, 2026.
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -644,11 +645,20 @@ export default function OphthalmologySpokePage() {
                   {[
                     { value: "00%", label: "DNB Ophthalmology final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
+                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">
+                        {metric.label}:{" "}
+                        {"href" in metric && metric.href ? (
+                          <Link href={metric.href} className="text-[#3C84C1] underline hover:text-[#2D4387]">
+                            {metric.linkText}
+                          </Link>
+                        ) : (
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                        )}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -721,8 +731,8 @@ export default function OphthalmologySpokePage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>

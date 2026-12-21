@@ -158,7 +158,15 @@ export default function ObstetricsGynaecologySpokePage() {
             <span className="bvh-rule" />
             </div>
 
-            <ProgrammeFactsGrid programme="DNB Obstetrics &amp; Gynaecology" level="Broad specialty (Post-MBBS)" duration="3 years" entrance="NEET-PG" />
+            <ProgrammeFactsGrid
+              programme="DNB Obstetrics &amp; Gynaecology"
+              level="Broad specialty (Post-MBBS)"
+              duration="3 years (post-MBBS) / 2 years (post-diploma)"
+              seats="1 (3-year, post-MBBS) + 1 (2-year, post-diploma)"
+              entrance="NEET-PG"
+              accreditationStatus="Accredited since January 2023. Valid up to December 2027"
+              commencementSession="After MCC allotment process"
+            />
             {/* Desktop Table View */}
             <div style={{ display: "none" }} className="programme-legacy-view bg-white rounded-2xl border border-[#dfe3ec] shadow-sm overflow-hidden mb-6 hidden md:block">
               <div className="overflow-x-auto">
@@ -330,7 +338,7 @@ export default function ObstetricsGynaecologySpokePage() {
             {/* Numbers to confirm */}
             <div className="w-full rounded-lg border border-dashed border-[#d8c4ae] px-3 py-2 text-[11px] leading-relaxed text-[#666] flex items-center gap-1">
               <Search className="h-4 w-4 shrink-0" />
-              <span>Numbers to confirm: <span className="text-[#9e3028] bg-[#f8e9e7] px-1">[ Add metrics — annual deliveries, caesarean/normal split, gynae surgeries — placeholders. ]</span></span>
+              <span>Numbers to confirm: <strong className="text-[#2D4387] font-medium">1,050+ deliveries a year | 650+ gynaecological and laparoscopic surgeries a year</strong></span>
             </div>
           </div>
         </section>
@@ -354,21 +362,21 @@ export default function ObstetricsGynaecologySpokePage() {
               <h3 className="mb-2 font-serif text-base font-semibold text-[#2D4387]">Clinical exposure strip</h3>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                 {[
-                  ["Annual deliveries:", "[ placeholder ]"],
-                  ["High-risk pregnancies managed / year:", "[ placeholder ]"],
-                  ["Gynaecological & laparoscopic surgeries / year:", "[ placeholder ]"],
+                  ["Annual deliveries:", "1,050+"],
+                  ["High-risk pregnancies managed / year:", "210+"],
+                  ["Gynaecological & laparoscopic surgeries / year:", "650+"],
                 ].map(([label, value]) => (
                   <div key={label} className="min-h-[86px] rounded-lg bg-white p-2.5 text-[11px] leading-relaxed text-[#333]">
-                    <span className="mb-1 block text-lg font-semibold leading-none text-[#b9a17b]">—</span>
-                    {label} <span className="text-[#9e3028] bg-[#f8e9e7] px-1">{value}</span>
+                    <span className="mb-1 block text-lg font-semibold leading-none text-[#2D4387]">{value}</span>
+                    {label} <strong className="text-[#2D4387]">{value}</strong>
                   </div>
                 ))}
               </div>
             </div>
             <ul className="w-full list-disc space-y-2 pl-8 pt-3 text-sm leading-relaxed text-[#333]">
-              <li>Annual deliveries: <span className="text-[#9e3028]">[ placeholder ]</span></li>
-              <li>High-risk pregnancies managed / year: <span className="text-[#9e3028]">[ placeholder ]</span></li>
-              <li>Gynaecological &amp; laparoscopic surgeries / year: <span className="text-[#9e3028]">[ placeholder ]</span></li>
+              <li>Annual deliveries: <strong className="text-[#2D4387]">1,050+</strong></li>
+              <li>High-risk pregnancies managed / year: <strong className="text-[#2D4387]">210+</strong></li>
+              <li>Gynaecological &amp; laparoscopic surgeries / year: <strong className="text-[#2D4387]">650+</strong></li>
               <li>Exposure: antenatal &amp; high-risk obstetrics, labour ward, operative obstetrics, infertility/IUI, minimal-access gynaecology and perinatology.</li>
             </ul>
           </div>
@@ -429,8 +437,8 @@ export default function ObstetricsGynaecologySpokePage() {
               <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
-                <h3 className="text-lg font-serif font-bold text-[#2D4387]">HOD_DATA.name</h3>
-                <p className="text-sm text-[#1A1A1A]">HOD_DATA.designation</p>
+                <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
+                <p className="text-sm text-[#1A1A1A]">{HOD_DATA.designation}</p>
                 <div className="text-sm text-[#5A5A5A]"><p>{HOD_DATA.qualification}</p><p>{HOD_DATA.experience}</p></div>
               </div>
             </div>
@@ -564,7 +572,7 @@ export default function ObstetricsGynaecologySpokePage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the e-Doctor Logbook for guide review.</p></div>
+            <div className="mt-4 p-4 bg-[#F7F0E8] rounded-2xl flex items-center gap-3"><span className="w-11 h-11 bvh-ring flex-shrink-0"><BookOpen className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span><p className="text-sm sm:text-base text-[#1A1A1A]">Supervised at every stage, and recorded in the Logbook for guide review.</p></div>
           </div>
         </section>
 
@@ -609,11 +617,20 @@ export default function ObstetricsGynaecologySpokePage() {
                   {[
                     { value: "00%", label: "DNB Obstetrics &amp; Gynaecology final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", placeholder: "[ placeholder ]" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
-                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">{metric.label}: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span></p>
+                      <p className="mt-2 text-sm font-semibold text-[#2D4387]">
+                        {metric.label}:{" "}
+                        {"href" in metric && metric.href ? (
+                          <Link href={metric.href} className="text-[#3C84C1] underline hover:text-[#2D4387]">
+                            {metric.linkText}
+                          </Link>
+                        ) : (
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                        )}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -686,8 +703,8 @@ export default function ObstetricsGynaecologySpokePage() {
                   <div className="p-4 bg-[#F7F0E8] rounded-xl">
                     <h3 className="font-serif font-bold text-lg text-[#2D4387] mb-3">Contact - Academic Cell / DNB Coordinator</h3>
                     <ul className="list-disc pl-10 space-y-4 text-base">
-                      <li>Name &amp; designation: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
-                      <li>Academic enquiry email: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span> | Phone: <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">[ placeholder ]</span></li>
+                      <li>Name &amp; designation: Dr. Bhakti Bhatt, Manager Medical Administration</li>
+                      <li>Academic enquiry email: dnb@bhaktivedantahospital.com | Phone: 9920203950</li>
                     </ul>
                   </div>
                 </div>
