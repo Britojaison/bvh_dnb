@@ -38,10 +38,7 @@ export default function SpecialtyFacilitiesSection({
           <h2 className="text-2xl font-serif font-semibold tracking-tight text-[#2D4387] sm:text-3xl">
             Facilities &amp; Infrastructure
           </h2>
-          <span className="bvh-rule" />
-          <div className="mb-3 mt-4 rounded-md border-l-[3px] border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-[11px] leading-snug text-[#24466b]">
-            <strong className="mr-1.5">{code}</strong>{description}
-          </div>
+          <span className="bvh-rule mb-4" />
 
           <div className={`grid grid-cols-2 gap-2.5 ${columnClass}`}>
             {equipment.map(({ label, icon: Icon }) => (
@@ -67,10 +64,6 @@ export default function SpecialtyFacilitiesSection({
             </details>
           ) : <div className="mb-5" />}
 
-          <div className="mb-2 rounded-md border-l-[3px] border-[#3C84C1] bg-[#E8F1FA] px-3 py-2 text-[11px] leading-snug text-[#24466b]">
-            <strong className="mr-1.5">{code.replace("EQP", "FAC")} to 04</strong>
-            Facilities gallery - four real photographs, 4:3, captioned, graded warm. Equipment correctly identified in every caption. No stock imagery.
-          </div>
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {gallery.slice(0, 4).map((title, index) => (
               <div key={title} className="relative aspect-[4/3] overflow-hidden rounded-xl border border-dashed border-[#c6d1e4] bg-[repeating-linear-gradient(135deg,#e4e9f2_0px,#e4e9f2_12px,#edf0f6_12px,#edf0f6_24px)]">

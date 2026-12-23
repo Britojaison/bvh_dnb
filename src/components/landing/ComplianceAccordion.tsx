@@ -118,7 +118,7 @@ export default function ComplianceAccordion() {
             <p>Leave beyond 30 days a year needs prior NBEMS approval and extends the training period.</p>
             <p className="pt-1">
               <a
-                href="/docs/NBEMS_Leave_Rule_22.11.2024.pdf"
+                href="/document/NBEMS_Leave_Rule_22.11.2024.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#2D4387] font-semibold underline hover:text-[#3C84C1]"

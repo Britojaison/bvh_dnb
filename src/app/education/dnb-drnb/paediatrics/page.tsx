@@ -438,15 +438,6 @@ export default function PaediatricsSpokePage() {
             { label: "Paediatric nephrology" }, { label: "Haematology-oncology" },
             { label: "Allergy" }, { label: "Paediatric ENT" },
           ]}
-          panel={{
-            title: "Paediatric Cardiology and the High-Risk Infant Clinic",
-            notice: "Continuum-of-care details, including the High-Risk Infant Clinic, immunisation and rehabilitation, need final departmental approval.",
-            cards: [
-              { label: "High-risk newborn" }, { label: "NICU and PICU" },
-              { label: "High-Risk Infant Clinic" }, { label: "Immunisation" },
-              { label: "Rehabilitation follow-up" },
-            ],
-          }}
         />
 
         {/* 6. Facilities & Infrastructure (§6) */}
@@ -660,12 +651,11 @@ export default function PaediatricsSpokePage() {
             <span className="bvh-rule" />
             <div className="mt-5">
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
                     { value: "00%", label: "DNB Paediatrics final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>

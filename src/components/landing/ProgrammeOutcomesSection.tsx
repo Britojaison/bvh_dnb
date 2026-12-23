@@ -68,7 +68,7 @@ export default function ProgrammeOutcomesSection() {
           </div>
 
           {/* Resident Achievements Card */}
-          <div className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da]">
+          <div id="resident-achievements" className="p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] scroll-mt-24">
             <h3 className="font-serif font-semibold text-base sm:text-lg text-[#2D4387] mb-3">
               Resident achievements
             </h3>

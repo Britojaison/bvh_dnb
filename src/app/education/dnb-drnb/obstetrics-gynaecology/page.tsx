@@ -338,7 +338,7 @@ export default function ObstetricsGynaecologySpokePage() {
             {/* Numbers to confirm */}
             <div className="w-full rounded-lg border border-dashed border-[#d8c4ae] px-3 py-2 text-[11px] leading-relaxed text-[#666] flex items-center gap-1">
               <Search className="h-4 w-4 shrink-0" />
-              <span>Numbers to confirm: <strong className="text-[#2D4387] font-medium">1,050+ deliveries a year | 650+ gynaecological and laparoscopic surgeries a year</strong></span>
+              <span><strong className="text-[#2D4387] font-medium">1,050+ deliveries a year | 650+ gynaecological and laparoscopic surgeries a year</strong></span>
             </div>
           </div>
         </section>
@@ -354,7 +354,6 @@ export default function ObstetricsGynaecologySpokePage() {
               <span className="bvh-rule" />
             </div>
             <div className="w-full rounded-xl border border-dashed border-[#d8b78b] p-3.5" style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,255,255,.62) 0 8px, transparent 8px 16px)" }}>
-              <span className="mb-1 inline-block rounded-sm border border-dashed border-[#e08a00] px-1.5 py-0.5 text-[9px] font-semibold text-[#704b18]">Blocked — data pending</span>
               <h3 className="mb-2 font-serif text-base font-semibold text-[#2D4387]">Clinical exposure strip</h3>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                 {[
@@ -391,15 +390,6 @@ export default function ObstetricsGynaecologySpokePage() {
             { label: "Minimal-access gynaecology", icon: MoveUpRight }, { label: "Robotic gynaecological surgery", icon: Bot },
             { label: "Perinatology", icon: PersonStanding },
           ]}
-          panel={{
-            title: "Gynaecological & Minimal-Access Surgery",
-            notice: "Surgical approach comparison and robotic-surgery details require approval before publication.",
-            cards: [
-              { label: "Open", icon: PenLine }, { label: "Laparoscopic", icon: MoveUpRight },
-              { label: "Hysteroscopic", icon: MoveUpRight }, { label: "Robotic", icon: Bot },
-            ],
-            closing: "A broad spectrum of gynaecological surgery, including advanced laparoscopic and minimally invasive procedures. Confirm the robotic programme wording before publication.",
-          }}
         />
 
         {/* 6. Facilities & Infrastructure (§6) */}
@@ -607,12 +597,11 @@ export default function ObstetricsGynaecologySpokePage() {
             <span className="bvh-rule" />
             <div className="mt-5">
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
                     { value: "00%", label: "DNB Obstetrics &amp; Gynaecology final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>

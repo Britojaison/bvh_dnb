@@ -405,10 +405,6 @@ export default function GeneralMedicineSpokePage() {
 
             {/* Numbers to confirm */}
             <div className="p-6 bg-[#EAEDF5] rounded-xl border border-[#dfe3ec] shadow-sm">
-              <h3 className="font-serif font-bold text-sm sm:text-base text-[#2D4387] mb-3 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-[#E08538]" />
-                <span>Numbers to confirm</span>
-              </h3>
               <p className="text-xs sm:text-sm font-medium text-[#2D4387] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
                 46,300+ OPD visits a year | 3,900+ in-patient admissions a year | 22 Medical ICU beds
               </p>
@@ -789,14 +785,11 @@ export default function GeneralMedicineSpokePage() {
 
             <div className="mt-5">
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">
-                  Phase 2 — not for release · awaiting BVH data
-                </span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
                     { value: "00%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", placeholder: "[ % — placeholder ]" },
                     { value: "000", label: "Alumni trained & current positions:", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
+                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]">
@@ -831,7 +824,6 @@ export default function GeneralMedicineSpokePage() {
             <span className="bvh-rule" />
             </div>
 
-              <strong className="mr-2">GEN-CRD-01</strong>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { type: "video", name: "[Resident name — General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },

@@ -364,7 +364,7 @@ export default function RadioDiagnosisPage() {
             { icon: RadVessel, label: "Digital subtraction angiography" },
             { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
-          gallery={["CT suite", "MRI suite", "Ultrasound room", "Interventional radiology suite or reporting room"]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -542,12 +542,11 @@ export default function RadioDiagnosisPage() {
               <span className="bvh-rule" />
               <div className="mt-5">
                 <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
-                  <span className="inline-block px-2 py-0.5 border border-dashed border-[#E08538] rounded text-[11px] font-semibold text-[#9a5a08]">Phase 2 - not for release; awaiting BVH data</span>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                     {[
                       { value: "100%", label: "Diploma in Radio Diagnosis final examination pass rate", display: "100%" },
                       { value: "4", label: "Alumni trained and current positions", display: "4" },
-                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#outcomes", linkText: "View Resident achievements →" },
+                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                     ].map((metric) => (
                       <div key={metric.label} className="flex flex-col items-center">
                         <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">

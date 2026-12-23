@@ -315,7 +315,6 @@ export default function UrologyPage() {
           </div>
 
           <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-[#2D4387] font-medium">
-            <span className="font-semibold text-[#2D4387]">Numbers to confirm: </span>
             650+ major surgeries a year | 1,000+ minor surgeries a year | 11 kidney transplants
           </div>
         </div>
@@ -347,15 +346,6 @@ export default function UrologyPage() {
     { label: "Uro-oncology", icon: Ribbon }, { label: "Kidney transplantation", icon: Droplet },
     { label: "Urodynamics and|uroflowmetry", icon: ChartNoAxesCombined },
   ]}
-  panel={{
-    title: "End-to-End Kidney Care",
-    notice: "The full kidney-care pathway and confirmed availability of robotic surgery need departmental approval.",
-    cards: [
-      { label: "Nephrology and dialysis", icon: Droplet }, { label: "Work-up and urodynamics", icon: ChartNoAxesCombined },
-      { label: "Transplantation", icon: HeartPulse }, { label: "Follow-up", icon: CalendarDays },
-    ],
-    closing: "A coordinated pathway can connect nephrology, urology, transplantation and follow-up. Confirm pathway details before publication.",
-  }}
 />
 
 {/* SECTION 6: Facilities & Infrastructure */}

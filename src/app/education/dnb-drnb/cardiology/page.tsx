@@ -451,10 +451,7 @@ export default function CardiologyPage() {
             })}
           </div>
 
-          <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            [ Confirm the current schedule. ]
           </div>
-        </div>
       </section>
 
       {/* SECTION 9: Your Training Journey (Figure 6 - 3 Nodes for DrNB) */}

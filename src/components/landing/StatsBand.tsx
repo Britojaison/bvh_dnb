@@ -149,7 +149,6 @@ export default function StatsBand() {
             <Search className="w-4 h-4 text-[#5A5A5A] flex-shrink-0 mt-1" />
             <div className="text-xs sm:text-sm text-[#5A5A5A] leading-relaxed flex flex-wrap items-center gap-x-3 gap-y-1.5">
               <span className="font-semibold text-[#2D4387] uppercase tracking-wider text-xs">
-                Figures to be supplied by BVH:
               </span>
               {BVH_SUPPLIED_PLACEHOLDERS.map((pl, idx) => (
                 <span key={idx} className="inline-flex items-center gap-1.5">
