@@ -137,219 +137,219 @@ export default function UrologyPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DrNB Urology"} description={"Three-year, NBEMS-accredited super-specialty training at a centre of excellence equipped for the full spectrum of urology and transplantation."} />
+        <SpecialtyPageHero title={"DrNB Urology"} description={"Three-year, NBEMS-accredited super-specialty training at a centre of excellence equipped for the full spectrum of urology and transplantation."} image="/images/Banners/Urology - banner image.png" meta="3 years · 1 seat · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            <div className="lg:col-span-7">
-              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-                About the Department
-              </h2>
-              <span className="bvh-rule" />
-              <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
-                <p>
-                The Urology Centre at Bhaktivedanta Hospital & Research Institute is a super-specialty centre of excellence, equipped with state-of-the-art technology under one roof to diagnose and treat the full spectrum of urological disease, including transplantation. All advanced treatment modalities are available at this highly specialised centre.
-              </p>
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              <div className="lg:col-span-7">
+                <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                  About the Department
+                </h2>
+                <span className="bvh-rule" />
+                <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
-                The Centre is supported by a team of qualified, experienced consultants, doctors, nurses and paramedical staff who keep abreast of the latest procedures and advances through regular participation in conferences and workshops, both in India and abroad.
-              </p>
+                    The Urology Centre at Bhaktivedanta Hospital & Research Institute is a super-specialty centre of excellence, equipped with state-of-the-art technology under one roof to diagnose and treat the full spectrum of urological disease, including transplantation. All advanced treatment modalities are available at this highly specialised centre.
+                  </p>
                   <p>
-                BVH is a 300-bedded multi-specialty hospital with an NBEMS-accredited urology training programme.
-              </p>
+                    The Centre is supported by a team of qualified, experienced consultants, doctors, nurses and paramedical staff who keep abreast of the latest procedures and advances through regular participation in conferences and workshops, both in India and abroad.
+                  </p>
+                  <p>
+                    BVH is a 300-bedded multi-specialty hospital with an NBEMS-accredited urology training programme.
+                  </p>
+                </div>
               </div>
-            </div>
 
-            {/* Right: Department Photo Card */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
-                <Image
-                  src={PLACEHOLDER_IMAGE}
-                  alt="Urology Department - Bhaktivedanta Hospital"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#22336a]/85 via-transparent to-transparent"></div>
-                <div className="absolute bottom-4 left-4 right-4 text-white p-3.5 bg-black/40 backdrop-blur-md rounded-xl border border-white/20">
-                  <span className="text-xs uppercase tracking-wider font-semibold text-[#dfe3ec] block">
-                    Urology Department
-                  </span>
-                  <span className="font-serif font-bold text-sm block">
-                    Advanced Clinical Care &amp; Resident Teaching
-                  </span>
+              {/* Right: Department Photo Card */}
+              <div className="lg:col-span-5">
+                <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
+                  <Image
+                    src="/images/Urology - About photo Urology department.jpg"
+                    alt="Urology Department - Bhaktivedanta Hospital"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#22336a]/85 via-transparent to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4 text-white p-3.5 bg-black/40 backdrop-blur-md rounded-xl border border-white/20">
+                    <span className="text-xs uppercase tracking-wider font-semibold text-[#dfe3ec] block">
+                      Urology Department
+                    </span>
+                    <span className="font-serif font-bold text-sm block">
+                      Advanced Clinical Care &amp; Resident Teaching
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* SECTION 3: The Programme at BVH */}
-      <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-4">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              The Programme at Bhaktivedanta Hospital
-            </h2>
-            <span className="bvh-rule" />
-          </div>
+        {/* SECTION 3: The Programme at BVH */}
+        <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-4">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                The Programme at Bhaktivedanta Hospital
+              </h2>
+              <span className="bvh-rule" />
+            </div>
 
-          <ProgrammeFactsGrid
-            programme="DrNB Urology"
-            level="Super-specialty (Post-MS/MCh/DNB feeder)"
-            duration="3 years"
-            seats="1"
-            entrance="NEET-SS"
-            accreditationStatus="Accredited since June 2023. Valid up to June 2028"
-            commencementSession="After MCC allotment process"
-          />
-          <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
-            <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
-                    <th className="py-4 px-6 w-1/3">Attribute</th>
-                    <th className="py-4 px-6 w-2/3">Detail</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Programme</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">DrNB Urology</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Level</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">Super-specialty (Post-MS/MCh/DNB feeder)</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Duration</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">3 years</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">NEET-SS</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50/70 transition">
-                    <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
-                  </tr>
-                </tbody>
-              </table>
+            <ProgrammeFactsGrid
+              programme="DrNB Urology"
+              level="Super-specialty (Post-MS/MCh/DNB feeder)"
+              duration="3 years"
+              seats="1"
+              entrance="NEET-SS"
+              accreditationStatus="Accredited since June 2023. Valid up to June 2028"
+              commencementSession="After MCC allotment process"
+            />
+            <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse">
+                  <thead>
+                    <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
+                      <th className="py-4 px-6 w-1/3">Attribute</th>
+                      <th className="py-4 px-6 w-2/3">Detail</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Programme</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">DrNB Urology</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Level</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Super-specialty (Post-MS/MCh/DNB feeder)</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Duration</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">3 years</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">NEET-SS</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50/70 transition">
+                      <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div className="bg-blue-50/80 border-l-4 border-[#2D4387] p-5 rounded-r-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium">
+                Admission is merit-based through NEET-SS and centralised counselling (MCC of DGHS). See the main DNB & DrNB page for the full pathway, stipend, fees and welfare.
+              </p>
+              <Link
+                href="/education/dnb-drnb"
+                className="inline-flex items-center text-sm font-semibold text-[#2D4387] hover:text-[#E08538] whitespace-nowrap transition"
+              >
+                View main landing page
+                <ArrowRight className="w-4 h-4 ml-1.5" />
+              </Link>
             </div>
           </div>
+        </section>
 
-          <div className="bg-blue-50/80 border-l-4 border-[#2D4387] p-5 rounded-r-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <p className="text-sm sm:text-base text-[#1A1A1A] font-medium">
-              Admission is merit-based through NEET-SS and centralised counselling (MCC of DGHS). See the main DNB & DrNB page for the full pathway, stipend, fees and welfare.
-            </p>
-            <Link
-              href="/education/dnb-drnb"
-              className="inline-flex items-center text-sm font-semibold text-[#2D4387] hover:text-[#E08538] whitespace-nowrap transition"
-            >
-              View main landing page
-              <ArrowRight className="w-4 h-4 ml-1.5" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 4: Why Train in Urology at BVH */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-12">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Why Train in Urology at BVH
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Distinguishing surgical, operative, and academic pillars that define our super-specialty urological training.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Droplet className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                A dedicated super-specialty centre with the full spectrum of urological care, including transplantation.
+        {/* SECTION 4: Why Train in Urology at BVH */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-12">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Why Train in Urology at BVH
+              </h2>
+              <span className="bvh-rule" />
+              <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
+                Distinguishing surgical, operative, and academic pillars that define our super-specialty urological training.
               </p>
             </div>
 
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <MoveUpRight className="w-6 h-6 text-[#E08538]" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <Droplet className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  A dedicated super-specialty centre with the full spectrum of urological care, including transplantation.
+                </p>
               </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                Exposure to advanced endourology, laparoscopic/minimally invasive urology and reconstructive procedures.
-              </p>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <MoveUpRight className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  Exposure to advanced endourology, laparoscopic/minimally invasive urology and reconstructive procedures.
+                </p>
+              </div>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <Building2 className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  Multi-specialty hospital setting enabling rich peri-operative and interdisciplinary exposure.
+                </p>
+              </div>
+
+              <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
+                <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
+                  <Globe className="w-6 h-6 text-[#E08538]" />
+                </div>
+                <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
+                  Active academic culture with national and international conference and workshop participation.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Building2 className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                Multi-specialty hospital setting enabling rich peri-operative and interdisciplinary exposure.
-              </p>
-            </div>
-
-            <div className="bg-[#EAEDF5]/60 border border-[#dfe3ec] rounded-xl p-6 hover:shadow-md transition">
-              <div className="w-12 h-12 rounded-lg bg-[#2D4387] text-white flex items-center justify-center mb-5">
-                <Globe className="w-6 h-6 text-[#E08538]" />
-              </div>
-              <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                Active academic culture with national and international conference and workshop participation.
-              </p>
+            <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-[#2D4387] font-medium">
+              650+ major surgeries a year | 1,000+ minor surgeries a year | 11 kidney transplants
             </div>
           </div>
+        </section>
 
-          <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-[#2D4387] font-medium">
-            650+ major surgeries a year | 1,000+ minor surgeries a year | 11 kidney transplants
+        {/* SECTION 5: Clinical Exposure & Caseload */}
+        <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="max-w-4xl mb-8">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Clinical Exposure &amp; Caseload</h2>
+              <span className="bvh-rule" />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">OPD: 8,400+ | IPD: 1,000+ | Major surgeries: 650+ | Minor surgeries: 1,000+ | Kidney transplants: 11</p></div>
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#1A1A1A] mt-2 leading-relaxed">DJ stenting; URSL; RIRS; PCNL; TURP; TURBT; PCN insertion; Laser cystolithotripsy; HoLEP assistance; Percutaneous cystolithotripsy; Open cystolithotomy; Circumcision; Orchiectomy; Hydrocele surgeries; Oncological surgeries assistance; Radical cystoprostatectomy with ileal conduit; Ureteroileal anastomosis; Pelvic lymph node dissections; Millin&apos;s prostatectomy assistance; Open nephrectomy; Open nephroureterectomy; Bladder cuff excisions; Ureteric reimplantation; Open pyeloplasty assistance; Penectomy assistance; All laparoscopic surgeries assistance; Port insertions; All robotic surgeries assistance; Suprapubic catheterisations; Difficult Foley catheterisations via flexible cystoscopy; VVF repair surgeries assistance; BMG urethroplasty assistance; BMG harvesting; Andrology surgeries; Microscopic varicocelectomy; TURED; Priapism aspirations; Renal transplant surgeries; Donor nephrectomy and recipient surgery assistance</p></div>
+              <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">Supervised by teaching faculty</p></div>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+        <SpecialtyScopeSection
+          title="Scope of practice wheel"
+          code="URO-SUB-01"
+          description="Scope diagram in wheel form showing the breadth of urology practice."
+          centerTitle="Urology"
+          centerCaption="Scope of practice"
+          items={[
+            { label: "Endourology and|stone treatment", icon: MoveUpRight }, { label: "Lithotripsy", icon: Waves },
+            { label: "Laparoscopic and|robotic urology", icon: Bot }, { label: "Open and|reconstructive urology", icon: PenLine },
+            { label: "Uro-oncology", icon: Ribbon }, { label: "Kidney transplantation", icon: Droplet },
+            { label: "Urodynamics and|uroflowmetry", icon: ChartNoAxesCombined },
+          ]}
+        />
 
-      {/* SECTION 5: Clinical Exposure & Caseload */}
-            <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl mb-8">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Clinical Exposure &amp; Caseload</h2>
-            <span className="bvh-rule" />
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Clinical volume</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">OPD: 8,400+ | IPD: 1,000+ | Major surgeries: 650+ | Minor surgeries: 1,000+ | Kidney transplants: 11</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Procedural exposure</h3><p className="text-sm text-[#1A1A1A] mt-2 leading-relaxed">DJ stenting; URSL; RIRS; PCNL; TURP; TURBT; PCN insertion; Laser cystolithotripsy; HoLEP assistance; Percutaneous cystolithotripsy; Open cystolithotomy; Circumcision; Orchiectomy; Hydrocele surgeries; Oncological surgeries assistance; Radical cystoprostatectomy with ileal conduit; Ureteroileal anastomosis; Pelvic lymph node dissections; Millin&apos;s prostatectomy assistance; Open nephrectomy; Open nephroureterectomy; Bladder cuff excisions; Ureteric reimplantation; Open pyeloplasty assistance; Penectomy assistance; All laparoscopic surgeries assistance; Port insertions; All robotic surgeries assistance; Suprapubic catheterisations; Difficult Foley catheterisations via flexible cystoscopy; VVF repair surgeries assistance; BMG urethroplasty assistance; BMG harvesting; Andrology surgeries; Microscopic varicocelectomy; TURED; Priapism aspirations; Renal transplant surgeries; Donor nephrectomy and recipient surgery assistance</p></div>
-            <div className="bg-white p-5 rounded-2xl border border-[#dfe3ec]"><h3 className="font-serif font-bold text-lg text-[#2D4387]">Resident participation</h3><p className="text-sm text-[#1A1A1A] font-medium mt-2">Supervised by teaching faculty</p></div>
-          </div>
-        </div>
-      </section>
-<SpecialtyScopeSection
-  title="Scope of practice wheel"
-  code="URO-SUB-01"
-  description="Scope diagram in wheel form showing the breadth of urology practice."
-  centerTitle="Urology"
-  centerCaption="Scope of practice"
-  items={[
-    { label: "Endourology and|stone treatment", icon: MoveUpRight }, { label: "Lithotripsy", icon: Waves },
-    { label: "Laparoscopic and|robotic urology", icon: Bot }, { label: "Open and|reconstructive urology", icon: PenLine },
-    { label: "Uro-oncology", icon: Ribbon }, { label: "Kidney transplantation", icon: Droplet },
-    { label: "Urodynamics and|uroflowmetry", icon: ChartNoAxesCombined },
-  ]}
-/>
-
-{/* SECTION 6: Facilities & Infrastructure */}
-      <SpecialtyFacilitiesSection
+        {/* SECTION 6: Facilities & Infrastructure */}
+        <SpecialtyFacilitiesSection
           code="URO-EQP-01"
           description="Facilities and equipment board: icon tiles built in HTML. Bracketed items render visibly, never filled with an invented figure."
           columns={3}
@@ -358,21 +358,21 @@ export default function UrologyPage() {
           note="[list key equipment: lithotripsy, laser, laparoscopy / robotics, transplant facilities - to be supplied]"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: LampCeiling, label: "Kidney Care Centre theatres with the latest technology" },
-      { icon: MoveUpRight, label: "Endourology" },
-      { icon: Waves, label: "Lithotripsy" },
-      { icon: Bot, label: "A live robotic and laparoscopic programme" },
-      { icon: Droplet, label: "Kidney transplantation" },
-      { icon: ChartNoAxesCombined, label: "Uroflowmetry and urodynamic studies" },
-      { icon: FileText, label: "Dialysis unit" },
-      { icon: CircleDot, label: "Imaging and interventional support" },
-      { icon: Bed, label: "ICU and peri-operative care" }
+            { icon: LampCeiling, label: "Kidney Care Centre theatres with the latest technology" },
+            { icon: MoveUpRight, label: "Endourology" },
+            { icon: Waves, label: "Lithotripsy" },
+            { icon: Bot, label: "A live robotic and laparoscopic programme" },
+            { icon: Droplet, label: "Kidney transplantation" },
+            { icon: ChartNoAxesCombined, label: "Uroflowmetry and urodynamic studies" },
+            { icon: FileText, label: "Dialysis unit" },
+            { icon: CircleDot, label: "Imaging and interventional support" },
+            { icon: Bed, label: "ICU and peri-operative care" }
           ]}
-          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]}
+          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.jpg", "/images/Urology - Uroflowmetry or dialysis unit.jpg"]}
         />
 
-      {/* SECTION 7: Faculty */}
-              <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        {/* SECTION 7: Faculty */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
@@ -401,18 +401,18 @@ export default function UrologyPage() {
           </div>
         </section>
 
-      {/* SECTION 8: Weekly Academic Schedule */}
-      <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="mb-10">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Weekly Academic Schedule
-            </h2>
-            <span className="bvh-rule" />
-            <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
-              Structured bedside teaching, seminar symposia, mortality meets, and journal clubs.
-            </p>
-          </div>
+        {/* SECTION 8: Weekly Academic Schedule */}
+        <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="mb-10">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Weekly Academic Schedule
+              </h2>
+              <span className="bvh-rule" />
+              <p className="text-base sm:text-lg text-[#5A5A5A] max-w-3xl">
+                Structured bedside teaching, seminar symposia, mortality meets, and journal clubs.
+              </p>
+            </div>
 
             {/* Week-at-a-glance strip */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
@@ -423,65 +423,65 @@ export default function UrologyPage() {
                 </div>
               ))}
             </div>
-          {/* Desktop Table View */}
-          <div className="hidden sm:block bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-6">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
-                  <th className="py-4 px-6 w-1/3">Day / Frequency</th>
-                  <th className="py-4 px-6 w-2/3">Academic activities</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
-                {academicSchedule.map((item, idx) => (
-                  <tr key={idx} className={idx % 2 === 1 ? 'bg-gray-50/50 hover:bg-gray-50 transition' : 'hover:bg-gray-50 transition'}>
-                    <td className="py-4 px-6 font-semibold text-[#2D4387] whitespace-nowrap">
-                      {item.day}
-                    </td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">
-                      {item.activity}
-                    </td>
+            {/* Desktop Table View */}
+            <div className="hidden sm:block bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-6">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-[#2D4387] text-white text-sm sm:text-base font-semibold">
+                    <th className="py-4 px-6 w-1/3">Day / Frequency</th>
+                    <th className="py-4 px-6 w-2/3">Academic activities</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody className="divide-y divide-[#dfe3ec] text-sm sm:text-base">
+                  {academicSchedule.map((item, idx) => (
+                    <tr key={idx} className={idx % 2 === 1 ? 'bg-gray-50/50 hover:bg-gray-50 transition' : 'hover:bg-gray-50 transition'}>
+                      <td className="py-4 px-6 font-semibold text-[#2D4387] whitespace-nowrap">
+                        {item.day}
+                      </td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">
+                        {item.activity}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
 
-          {/* Mobile Accordion View */}
-          <div className="sm:hidden space-y-3 mb-6">
-            {academicSchedule.map((item, idx) => {
-              const isOpen = activeAccordion === idx;
-              return (
-                <div
-                  key={idx}
-                  className="border border-[#dfe3ec] rounded-lg overflow-hidden bg-white shadow-sm"
-                >
-                  <button
-                    onClick={() => toggleAccordion(idx)}
-                    className="w-full flex items-center justify-between p-4 text-left font-semibold text-[#2D4387] bg-[#EAEDF5]/60 hover:bg-[#EAEDF5]/70 transition"
+            {/* Mobile Accordion View */}
+            <div className="sm:hidden space-y-3 mb-6">
+              {academicSchedule.map((item, idx) => {
+                const isOpen = activeAccordion === idx;
+                return (
+                  <div
+                    key={idx}
+                    className="border border-[#dfe3ec] rounded-lg overflow-hidden bg-white shadow-sm"
                   >
-                    <span>{item.day}</span>
-                    <ChevronDown className={`w-4 h-4 text-[#2D4387] transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-                  </button>
-                  {isOpen && (
-                    <div className="p-4 bg-white text-sm text-[#1A1A1A] border-t border-[#dfe3ec]">
-                      <p className="font-medium text-[#2D4387] mb-1">Academic activities:</p>
-                      <p>{item.activity}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+                    <button
+                      onClick={() => toggleAccordion(idx)}
+                      className="w-full flex items-center justify-between p-4 text-left font-semibold text-[#2D4387] bg-[#EAEDF5]/60 hover:bg-[#EAEDF5]/70 transition"
+                    >
+                      <span>{item.day}</span>
+                      <ChevronDown className={`w-4 h-4 text-[#2D4387] transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                    </button>
+                    {isOpen && (
+                      <div className="p-4 bg-white text-sm text-[#1A1A1A] border-t border-[#dfe3ec]">
+                        <p className="font-medium text-[#2D4387] mb-1">Academic activities:</p>
+                        <p>{item.activity}</p>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
 
-          <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-            [ Confirm the current schedule. ]
+            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
+              [ Confirm the current schedule. ]
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* SECTION 9: Your Training Journey (Figure 6 - 3 Nodes for DrNB) */}
-              <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+        {/* SECTION 9: Your Training Journey (Figure 6 - 3 Nodes for DrNB) */}
+        <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
@@ -491,8 +491,8 @@ export default function UrologyPage() {
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
                 { year: "Year 1 - Foundation", description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 2 - Consolidation", description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment.", marker: "NBEMS Formative Assessment Test (FAT)" },
+                { year: "Year 3 - Mastery", description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination" },
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
                   <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring">{stage.year.startsWith("Year 1") ? <Stethoscope className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : stage.year.startsWith("Year 2") ? <ChartNoAxesCombined className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /> : <GraduationCap className="w-5 h-5 text-[#2D4387]" aria-hidden="true" />}</span>
@@ -520,46 +520,46 @@ export default function UrologyPage() {
           </div>
         </section>
 
-      {/* SECTION 10: Thesis & Research */}
-      <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl">
-            <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
-              Thesis & Research
-            </h2>
-            <span className="bvh-rule" />
-            <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
-              <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
-                A thesis is a mandatory component of this programme. Residents are supported end-to-end by the Medical Research Department and a faculty guide - from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
-              </p>
+        {/* SECTION 10: Thesis & Research */}
+        <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+          <div className="w-full px-6 sm:px-10 lg:px-12">
+            <div className="max-w-4xl">
+              <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
+                Thesis & Research
+              </h2>
+              <span className="bvh-rule" />
+              <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
+                <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
+                  A thesis is a mandatory component of this programme. Residents are supported end-to-end by the Medical Research Department and a faculty guide - from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
+                </p>
+              </div>
+              <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-[#1A1A1A] bg-gray-50 border border-[#dfe3ec] rounded-lg p-4 leading-relaxed">
+                <li>
+                  Dr. Samit Doshi: Rare, rapid and resolved: a case of primary aggressive testicular non-Hodgkin&apos;s lymphoma. International Surgery Journal, 2026.
+                </li>
+                <li>
+                  Dr. Samit Doshi: A rare remnant causing roadblock: obstructive azoospermia by a giant prostatic utricle cyst. International Journal of Scientific Research, 2026.
+                </li>
+                <li>
+                  Dr. Samit Doshi: Pelvi-ureteric junction obstruction caused by an aberrant left renal vein: laparoscopic management. Global Journal for Research Analysis, 2025.
+                </li>
+                <li>
+                  Dr. Samit Doshi: A Prospective, Observational Study to compare the effectiveness of self-administered patient questionnaires, the International Prostate Symptom Score (IPSS) and the Visual Prostate Symptom Score (VPSS), in evaluating lower urinary tract symptoms in patients with Benign Prostatic Enlargement. International Journal of Medical Science and Current Research (IJMSCR), 2025.
+                </li>
+                <li>
+                  Dr. Samit Doshi: An Unusual Presentation Of Pheochromocytoma Induced Cardiomyopathy. International Journal of Medical Science and Current Research, 2024.
+                </li>
+                <li>
+                  Dr. Samit Doshi: Female paraurethral leiomyoma: a rare entity. International Journal of Scientific Research, 2024.
+                </li>
+              </ul>
             </div>
-            <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-[#1A1A1A] bg-gray-50 border border-[#dfe3ec] rounded-lg p-4 leading-relaxed">
-              <li>
-                Dr. Samit Doshi: Rare, rapid and resolved: a case of primary aggressive testicular non-Hodgkin&apos;s lymphoma. International Surgery Journal, 2026.
-              </li>
-              <li>
-                Dr. Samit Doshi: A rare remnant causing roadblock: obstructive azoospermia by a giant prostatic utricle cyst. International Journal of Scientific Research, 2026.
-              </li>
-              <li>
-                Dr. Samit Doshi: Pelvi-ureteric junction obstruction caused by an aberrant left renal vein: laparoscopic management. Global Journal for Research Analysis, 2025.
-              </li>
-              <li>
-                Dr. Samit Doshi: A Prospective, Observational Study to compare the effectiveness of self-administered patient questionnaires, the International Prostate Symptom Score (IPSS) and the Visual Prostate Symptom Score (VPSS), in evaluating lower urinary tract symptoms in patients with Benign Prostatic Enlargement. International Journal of Medical Science and Current Research (IJMSCR), 2025.
-              </li>
-              <li>
-                Dr. Samit Doshi: An Unusual Presentation Of Pheochromocytoma Induced Cardiomyopathy. International Journal of Medical Science and Current Research, 2024.
-              </li>
-              <li>
-                Dr. Samit Doshi: Female paraurethral leiomyoma: a rare entity. International Journal of Scientific Research, 2024.
-              </li>
-            </ul>
           </div>
-        </div>
-      </section>
+        </section>
 
 
-      {/* SECTION 12: Resident & Faculty Voices */}
-              <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        {/* SECTION 12: Resident & Faculty Voices */}
+        <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
@@ -567,17 +567,16 @@ export default function UrologyPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "qcJFDPhzkcE", name: "Urology resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Urology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", videoId: "QptoOkmyvUA", name: "Urology resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "EYU2VvwESBA", name: "Head of Department, Urology", title: "HOD testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "T5DKbEScdjE", name: "Urology consultant", title: "Consultant testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "qcJFDPhzkcE", name: "Dr Harshad", title: "DrNB resident, Urology", kind: "YouTube video", quote: "My mentors are accomplished urologists who know me by name and invest in my growth." },
+                { type: "video", videoId: "QptoOkmyvUA", name: "Dr Samit", title: "DrNB resident, Urology", kind: "YouTube video", quote: "Training on a robotic platform at this stage of my career is a genuine privilege, and it is shaping me into a modern urologist." },
+                { type: "video", videoId: "EYU2VvwESBA", name: "Dr Vikas", title: "Faculty, Urology", kind: "YouTube video", quote: "More than technique, we teach judgment: when to operate, which approach to choose and how to keep a patient safe." },
+                { type: "video", videoId: "T5DKbEScdjE", name: "Dr Ajay", title: "Faculty, Urology", kind: "YouTube video", quote: "A complete urologist is a skilled operator and a thoughtful clinician scientist, and we develop both deliberately." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
-                  <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
-                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <p className="text-sm text-[#3B3B3B] leading-relaxed">{item.quote}</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
                 <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
@@ -596,15 +595,15 @@ export default function UrologyPage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-      {/* SECTION 13: How to Apply / Enquire */}
-                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+        {/* SECTION 13: How to Apply / Enquire */}
+        <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>

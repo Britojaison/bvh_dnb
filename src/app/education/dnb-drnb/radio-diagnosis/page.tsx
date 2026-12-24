@@ -132,7 +132,7 @@ export default function RadioDiagnosisPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic and interventional radiology, with 24x7 imaging across modern modalities."} />
+        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic and interventional radiology, with 24x7 imaging across modern modalities."} image="/images/Banners/Radio Diagnosis - banner image.png" meta="2 years · 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -364,7 +364,7 @@ export default function RadioDiagnosisPage() {
             { icon: RadVessel, label: "Digital subtraction angiography" },
             { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
-          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.jpg", "/images/Radio Diagnosis - Ultrasound room.jpg", undefined]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -546,7 +546,7 @@ export default function RadioDiagnosisPage() {
                     {[
                       { value: "100%", label: "Diploma in Radio Diagnosis final examination pass rate", display: "100%" },
                       { value: "4", label: "Alumni trained and current positions", display: "4" },
-                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
+                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements Ã¢â€ â€™" },
                     ].map((metric) => (
                       <div key={metric.label} className="flex flex-col items-center">
                         <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">
@@ -579,17 +579,15 @@ export default function RadioDiagnosisPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "ZJC_0r8ulV4", name: "Radio Diagnosis resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Radio Diagnosis resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", videoId: "ckXnizCsjPY", name: "Radio Diagnosis resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "G-xWmXYn9aY", name: "Head of Department, Radiology", title: "HOD testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "R1dGn5XW75A", name: "Radiology consultant", title: "Consultant testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "ZJC_0r8ulV4", name: "Dr Amruta", title: "Resident, Radio Diagnosis", kind: "YouTube video", quote: "Every study I report is entered into my NBEMS e-logbook and reviewed by my guide. So my learning is structured and accountable." },
+                { type: "video", videoId: "G-xWmXYn9aY", name: "Dr Ankush", title: "Faculty, Radio Diagnosis", kind: "YouTube video", quote: "Radiology is taught at the console and the reporting workstation, with the images in front of you. And that is exactly how we train our residents." },
+                { type: "video", videoId: "R1dGn5XW75A", name: "Dr Nilesh", title: "Faculty, Radio Diagnosis", kind: "YouTube video", quote: "Our aim is to graduate radiologists who interpret with confidence, reason from evidence and never stop learning." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
-                  <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
-                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <p className="text-sm text-[#3B3B3B] leading-relaxed">{item.quote}</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
                 <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
@@ -608,7 +606,7 @@ export default function RadioDiagnosisPage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>

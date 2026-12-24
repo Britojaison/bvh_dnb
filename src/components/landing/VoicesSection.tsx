@@ -10,12 +10,7 @@ interface VideoCard {
   subtitle: string;
   placeholderNote?: string;
   videoId?: string;
-}
-
-interface QuoteCard {
-  speakerPrefix: string;
-  speakerPlaceholder: string;
-  quote: string;
+  quote?: string;
 }
 
 const VIDEO_FILMS: VideoCard[] = [
@@ -24,36 +19,22 @@ const VIDEO_FILMS: VideoCard[] = [
     subtitle: "Institution-wide film · about 3 min",
   },
   {
-    title: "A welcome from the Medical Superintendent",
-    subtitle: "Dr Vijaykumar Gawali - Medical Superintendent, Centres of Excellence, Research & Academics",
+    title: "Dr Vijaykumar Gawali",
+    subtitle: "Medical Superintendent (leadership)",
     videoId: "i1h5OlWWI5Q",
+    quote: "Everything we do follows the guidelines of the National Board of Examinations in Medical Sciences. Very little is left to chance, and nothing is left for you to work out on your own.",
   },
   {
-    title: "Message from the Deputy Director",
-    subtitle: "Dr Sivaprasad - Deputy Director",
-    placeholderNote: "[confirm full name and qualifications]",
+    title: "Ms Ojasvi",
+    subtitle: "DNB admissions / academic coordinator",
+    videoId: "6GZsoH5B3Gw",
+    quote: "Think of me as your first point of contact. From the moment you consider joining us right through admission and settling in, I am the person you come to.",
   },
   {
-    title: "DNB Programme Highlights",
-    subtitle: "Institution-wide film",
-  },
-];
-
-const PULL_QUOTES: QuoteCard[] = [
-  {
-    speakerPrefix: "Faculty testimonial - ",
-    speakerPlaceholder: "[ name, designation ]",
-    quote: "[ short pull-quote ]",
-  },
-  {
-    speakerPrefix: "Resident testimonial - ",
-    speakerPlaceholder: "[ name, specialty, batch ]",
-    quote: "[ short pull-quote ]",
-  },
-  {
-    speakerPrefix: "Alumnus testimonial - ",
-    speakerPlaceholder: "[ name, current position ]",
-    quote: "[ short pull-quote ]",
+    title: "Dr Medha",
+    subtitle: "Resident, Radio Diagnosis",
+    videoId: "ckXnizCsjPY",
+    quote: "My mentors know me by name and invest in me personally. That is the 'Serving in Devotion' culture you feel here every day.",
   },
 ];
 
@@ -86,10 +67,11 @@ export default function VoicesSection() {
                 className="bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec] overflow-hidden flex flex-col justify-between hover:border-[#3C84C1] transition cursor-pointer group"
               >
                 {/* 16:9 Video Thumbnail */}
-                <div className="relative aspect-video bg-[#D9DEEB] overflow-hidden">
+                <div className="relative w-full aspect-video bg-[#D9DEEB] overflow-hidden">
                   {v.videoId ? (
                     <iframe
-                      className="absolute inset-0 h-full w-full"
+                      className="absolute inset-0 z-10 h-full w-full border-0"
+                      style={{ width: "100%", height: "100%" }}
                       src={`https://www.youtube-nocookie.com/embed/${v.videoId}`}
                       title={v.title}
                       loading="lazy"
@@ -122,7 +104,7 @@ export default function VoicesSection() {
 
                 {/* Title & Subtitle */}
                 <div className="p-5">
-                  <h3 className="font-serif font-semibold text-base text-[#2D4387] leading-snug mb-1.5">
+                  <h3 className="font-serif font-semibold text-base text-[#2D4387] tracking-tight leading-snug mb-1.5">
                     {v.title}
                   </h3>
                   <p className="text-xs sm:text-[13px] text-[#5A5A5A] leading-relaxed">
@@ -133,33 +115,11 @@ export default function VoicesSection() {
                       </span>
                     )}
                   </p>
-                </div>
-              </div>
-            ))}
-
-            {PULL_QUOTES.map((q, idx) => (
-              <div
-                key={`quote-${idx}`}
-                className="bg-white rounded-2xl border border-[#dfe3ec] p-6 flex flex-col justify-between min-h-[220px]"
-              >
-                <div>
-                  <span className="block font-serif text-4xl leading-none text-[#8E201A] mb-3 select-none">
-                    &ldquo;
-                  </span>
-                  <p className="text-sm sm:text-[15px]">
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-2 py-0.5 rounded font-normal">
-                      {q.quote}
-                    </span>
-                  </p>
-                </div>
-
-                <div className="pt-4 mt-6 border-t border-[#dfe3ec]">
-                  <p className="font-serif font-semibold text-sm text-[#2D4387] leading-snug">
-                    {q.speakerPrefix}
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-sans text-xs font-normal">
-                      {q.speakerPlaceholder}
-                    </span>
-                  </p>
+                  {v.quote && (
+                    <p className="mt-3 pt-3 border-t border-[#dfe3ec] text-xs sm:text-[13px] italic text-[#3B3B3B] leading-relaxed">
+                      &ldquo;{v.quote}&rdquo;
+                    </p>
+                  )}
                 </div>
               </div>
             ))}

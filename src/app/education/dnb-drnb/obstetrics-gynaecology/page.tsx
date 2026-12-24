@@ -87,7 +87,11 @@ export default function ObstetricsGynaecologySpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB Obstetrics \u0026 Gynaecology"} description={"Three-year, NBEMS-accredited training in one of BVH\u0027s oldest and finest departments - a leading destination for maternity and women\u0027s healthcare in Mumbai."} />
+        <SpecialtyPageHero
+          title={"DNB Obstetrics \u0026 Gynaecology"}
+          description={"Three-year, NBEMS-accredited training in one of BVH\u0027s oldest and finest departments - a leading destination for maternity and women\u0027s healthcare in Mumbai."}
+          image="/images/Banners/Obstetrics and Gynaecology - banner image.png"
+        />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -97,7 +101,7 @@ export default function ObstetricsGynaecologySpokePage() {
                 <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                   About the Department
                 </h2>
-<span className="bvh-rule" />
+                <span className="bvh-rule" />
 
                 <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
@@ -155,7 +159,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 The Programme at Bhaktivedanta Hospital
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             <ProgrammeFactsGrid
@@ -265,7 +269,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <h2 className="text-[28px] leading-tight font-serif font-semibold text-[#2D4387] tracking-tight">
                 Why Train in Obstetrics &amp; Gynaecology at Bhaktivedanta Hospital
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             {/* Render as icon cards */}
@@ -276,12 +280,12 @@ export default function ObstetricsGynaecologySpokePage() {
                     <PersonStanding className="w-5 h-5" />
                   </div>
                   <div>
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
-                    High-volume obstetric exposure
-                  </h3>
-                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
-                    High-volume obstetric and gynaecological exposure across the full continuum of women&apos;s healthcare.
-                  </p>
+                    <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                      High-volume obstetric exposure
+                    </h3>
+                    <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
+                      High-volume obstetric and gynaecological exposure across the full continuum of women&apos;s healthcare.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -292,12 +296,12 @@ export default function ObstetricsGynaecologySpokePage() {
                     <Home className="w-5 h-5" />
                   </div>
                   <div>
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
-                    Dedicated mother-and-child centre
-                  </h3>
-                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
-                    Dedicated mother-and-child centre with modern OTs, NICU and ICU backup.
-                  </p>
+                    <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                      Dedicated mother-and-child centre
+                    </h3>
+                    <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
+                      Dedicated mother-and-child centre with modern OTs, NICU and ICU backup.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -308,12 +312,12 @@ export default function ObstetricsGynaecologySpokePage() {
                     <MoveUpRight className="w-5 h-5" />
                   </div>
                   <div>
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
-                    Advanced laparoscopic surgery
-                  </h3>
-                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
-                    Strong training in advanced laparoscopic and minimally invasive gynaecological surgery.
-                  </p>
+                    <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                      Advanced laparoscopic surgery
+                    </h3>
+                    <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
+                      Strong training in advanced laparoscopic and minimally invasive gynaecological surgery.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -324,12 +328,12 @@ export default function ObstetricsGynaecologySpokePage() {
                     <Presentation className="w-5 h-5" />
                   </div>
                   <div>
-                  <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
-                    Structured academics and research
-                  </h3>
-                  <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
-                    Structured academics with perinatology meets jointly with Paediatrics, plus research and thesis support.
-                  </p>
+                    <h3 className="font-serif font-bold text-base text-[#2D4387] mb-1 leading-snug">
+                      Structured academics and research
+                    </h3>
+                    <p className="text-[13px] leading-relaxed text-[#3d3d3d]">
+                      Structured academics with perinatology meets jointly with Paediatrics, plus research and thesis support.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -403,17 +407,17 @@ export default function ObstetricsGynaecologySpokePage() {
           note="[labour-room capacity, ultrasound and fetal monitoring to be supplied]"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: Home, label: "Dedicated mother-and-child floor with spacious wards" },
-      { icon: LampCeiling, label: "Modern obstetric and gynaecological operation theatres" },
-      { icon: MoveUpRight, label: "Laparoscopy and hysteroscopy" },
-      { icon: Bot, label: "A live robotic surgery programme" },
-      { icon: MonitorActivity, label: "NICU and ICU support" }
+            { icon: Home, label: "Dedicated mother-and-child floor with spacious wards" },
+            { icon: LampCeiling, label: "Modern obstetric and gynaecological operation theatres" },
+            { icon: MoveUpRight, label: "Laparoscopy and hysteroscopy" },
+            { icon: Bot, label: "A live robotic surgery programme" },
+            { icon: MonitorActivity, label: "NICU and ICU support" }
           ]}
           gallery={["Labour ward", "Obstetric or gynaecological operation theatre", "Mother-and-child ward", "Laparoscopy or robotic console in use"]}
         />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
-                <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
@@ -449,7 +453,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
@@ -498,9 +502,8 @@ export default function ObstetricsGynaecologySpokePage() {
                     >
                       <span>{s.day}</span>
                       <ChevronDown
-                        className={`w-4 h-4 text-[#3C84C1] transition-transform duration-200 ${
-                          isOpen ? "rotate-180" : ""
-                        }`}
+                        className={`w-4 h-4 text-[#3C84C1] transition-transform duration-200 ${isOpen ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
                     {isOpen && (
@@ -523,7 +526,7 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
-                <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+        <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
@@ -533,8 +536,8 @@ export default function ObstetricsGynaecologySpokePage() {
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
                 { year: "Year 1 - Foundation", icon: Stethoscope, description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment.", marker: "NBEMS Formative Assessment Test (FAT)" },
+                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination" },
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
                   <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><stage.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
@@ -591,7 +594,7 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 11. Outcomes (§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
-                <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
+        <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
             <span className="bvh-rule" />
@@ -625,7 +628,7 @@ export default function ObstetricsGynaecologySpokePage() {
 
         {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
         {/* Embed OBG faculty and resident testimonial films from the 10 July shoot; add 1-2 text pull-quotes. */}
-                <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
@@ -633,17 +636,16 @@ export default function ObstetricsGynaecologySpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "_f6dLC5YvPA", name: "Obstetrics & Gynaecology resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Obstetrics &amp; Gynaecology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", videoId: "4sSC_Rl122c", name: "Obstetrics & Gynaecology resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "FPDSpJ38P_o", name: "Obstetrics & Gynaecology consultant", title: "Consultant testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "j7MTzJLLjmE", name: "Head of Department, Obstetrics & Gynaecology", title: "HOD testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "_f6dLC5YvPA", name: "Dr Aleena", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "My mentors know me by my name. If you want an Obstetrics & Gynaecology programme that is academically rigorous and genuinely caring, I would warmly encourage you to consider Bhaktivedanta Hospital & Research Institute." },
+                { type: "video", videoId: "4sSC_Rl122c", name: "Dr Gargee", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "What I value is how responsibility grows in graded steps, from observer to assistant to surgeon, never beyond my readiness and never without a senior beside me." },
+                { type: "video", videoId: "FPDSpJ38P_o", name: "Dr Kamalpriya", title: "Faculty, Obstetrics & Gynaecology", kind: "YouTube video", quote: "A fine obstetrician and gynaecologist is decisive at the bedside and disciplined in thought, and we try to develop both deliberately." },
+                { type: "video", videoId: "j7MTzJLLjmE", name: "Dr Yogini Patil", title: "HOD, Obstetrics & Gynaecology", kind: "YouTube video", quote: "In our specialty, skill is built in the labour ward and the operating theatre. And that is where we teach." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
-                  <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
-                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <p className="text-sm text-[#3B3B3B] leading-relaxed">{item.quote}</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
                 <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
@@ -662,7 +664,7 @@ export default function ObstetricsGynaecologySpokePage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>
@@ -670,7 +672,7 @@ export default function ObstetricsGynaecologySpokePage() {
         </section>
 
         {/* 13. How to Apply / Enquire (§13 - Spec 5.10: Academic CTA + Form) */}
-                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+        <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>

@@ -86,7 +86,7 @@ export default function AnaesthesiologySpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB Anaesthesiology"} description={"Three-year, NBEMS-accredited training across ten modern operation theatres and a wide range of surgical specialties."} />
+        <SpecialtyPageHero title={"DNB Anaesthesiology"} description={"Three-year, NBEMS-accredited training across ten modern operation theatres and a wide range of surgical specialties."} image="/images/Banners/Anaesthesiology - banner image.png" meta="3 years (post-MBBS) / 2 years (post-diploma) · 1 + 1 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -115,7 +115,7 @@ export default function AnaesthesiologySpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src={PLACEHOLDER_IMAGE}
+                    src="/images/Anaesthesiology - About photo OT anaesthesia set-up.jpg"
                     alt="Operation Theatre Anaesthesia Suite - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -136,7 +136,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 3. The Programme at BVH (§3) */}
+        {/* 3. The Programme at BVH (Ã‚Â§3) */}
         <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -253,7 +253,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 4. Why Train in Anaesthesiology at BVH (§4) */}
+        {/* 4. Why Train in Anaesthesiology at BVH (Ã‚Â§4) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-12">
@@ -335,7 +335,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 5. Clinical Exposure & Caseload (§5) */}
+        {/* 5. Clinical Exposure & Caseload (Ã‚Â§5) */}
         {/* Render as a compact stat strip where figures are supplied. */}
         <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -404,7 +404,7 @@ export default function AnaesthesiologySpokePage() {
           ]}
         />
 
-        {/* 6. Facilities & Infrastructure (§6) */}
+        {/* 6. Facilities & Infrastructure (Ã‚Â§6) */}
         {/* Use operation-theatre and equipment photographs from the 10 July shoot. */}
         <SpecialtyFacilitiesSection
           code="ANA-EQP-01"
@@ -426,7 +426,7 @@ export default function AnaesthesiologySpokePage() {
           gallery={["Modular operation theatre", "Anaesthesia workstation and monitors", "Ultrasound-guided regional technique", "Pre-anaesthesia assessment clinic"]}
         />
 
-        {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
+        {/* 7. Faculty Grid (Ã‚Â§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -456,7 +456,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
+        {/* 8. Weekly Academic Schedule (Ã‚Â§8 - Spec 5.7) */}
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
@@ -535,7 +535,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
+        {/* 9. Your Training Journey (Ã‚Â§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
         <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -575,7 +575,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 10. Thesis & Research (§10) */}
+        {/* 10. Thesis & Research (Ã‚Â§10) */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -605,7 +605,7 @@ export default function AnaesthesiologySpokePage() {
 
 
 
-        {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
+        {/* 12. Resident & Faculty Voices (Ã‚Â§12 - Spec 5.8: Video cards + text pull quotes) */}
         {/* Embed Anaesthesiology faculty and resident testimonial films from the 10 July shoot; add 1-2 text pull-quotes. */}
         <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -615,11 +615,10 @@ export default function AnaesthesiologySpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "F--bQaDd0UM", name: "2nd year DNB student Anaesthesiologist", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Anaesthesiology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
+                { type: "video", videoId: "F--bQaDd0UM", name: "Dr Sowmya Nagari", title: "2nd year DNB student, Anaesthesiology", kind: "YouTube video" },
                 { type: "video", videoId: "", name: "[2nd year post-diploma DNB student - Anaesthesiology]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", videoId: "fRUIjpx62ng", name: "Senior Consultant Anaesthesiologist", title: "Consultant testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "xja3CIUdNWc", name: "Head of Department, Anaesthesiology", title: "HOD testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "fRUIjpx62ng", name: "Dr Shilpa Tiwaskar", title: "Senior Consultant, Anaesthesiology", kind: "YouTube video" },
+                { type: "video", videoId: "xja3CIUdNWc", name: "Dr Kshama Shah", title: "HoD, Anaesthesiology", kind: "YouTube video" },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
@@ -651,7 +650,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 13. How to Apply / Enquire (§13 - Spec 5.10: Academic CTA + Form) */}
+        {/* 13. How to Apply / Enquire (Ã‚Â§13 - Spec 5.10: Academic CTA + Form) */}
         <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>

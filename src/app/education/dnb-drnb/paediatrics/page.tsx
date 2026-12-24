@@ -104,7 +104,7 @@ export default function PaediatricsSpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB Paediatrics"} description={"Three-year, NBEMS-accredited training in Paediatrics \u0026 Neonatology at a leading North-Mumbai referral centre for sick newborns and children."} />
+        <SpecialtyPageHero title={"DNB Paediatrics"} description={"Three-year, NBEMS-accredited training in Paediatrics \u0026 Neonatology at a leading North-Mumbai referral centre for sick newborns and children."} image="/images/Banners/Paediatrics - banner image.png" meta="3 years (post-MBBS) / 2 years (post-diploma) · 2 + 1 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -114,7 +114,7 @@ export default function PaediatricsSpokePage() {
                 <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                   About the Department
                 </h2>
-<span className="bvh-rule" />
+                <span className="bvh-rule" />
 
                 <div className="space-y-4 text-base sm:text-lg text-[#1A1A1A] leading-relaxed">
                   <p>
@@ -144,7 +144,7 @@ export default function PaediatricsSpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src={PLACEHOLDER_IMAGE}
+                    src="/images/Paediatrics - About photo NICU - PICU.jpg"
                     alt="NICU and Paediatric Intensive Care - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -165,14 +165,14 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 3. The Programme at BVH (§3) */}
+        {/* 3. The Programme at BVH (Ã‚Â§3) */}
         <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 The Programme at Bhaktivedanta Hospital
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             <ProgrammeFactsGrid
@@ -282,14 +282,14 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 4. Why Train in Paediatrics at BVH (§4) */}
+        {/* 4. Why Train in Paediatrics at BVH (Ã‚Â§4) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Why Train in Paediatrics at BVH
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             {/* Render as icon cards */}
@@ -364,7 +364,7 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 5. Clinical Exposure & Caseload (§5) */}
+        {/* 5. Clinical Exposure & Caseload (Ã‚Â§5) */}
         {/* Render as a compact stat strip where figures are supplied. */}
         <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -372,7 +372,7 @@ export default function PaediatricsSpokePage() {
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Clinical Exposure &amp; Caseload
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             {/* Stat Strip */}
@@ -440,7 +440,7 @@ export default function PaediatricsSpokePage() {
           ]}
         />
 
-        {/* 6. Facilities & Infrastructure (§6) */}
+        {/* 6. Facilities & Infrastructure (Ã‚Â§6) */}
         {/* Use department/ward/ICU photographs from the 10 July shoot. NBEMS accreditation is judged on infrastructure, so showcase it well. */}
         <SpecialtyFacilitiesSection
           code="PAE-EQP-01"
@@ -451,16 +451,16 @@ export default function PaediatricsSpokePage() {
           note="30 beds | NICU: 9 beds | PICU: 4 beds"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: Baby, label: "State-of-the-art NICU and PICU" },
-      { icon: Bed, label: "Paediatric ward" },
-      { icon: FileText, label: "24x7 radiology and pathology" },
-      { icon: Ambulance, label: "Emergency ambulance services" }
+            { icon: Baby, label: "State-of-the-art NICU and PICU" },
+            { icon: Bed, label: "Paediatric ward" },
+            { icon: FileText, label: "24x7 radiology and pathology" },
+            { icon: Ambulance, label: "Emergency ambulance services" }
           ]}
-          gallery={["NICU", "PICU", "Paediatric ward", "Paediatric OPD or immunisation clinic"]}
+          gallery={["NICU", "PICU", "Paediatric ward", "Paediatric OPD or immunisation clinic"]} galleryImages={[undefined, "/images/Paediatrics - PICU.jpg", undefined, undefined]}
         />
 
-        {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
-                <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
+        {/* 7. Faculty Grid (Ã‚Â§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
+        <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Faculty</h2>
@@ -489,14 +489,14 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
+        {/* 8. Weekly Academic Schedule (Ã‚Â§8 - Spec 5.7) */}
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Weekly Academic Schedule
               </h2>
-            <span className="bvh-rule" />
+              <span className="bvh-rule" />
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-4">
@@ -568,8 +568,8 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
-                <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
+        {/* 9. Your Training Journey (Ã‚Â§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
+        <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Your Training Journey</h2>
@@ -579,8 +579,8 @@ export default function PaediatricsSpokePage() {
               <div aria-hidden="true" className="hidden md:block absolute top-[22px] left-[16%] right-[16%] h-0.5 bg-[#3C84C1]" />
               {[
                 { year: "Year 1 - Foundation", icon: Stethoscope, description: "Core specialty postings, supervised clinical and procedural exposure, logbook initiation, research methodology and protocol development." },
-                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment." , marker: "NBEMS Formative Assessment Test (FAT)"},
-                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination"},
+                { year: "Year 2 - Consolidation", icon: ChartNoAxesCombined, description: "Sub-specialty rotations, increasing clinical responsibility, thesis data collection and formative assessment.", marker: "NBEMS Formative Assessment Test (FAT)" },
+                { year: "Year 3 - Mastery", icon: GraduationCap, description: "Supervised independent specialty management, thesis completion and submission, preparation for the final exit examination.", marker: "Final Exit Examination" },
               ].map((stage) => (
                 <article key={stage.year} className="relative z-10 min-h-64 p-5 pt-14 bg-[#F7F0E8] rounded-2xl">
                   <span className="absolute -top-0.5 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 bvh-ring"><stage.icon className="w-5 h-5 text-[#2D4387]" aria-hidden="true" /></span>
@@ -608,7 +608,7 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 10. Thesis & Research (§10) */}
+        {/* 10. Thesis & Research (Ã‚Â§10) */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -644,8 +644,8 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 11. Outcomes (§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
-                <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
+        {/* 11. Outcomes (Ã‚Â§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
+        <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Outcomes</h2>
             <span className="bvh-rule" />
@@ -655,7 +655,7 @@ export default function PaediatricsSpokePage() {
                   {[
                     { value: "00%", label: "DNB Paediatrics final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
+                    { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements Ã¢â€ â€™" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
@@ -677,9 +677,9 @@ export default function PaediatricsSpokePage() {
           </div>
         </section>
 
-        {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
+        {/* 12. Resident & Faculty Voices (Ã‚Â§12 - Spec 5.8: Video cards + text pull quotes) */}
         {/* Embed Paediatrics faculty and resident testimonial films from the 10 July shoot; add 1-2 text pull-quotes. */}
-                <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
+        <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">Resident &amp; Faculty Voices</h2>
@@ -687,17 +687,18 @@ export default function PaediatricsSpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "OTCuA4KJvv8", name: "Paediatrics resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Paediatrics resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", videoId: "Y6VqKIGyDKQ", name: "Paediatrics resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "XaNGtfpCgcs", name: "Consultant Paediatrician & Neonatologist", title: "Consultant testimonial", kind: "YouTube video" },
-                { type: "video", videoId: "", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", videoId: "OTCuA4KJvv8", name: "Dr Riddhi", title: "Resident, Paediatrics", kind: "YouTube video", quote: "I am trusted with real decisions but never left alone. A senior is always there to guide and correct me." },
+                { type: "video", videoId: "Y6VqKIGyDKQ", name: "Dr Vidhushi", title: "Resident, Paediatrics", kind: "YouTube video", quote: "People often think paediatrics is only about clinical work, but our DNB programme is equally strong academically." },
+                { type: "video", videoId: "XaNGtfpCgcs", name: "Dr Anuradha Joshi", title: "HOD, Paediatrics", kind: "YouTube video", quote: "Paediatrics is learned at the bedside. Every student from day one is a part of training, starting from the NICU, PICU, emergency room and the OPD." },
+                { type: "video", videoId: "", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min", quote: "" },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
                   <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
                   <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <p className="text-sm text-[#3B3B3B] leading-relaxed">{item.quote}</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
                 <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
@@ -716,15 +717,15 @@ export default function PaediatricsSpokePage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        {/* 13. How to Apply / Enquire (§13 - Spec 5.10: Academic CTA + Form) */}
-                <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
+        {/* 13. How to Apply / Enquire (Ã‚Â§13 - Spec 5.10: Academic CTA + Form) */}
+        <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight mb-3">How to Apply / Enquire</h2>

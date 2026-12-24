@@ -5,50 +5,72 @@ import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 type SpecialtyPageHeroProps = {
   title: string;
   description: string;
+  meta?: string;
+  image?: string;
 };
 
-export default function SpecialtyPageHero({ title, description }: SpecialtyPageHeroProps) {
+export default function SpecialtyPageHero({ title, description, meta, image }: SpecialtyPageHeroProps) {
   return (
-    <section className="w-full overflow-hidden border-b-4 border-[#E08538]">
-      <div className="relative w-full h-[260px] sm:h-[340px] lg:h-[420px] bg-[#EAEDF5]">
-        <Image
-          src={PLACEHOLDER_IMAGE}
-          alt={`${title} department at Bhaktivedanta Hospital & Research Institute`}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center"
-        />
-      </div>
-
-      <div className="bg-[#2D4387] text-white py-8 sm:py-10">
-        <div className="w-full px-6 sm:px-10 lg:px-12">
-          <p className="text-xs sm:text-[13px] text-[#cfd8ef] mb-3.5 flex flex-wrap items-center gap-1.5">
-            <Link href="/education/dnb-drnb" className="text-white hover:underline">Home</Link>
+    <section className="w-full overflow-hidden bg-[#F4F7FB] border-b-4 border-[#E08538]">
+      <div className="relative grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[420px] lg:min-h-[540px]">
+        {/* Left: Live Text */}
+        <div className="lg:col-span-5 relative z-10 flex flex-col justify-center px-6 sm:px-10 lg:pl-12 lg:pr-6 py-10 sm:py-12">
+          <p className="text-xs text-[#5A6680] mb-4 flex flex-wrap items-center gap-1.5">
+            <Link href="/education/dnb-drnb" className="text-[#28468F] hover:underline">Home</Link>
             <span aria-hidden="true">›</span>
             <span>Education</span>
             <span aria-hidden="true">›</span>
-            <Link href="/education/dnb-drnb" className="text-white hover:underline">DNB &amp; DrNB</Link>
+            <Link href="/education/dnb-drnb" className="text-[#28468F] hover:underline">DNB &amp; DrNB</Link>
             <span aria-hidden="true">›</span>
-            <span>{title}</span>
+            <span className="font-medium text-[#28468F]">{title}</span>
           </p>
 
-          <h1 className="mb-2 text-2xl font-serif font-semibold !text-white tracking-tight leading-tight sm:text-3xl md:text-4xl">
+          <span className="text-xs font-bold tracking-wider uppercase text-[#E08538]">
+            POSTGRADUATE MEDICAL EDUCATION
+          </span>
+          <span className="mt-1.5 mb-3 block h-[3px] w-14 bg-[#E08538] rounded-full" />
+
+          <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-serif font-bold text-[#28468F] tracking-tight leading-tight">
             {title}
           </h1>
-          <span className="bvh-grule mb-4" />
-          <p className="text-base sm:text-[17px] text-[#e6ebf7] font-normal leading-relaxed max-w-3xl mb-5">
+
+          {meta && (
+            <p className="mt-2 text-base sm:text-lg font-bold text-[#28468F]">
+              {meta}
+            </p>
+          )}
+
+          <p className="mt-3 text-sm sm:text-base text-[#1A1A1A] leading-relaxed max-w-xl">
             {description}
           </p>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <a href="#enquiry-form" className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[#B4581A] hover:bg-[#9c4a14] text-white font-semibold text-sm sm:text-[15px] transition">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <a
+              href="#enquiry-form"
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[#28468F] hover:bg-[#1f3773] text-white font-semibold text-sm transition"
+            >
               Apply / Enquire
             </a>
-            <Link href="/education/dnb-drnb" className="inline-flex items-center justify-center px-4 py-2.5 rounded-lg border-[1.5px] border-white text-white hover:bg-white/10 font-semibold text-sm transition">
+            <Link
+              href="/education/dnb-drnb"
+              className="inline-flex items-center justify-center px-4 py-2.5 rounded-lg border-[1.5px] border-[#28468F] bg-white text-[#28468F] hover:bg-[#28468F]/5 font-semibold text-sm transition"
+            >
               All DNB &amp; DrNB programmes
             </Link>
           </div>
+        </div>
+
+        {/* Right: Banner Image */}
+        <div className="lg:col-span-7 relative min-h-[240px] sm:min-h-[300px] lg:min-h-full">
+          <Image
+            src={image ?? PLACEHOLDER_IMAGE}
+            alt={`${title} department at Bhaktivedanta Hospital & Research Institute`}
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover object-center"
+          />
+          <div className="hidden lg:block absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#F4F7FB] to-transparent pointer-events-none" />
         </div>
       </div>
     </section>

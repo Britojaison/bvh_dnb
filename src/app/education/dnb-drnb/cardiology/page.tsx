@@ -109,7 +109,7 @@ export default function CardiologyPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DrNB Cardiology"} description={"Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998."} />
+        <SpecialtyPageHero title={"DrNB Cardiology"} description={"Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998."} image="/images/Banners/Cardiology - banner image.png" meta="3 years · 1 seat · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -134,7 +134,7 @@ export default function CardiologyPage() {
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                 <Image
-                  src={PLACEHOLDER_IMAGE}
+                  src="/images/Cardiology - About photo Cardiology department - cath lab.jpg"
                   alt="Cardiology Department - Bhaktivedanta Hospital"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -306,7 +306,7 @@ export default function CardiologyPage() {
 <SpecialtyScopeSection
   title="Cardiology training scope"
   code="CAR-SUB-01"
-  description="A scope map of the department’s clinical, diagnostic and interventional training areas. Confirm case volumes and resident-specific exposure before publication."
+  description="A scope map of the departmentÃ¢â‚¬â„¢s clinical, diagnostic and interventional training areas. Confirm case volumes and resident-specific exposure before publication."
   centerTitle="DrNB Cardiology"
   centerCaption="Training scope"
   layout="map"
@@ -345,7 +345,7 @@ export default function CardiologyPage() {
       { icon: MonitorActivity, label: "Drager and Philips monitors" },
       { icon: Bed, label: "ICCU 17 beds" }
           ]}
-          gallery={["Cath lab with the Artis Zee", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]}
+          gallery={["Cath lab with the Artis Zee", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]} galleryImages={[undefined, "/images/Cardiology - ICCU.jpg", "/images/Cardiology - Echo or TMT lab.jpg", "/images/Cardiology - Cardiac ambulance.jpg"]}
         />
 
       {/* SECTION 7: Faculty */}
@@ -524,17 +524,16 @@ export default function CardiologyPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "9yjKrPEJ15w", name: "Cardiology resident", title: "Resident testimonial", kind: "YouTube video" },
-                { type: "quote", name: "[Resident name - Cardiology resident, batch]", title: "Resident - text pull-quote fallback", kind: "" },
-                { type: "video", videoId: "", name: "[Resident name - Cardiology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", videoId: "scaF9vy-XUw", name: "Head of Department, Cardiology", title: "HOD testimonial", kind: "YouTube video" },
+                { type: "video", videoId: "9yjKrPEJ15w", name: "Dr Dharmesh", title: "DrNB resident, Cardiology", kind: "YouTube video", quote: "As a super speciality trainee, I am given graded responsibility, real involvement in procedures and decisions, but never without a senior beside me." },
+                { type: "video", videoId: "", name: "[Resident name - Cardiology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min", quote: "" },
+                { type: "video", videoId: "scaF9vy-XUw", name: "Dr Sandeep", title: "Faculty, Cardiology", kind: "YouTube video", quote: "Above all, we teach calm, decisive judgment, because in cardiology that is what saves the life." },
                 { type: "video", videoId: "", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
-                  <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
-                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <p className="text-sm text-[#3B3B3B] leading-relaxed">{item.quote}</p>
+                  <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
                 <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
@@ -553,7 +552,7 @@ export default function CardiologyPage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>

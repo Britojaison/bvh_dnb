@@ -109,7 +109,7 @@ export default function GeneralMedicineSpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB General Medicine"} description={"Three-year, NBEMS-accredited broad-specialty training in Internal Medicine, blending evidence-based practice with comprehensive, patient-centred care."} />
+        <SpecialtyPageHero title={"DNB General Medicine"} description={"Three-year, NBEMS-accredited broad-specialty training in Internal Medicine, blending evidence-based practice with comprehensive, patient-centred care."} image="/images/Banners/General Medicine - banner image.png" meta="3 years · 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -143,7 +143,7 @@ export default function GeneralMedicineSpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-[#dfe3ec] bg-[#EAEDF5] aspect-video">
                   <Image
-                    src={PLACEHOLDER_IMAGE}
+                    src="/images/General Medicine - About photo medical ward or ICU, busy and in use.jpg"
                     alt="Medical ward or medical ICU, showing scale and activity"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -251,7 +251,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 3. The Programme at BVH (§3) */}
+        {/* 3. The Programme at BVH (Ã‚Â§3) */}
         <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -300,7 +300,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 4. Why Train in General Medicine at BVH (§4) */}
+        {/* 4. Why Train in General Medicine at BVH (Ã‚Â§4) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-12">
@@ -412,7 +412,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 5. Clinical Exposure & Caseload (§5) */}
+        {/* 5. Clinical Exposure & Caseload (Ã‚Â§5) */}
         {/* Render as a compact stat strip if figures are supplied. */}
         <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -495,7 +495,7 @@ export default function GeneralMedicineSpokePage() {
           ]}
         />
 
-        {/* 6. Facilities & Infrastructure (§6) */}
+        {/* 6. Facilities & Infrastructure (Ã‚Â§6) */}
         {/* Use department/ward/ICU photographs from the 10 July shoot. NBEMS accreditation is judged on infrastructure, so showcase it well. */}
         <SpecialtyFacilitiesSection
           code="GEN-EQP-01"
@@ -510,10 +510,10 @@ export default function GeneralMedicineSpokePage() {
       { icon: Presentation, label: "Seminar room" },
       { icon: BookOpen, label: "Library and e-resources" }
           ]}
-          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]}
+          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]} galleryImages={["/images/General Medicine - Medical ward.jpg", "/images/General Medicine - Medical ICU or HDU.jpg", undefined, "/images/General Medicine - Library reading area.jpg"]}
         />
 
-        {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
+        {/* 7. Faculty Grid (Ã‚Â§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
         {/* Render as a faculty grid with photographs. Data below carried over from current site - verify and add photos. */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -579,7 +579,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
+        {/* 8. Weekly Academic Schedule (Ã‚Â§8 - Spec 5.7) */}
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -660,7 +660,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
+        {/* 9. Your Training Journey (Ã‚Â§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
         <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -741,7 +741,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 10. Thesis & Research (§10) */}
+        {/* 10. Thesis & Research (Ã‚Â§10) */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
@@ -750,7 +750,7 @@ export default function GeneralMedicineSpokePage() {
               </h2>
               <span className="bvh-rule" />
               <p className="text-base sm:text-lg text-[#1A1A1A] leading-relaxed mt-5">
-                A thesis is mandatory for DNB General Medicine. Residents are supported end-to-end by the Medical Research Department and a faculty guide — from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
+                A thesis is mandatory for DNB General Medicine. Residents are supported end-to-end by the Medical Research Department and a faculty guide Ã¢â‚¬â€ from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
               </p>
               <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-[#1A1A1A] leading-relaxed mt-4">
                 <li>
@@ -767,13 +767,13 @@ export default function GeneralMedicineSpokePage() {
                 </li>
               </ul>
               <Link href="/education/dnb-drnb" className="inline-block mt-5 text-base font-semibold text-[#3C84C1] underline underline-offset-2 hover:text-[#2D4387]">
-                See the nine-step thesis workflow on the overview page →
+                See the nine-step thesis workflow on the overview page Ã¢â€ â€™
               </Link>
             </div>
           </div>
         </section>
 
-        {/* 11. Outcomes (§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
+        {/* 11. Outcomes (Ã‚Â§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
         <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
@@ -787,9 +787,9 @@ export default function GeneralMedicineSpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", placeholder: "[ % — placeholder ]" },
+                    { value: "00%", label: "DNB Final (Exit) Examination pass rate Ã¢â‚¬â€ General Medicine:", placeholder: "[ % Ã¢â‚¬â€ placeholder ]" },
                     { value: "000", label: "Alumni trained & current positions:", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
+                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements Ã¢â€ â€™" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]">
@@ -814,7 +814,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
+        {/* 12. Resident & Faculty Voices (Ã‚Â§12 - Spec 5.8: Video cards + text pull quotes) */}
         <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
@@ -826,19 +826,19 @@ export default function GeneralMedicineSpokePage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", name: "[Resident name — General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "quote", name: "[Resident name — General Medicine resident, batch]", title: "Resident · text pull-quote fallback", kind: "" },
-                { type: "video", name: "[Resident name — General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film · about 3 min" },
+                { type: "video", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
+                { type: "quote", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident Ã‚Â· text pull-quote fallback", kind: "" },
+                { type: "video", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
+                { type: "video", name: "[Faculty name Ã¢â‚¬â€ designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
+                { type: "video", name: "[Faculty name Ã¢â‚¬â€ designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
+                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film Ã‚Â· about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
                   <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
                   <div className="mt-auto">
-                    <p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">[Resident name — General Medicine resident, batch]</p>
-                    <p className="text-sm text-[#5A5A5A] mt-1">Resident · text pull-quote fallback</p>
+                    <p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">[Resident name Ã¢â‚¬â€ General Medicine resident, batch]</p>
+                    <p className="text-sm text-[#5A5A5A] mt-1">Resident Ã‚Â· text pull-quote fallback</p>
                   </div>
                 </article>
               ) : (

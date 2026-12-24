@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 import { ChevronRight, Search } from "lucide-react";
 
@@ -8,6 +9,7 @@ type SpecialtyFacilitiesSectionProps = {
   description: string;
   equipment: FacilityTile[];
   gallery: string[];
+  galleryImages?: (string | undefined)[];
   videoId?: string;
   videoTitle?: string;
   columns?: 3 | 4 | 5;
@@ -20,6 +22,7 @@ export default function SpecialtyFacilitiesSection({
   description,
   equipment,
   gallery,
+  galleryImages,
   videoId,
   videoTitle,
   columns = 4,
@@ -77,6 +80,19 @@ export default function SpecialtyFacilitiesSection({
                     referrerPolicy="strict-origin-when-cross-origin"
                     allowFullScreen
                   />
+                ) : galleryImages?.[index] ? (
+                  <>
+                    <Image
+                      src={galleryImages[index]!}
+                      alt={`${title} - Bhaktivedanta Hospital`}
+                      fill
+                      sizes="(max-width: 640px) 50vw, 25vw"
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-x-0 bottom-0 p-2 bg-gradient-to-t from-black/75 via-black/35 to-transparent">
+                      <strong className="text-[11px] leading-snug text-white block">{title}</strong>
+                    </div>
+                  </>
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center p-3 text-center">
                     <Search className="mb-2 h-6 w-6 text-[#8291af]" aria-hidden="true" />

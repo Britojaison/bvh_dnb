@@ -75,7 +75,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
                 <span className="font-semibold text-[#2D4387]">Contact Details of HOI (Email ID & Official Phone)</span>
-                <span className="sm:col-span-1 text-[#1A1A1A]">Email: [official email ID] &nbsp;·&nbsp; Phone: [official phone number]</span>
+                <span className="sm:col-span-1 text-[#1A1A1A]">Email: [official email ID] &nbsp;Â·&nbsp; Phone: [official phone number]</span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
                 <span className="font-semibold text-[#2D4387]">Name of the NBEMS Single Point of Contact</span>
@@ -181,11 +181,11 @@ export default function NBEMSMandatoryDisclosuresPage() {
                 </span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2 bg-[#f6f7fb]">
-                <span className="font-semibold text-[#2D4387]">24×7 Emergency Department Availability (Yes/No)</span>
+                <span className="font-semibold text-[#2D4387]">24Ã—7 Emergency Department Availability (Yes/No)</span>
                 <span className="sm:col-span-1 text-[#1A1A1A]">Yes</span>
               </div>
               <div className="px-2 py-2 grid grid-cols-1 sm:grid-cols-[42%_1fr] gap-2">
-                <span className="font-semibold text-[#2D4387]">24×7 Blood Bank Availability (Yes/No) - In-house / Out-sourced</span>
+                <span className="font-semibold text-[#2D4387]">24Ã—7 Blood Bank Availability (Yes/No) - In-house / Out-sourced</span>
                 <span className="sm:col-span-1 text-[#1A1A1A]">Yes / Out-sourced</span>
               </div>
             </div>
@@ -277,7 +277,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 15 &nbsp;·&nbsp; Left: 9 &nbsp;·&nbsp; Passed: 9 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 15 &nbsp;Â·&nbsp; Left: 9 &nbsp;Â·&nbsp; Passed: 9 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Paediatrics</td>
@@ -287,7 +287,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 16 &nbsp;·&nbsp; Left: 10 &nbsp;·&nbsp; Passed: 10 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 2</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 16 &nbsp;Â·&nbsp; Left: 10 &nbsp;Â·&nbsp; Passed: 10 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 2</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Ophthalmology</td>
@@ -297,7 +297,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">5,579</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">289</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 12 &nbsp;·&nbsp; Left: 6 &nbsp;·&nbsp; Passed: 4 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 12 &nbsp;Â·&nbsp; Left: 6 &nbsp;Â·&nbsp; Passed: 4 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Obstetrics & Gynaecology</td>
@@ -307,7 +307,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">1,370</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">85</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 6 &nbsp;·&nbsp; Left: 1 &nbsp;·&nbsp; Passed: 1 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 6 &nbsp;Â·&nbsp; Left: 1 &nbsp;Â·&nbsp; Passed: 1 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DNB Anaesthesiology</td>
@@ -317,7 +317,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 4 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 4 &nbsp;Â·&nbsp; Left: 0 &nbsp;Â·&nbsp; Passed: 0 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">Diploma in Radio Diagnosis (DRD)</td>
@@ -327,7 +327,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">-</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 8 &nbsp;·&nbsp; Left: 4 &nbsp;·&nbsp; Passed: 4 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 8 &nbsp;Â·&nbsp; Left: 4 &nbsp;Â·&nbsp; Passed: 4 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 0</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DrNB Urology</td>
@@ -337,7 +337,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">654</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">1,032</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 3 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 1</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 3 &nbsp;Â·&nbsp; Left: 0 &nbsp;Â·&nbsp; Passed: 0 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/60 transition bg-[#f6f7fb]">
                       <td className="py-3.5 px-4 font-semibold text-[#2D4387]">DrNB Cardiology</td>
@@ -347,7 +347,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                       <td className="py-3.5 px-3 text-[#1A1A1A]">617</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">1,282</td>
                       <td className="py-3.5 px-3 text-[#1A1A1A]">In-house</td>
-                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 1 &nbsp;·&nbsp; Left: 0 &nbsp;·&nbsp; Passed: 0 &nbsp;·&nbsp; Failed: 0 &nbsp;·&nbsp; Result awaited: 0</td>
+                      <td className="py-3.5 px-4 text-[#1A1A1A] text-xs">Registered: 1 &nbsp;Â·&nbsp; Left: 0 &nbsp;Â·&nbsp; Passed: 0 &nbsp;Â·&nbsp; Failed: 0 &nbsp;Â·&nbsp; Result awaited: 0</td>
                     </tr>
                   </tbody>
                 </table>
@@ -509,7 +509,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
                     <span className="font-semibold text-[#2D4387]">Members:</span> Dr. Dhaval Dalal (HOD, General Medicine), Dr. B.C. Shah (HOD, General Surgery), Dr. Vijaykumar Gawali (Medical Superintendent, Research, Education &amp; Centre of Excellence), Dr. Bhakti Bhatt (Manager, Medical Administration), Dr. Sivaprasad Gourabathini (Deputy Director, Medical Services), Dr. Saumya Tiwari (Resident, DNB Ophthalmology), Dr. Yuvaraj B. Chavan (Assistant Professor in Community Medicine, Seth GSMC and KEMH, Mumbai).
                   </p>
                   <p>
-                    <span className="font-semibold text-[#2D4387]">Grievance helpline:</span> [phone number] &nbsp;·&nbsp;
+                    <span className="font-semibold text-[#2D4387]">Grievance helpline:</span> [phone number] &nbsp;Â·&nbsp;
                     <span className="font-semibold text-[#2D4387]">Email:</span> dnb@bhaktivedantahospital.com
                   </p>
                   <p>
@@ -520,7 +520,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
 
               <div className="bg-white p-4 rounded-lg border border-[#dfe3ec] text-xs text-[#5A5A5A]">
                 <span className="font-semibold text-[#2D4387] block mb-1">Escalation pathway:</span>
-                Department / Guide → Academic Cell / DNB Coordinator → Grievance Redressal Committee → Institutional leadership, with recourse to NBEMS where applicable.
+                Department / Guide â†’ Academic Cell / DNB Coordinator â†’ Grievance Redressal Committee â†’ Institutional leadership, with recourse to NBEMS where applicable.
               </div>
             </div>
 
@@ -548,8 +548,8 @@ export default function NBEMSMandatoryDisclosuresPage() {
               </div>
 
               <div className="bg-[#EAEDF5] text-[#172033] p-3 rounded-none text-xs">
-                <span className="font-bold text-[#2D4387] block mb-1">National Anti-Ragging Helpline (24×7):</span>
-                1800-180-5522 &nbsp;·&nbsp; helpline@antiragging.in
+                <span className="font-bold text-[#2D4387] block mb-1">National Anti-Ragging Helpline (24Ã—7):</span>
+                1800-180-5522 &nbsp;Â·&nbsp; helpline@antiragging.in
               </div>
             </div>
           </div>
@@ -560,7 +560,7 @@ export default function NBEMSMandatoryDisclosuresPage() {
       <section className="py-4 bg-white border-t border-[#dfe3ec] text-center text-[11px] text-[#5A5A5A]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
           <p>
-            Published pursuant to NBEMS Directive: “Mandatory disclosure by NBEMS Accredited Hospitals / Medical Institutions - Details & Proforma”. Direct URL submitted via the NBEMS Online Accreditation Application Portal under “Update Profile”.
+            Published pursuant to NBEMS Directive: â€œMandatory disclosure by NBEMS Accredited Hospitals / Medical Institutions - Details & Proformaâ€. Direct URL submitted via the NBEMS Online Accreditation Application Portal under â€œUpdate Profileâ€.
           </p>
         </div>
       </section>

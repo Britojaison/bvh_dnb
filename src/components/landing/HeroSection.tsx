@@ -73,7 +73,7 @@ export default function HeroSection() {
         {/* Right Panel: Campus / Facility Photography */}
         <div className="lg:col-span-6 xl:col-span-7 relative min-h-[260px] lg:min-h-full bg-[#EAEDF5]">
           <Image
-            src={PLACEHOLDER_IMAGE}
+            src="/images/Main page - Top banner (full, for vendor to crop).jpg"
             alt="Bhaktivedanta Hospital Tertiary Care & Teaching Infrastructure"
             fill
             priority

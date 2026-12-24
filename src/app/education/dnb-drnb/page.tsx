@@ -35,61 +35,61 @@ export default function EducationHubPage() {
         {/* 2. Explore the Programmes (Hub & Spoke Wheel) */}
         <ExploreProgrammesWheel />
 
-        {/* 3. Postgraduate Medical Education at BVH (§2) */}
+        {/* 3. Postgraduate Medical Education at BVH (Â§2) */}
         <PostgraduateEducationSection />
 
-        {/* 3. Why Train at BVH (§3 - 3-Column Icon Grid) */}
+        {/* 3. Why Train at BVH (Â§3 - 3-Column Icon Grid) */}
         <WhyTrainSection />
 
-        {/* 4. Stats Band (§4 - Animated Counter Band) */}
+        {/* 4. Stats Band (Â§4 - Animated Counter Band) */}
         <StatsBand />
 
-        {/* 5. Programmes at a Glance (§5 - Responsive Table) */}
+        {/* 5. Programmes at a Glance (Â§5 - Responsive Table) */}
         <ProgrammesTable />
 
-        {/* 6. About NBEMS & Education at BVH (§6) */}
+        {/* 6. About NBEMS & Education at BVH (Â§6) */}
         <AboutNbemsSection />
 
-        {/* 7. Eligibility (§7) */}
+        {/* 7. Eligibility (Â§7) */}
         <EligibilitySection />
 
-        {/* 8. Admission & Counselling (§8 - 6-Step Infographic) */}
+        {/* 8. Admission & Counselling (Â§8 - 6-Step Infographic) */}
         <AdmissionPathway />
 
-        {/* 9. Programme Duration & Training Structure (§9) */}
+        {/* 9. Programme Duration & Training Structure (Â§9) */}
         <ProgrammeDurationSection />
 
-        {/* 10. Assessment & Examinations (§10) */}
+        {/* 10. Assessment & Examinations (Â§10) */}
         <AssessmentSection />
 
-        {/* 11. Thesis & Research (§11) */}
+        {/* 11. Thesis & Research (Â§11) */}
         <ThesisResearchSection />
 
-        {/* 12. Stipend (§12) */}
+        {/* 12. Stipend (Â§12) */}
         <StipendSection />
 
-        {/* 13. Fees & Financial Transparency (§13) */}
+        {/* 13. Fees & Financial Transparency (Â§13) */}
         <FeesSection />
 
-        {/* 14. Compliance, Resident Welfare & Support (§14 - Accordion) */}
+        {/* 14. Compliance, Resident Welfare & Support (Â§14 - Accordion) */}
         <ComplianceAccordion />
 
-        {/* 15. Programme Outcomes (§15) */}
+        {/* 15. Programme Outcomes (Â§15) */}
         <ProgrammeOutcomesSection />
 
-        {/* 16. Resident & Faculty Voices (§16) */}
+        {/* 16. Resident & Faculty Voices (Â§16) */}
         <VoicesSection />
 
-        {/* 17. Life at BVH (§17) */}
+        {/* 17. Life at BVH (Â§17) */}
         <LifeAtBvhSection />
 
-        {/* 18. How to Apply / Enquire (§18) */}
+        {/* 18. How to Apply / Enquire (Â§18) */}
         <HowToApplySection />
 
-        {/* 19. Downloads (§19) */}
+        {/* 19. Downloads (Â§19) */}
         <DownloadsSection />
 
-        {/* 20. Frequently Asked Questions (§20 - Accordion) */}
+        {/* 20. Frequently Asked Questions (Â§20 - Accordion) */}
         <FaqSection />
       </main>
 
