@@ -10,6 +10,7 @@ type SpecialtyFacilitiesSectionProps = {
   equipment: FacilityTile[];
   gallery: string[];
   galleryImages?: (string | undefined)[];
+  representativeImages?: boolean[];
   videoId?: string;
   videoTitle?: string;
   columns?: 3 | 4 | 5;
@@ -23,6 +24,7 @@ export default function SpecialtyFacilitiesSection({
   equipment,
   gallery,
   galleryImages,
+  representativeImages,
   videoId,
   videoTitle,
   columns = 4,
@@ -55,17 +57,7 @@ export default function SpecialtyFacilitiesSection({
           </div>
 
           {note && <p className="mt-2 text-[11px] text-[#8E201A]">{note}</p>}
-          {approvedCopy?.length ? (
-            <details className="group mb-5 mt-2">
-              <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 text-xs font-semibold text-[#2D4387]">
-                <ChevronRight className="h-3.5 w-3.5 transition-transform group-open:rotate-90" aria-hidden="true" />
-                <span>Approved copy behind this board</span>
-              </summary>
-              <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-[#333]">
-                {approvedCopy.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </details>
-          ) : <div className="mb-5" />}
+          <div className="mb-5" />
 
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {gallery.slice(0, 4).map((title, index) => (
@@ -89,6 +81,11 @@ export default function SpecialtyFacilitiesSection({
                       sizes="(max-width: 640px) 50vw, 25vw"
                       className="object-cover"
                     />
+                    {representativeImages?.[index] && (
+                      <span className="absolute top-2 right-2 z-10 rounded bg-black/55 px-1.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                        Representative image
+                      </span>
+                    )}
                     <div className="absolute inset-x-0 bottom-0 p-2 bg-gradient-to-t from-black/75 via-black/35 to-transparent">
                       <strong className="text-[11px] leading-snug text-white block">{title}</strong>
                     </div>

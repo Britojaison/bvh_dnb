@@ -260,7 +260,7 @@ export default function CardiologyPage() {
                 <MoveUpRight className="w-5 h-5 text-[#E08538]" />
               </div>
               <p className="text-sm sm:text-base text-[#1A1A1A] font-medium leading-relaxed">
-                A modern cath-lab - Siemens Artis Zee (inaugurated by former President Dr. A. P. J. Abdul Kalam), with an additional Siemens Artis One planned.
+                Two Siemens Artis One cardiac cath labs in service.
               </p>
             </div>
 
@@ -306,7 +306,7 @@ export default function CardiologyPage() {
 <SpecialtyScopeSection
   title="Cardiology training scope"
   code="CAR-SUB-01"
-  description="A scope map of the departmentÃ¢â‚¬â„¢s clinical, diagnostic and interventional training areas. Confirm case volumes and resident-specific exposure before publication."
+  description="A scope map of the department’s clinical, diagnostic and interventional training areas. Confirm case volumes and resident-specific exposure before publication."
   centerTitle="DrNB Cardiology"
   centerCaption="Training scope"
   layout="map"
@@ -327,10 +327,10 @@ export default function CardiologyPage() {
           columns={4}
           videoId="LkMViIL9f8E"
           videoTitle="Cardiology facilities at Bhaktivedanta Hospital"
-          note="[status of the additional Siemens Artis One to be confirmed]"
+          note=""
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
-      { icon: MoveUpRight, label: "Siemens Artis Zee cardiac cath lab" },
+      { icon: MoveUpRight, label: "2 Siemens Artis One cardiac cath labs" },
       { icon: Activity, label: "Two Datascope intra-aortic balloon pumps" },
       { icon: HeartPulse, label: "Temporary pacemakers" },
       { icon: MonitorActivity, label: "BPL Eflo-6D anaesthesia machine" },
@@ -343,9 +343,9 @@ export default function CardiologyPage() {
       { icon: CircleDot, label: "Siemens SOMATOM go.Top CT" },
       { icon: Zap, label: "Nihon Kohden defibrillators" },
       { icon: MonitorActivity, label: "Drager and Philips monitors" },
-      { icon: Bed, label: "ICCU 17 beds" }
+      { icon: Bed, label: "ICCU 11 beds" }
           ]}
-          gallery={["Cath lab with the Artis Zee", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]} galleryImages={[undefined, "/images/Cardiology - ICCU.jpg", "/images/Cardiology - Echo or TMT lab.jpg", "/images/Cardiology - Cardiac ambulance.jpg"]}
+          gallery={["Cath lab with Siemens Artis One", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]} galleryImages={[undefined, "/images/Cardiology - ICCU.jpg", "/images/Cardiology - Echo or TMT lab.jpg", "/images/Cardiology - Cardiac ambulance.jpg"]}
         />
 
       {/* SECTION 7: Faculty */}
@@ -356,7 +356,7 @@ export default function CardiologyPage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
@@ -367,14 +367,13 @@ export default function CardiologyPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {facultyList.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
                 </article>
               ))}
             </div>
-            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
         </section>
 
@@ -508,7 +507,7 @@ export default function CardiologyPage() {
               </p>
             </div>
             <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              [ Add department-specific research highlights - recent resident publications/presentations - placeholders. ]
+              
             </div>
           </div>
         </div>
@@ -525,9 +524,8 @@ export default function CardiologyPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { type: "video", videoId: "9yjKrPEJ15w", name: "Dr Dharmesh", title: "DrNB resident, Cardiology", kind: "YouTube video", quote: "As a super speciality trainee, I am given graded responsibility, real involvement in procedures and decisions, but never without a senior beside me." },
-                { type: "video", videoId: "", name: "[Resident name - Cardiology resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min", quote: "" },
                 { type: "video", videoId: "scaF9vy-XUw", name: "Dr Sandeep", title: "Faculty, Cardiology", kind: "YouTube video", quote: "Above all, we teach calm, decisive judgment, because in cardiology that is what saves the life." },
-                { type: "video", videoId: "", name: "[Faculty name - designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
+                { type: "video", videoId: "Kh4Vwr8qgVg", name: "Dr Nitin", title: "Faculty, Cardiology", kind: "YouTube video", quote: "A fine cardiologist is decisive in crisis and rigorous in thought. At Bhaktivedanta, we deliberately cultivate both qualities." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">

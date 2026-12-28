@@ -65,7 +65,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MD (General Medicine)",
   experience: "36+ years",
-  photo: PLACEHOLDER_IMAGE,
+  photo: "/images/faculty/dr-dhaval-dalal.png",
 };
 
 const FACULTY_MEMBERS = [
@@ -74,14 +74,14 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant & Head (Critical Care Medicine)",
     qualification: "MBBS, MD (General Medicine), DNB (Internal Medicine), EDIC",
     experience: "22+ years",
-    photo: PLACEHOLDER_IMAGE,
+    photo: "/images/faculty/dr-suraj-purushotthaman.png",
   },
   {
     name: "Dr. Namrata Rao",
     designation: "Consultant",
     qualification: "MBBS, MD (General Medicine)",
     experience: "17+ years",
-    photo: PLACEHOLDER_IMAGE,
+    photo: "/images/faculty/dr-namrata-rao.png",
   },
 ];
 
@@ -89,7 +89,7 @@ const FACULTY_MEMBERS = [
 const ACADEMIC_SCHEDULE = [
   { day: "Monday", activity: "Bedside clinics; basic rounds" },
   { day: "Tuesday", activity: "Intra-departmental meet; grand rounds; case presentation" },
-  { day: "Wednesday", activity: "Faculty teaching; central session; guest lecture; mortality meet; clinical audit" },
+  { day: "Wednesday", activity: "Faculty teaching; central session; guest lecture; mortality meet" },
   { day: "Thursday", activity: "Basic rounds" },
   { day: "Friday", activity: "Journal club; seminar / symposia" },
   { day: "Saturday", activity: "Thesis update; skills and procedures" },
@@ -147,16 +147,8 @@ export default function GeneralMedicineSpokePage() {
                     alt="Medical ward or medical ICU, showing scale and activity"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover opacity-40"
+                    className="object-cover"
                   />
-                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-5 bg-[#EAEDF5]/50">
-                    <strong className="text-sm sm:text-base font-semibold text-[#2D4387] mb-1">
-                      Medical ward or medical ICU, showing scale and activity
-                    </strong>
-                    <span className="text-xs text-[#5A5A5A]">
-                      Photograph supplied by Bhaktivedanta Hospital &amp; Research Institute
-                    </span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -251,7 +243,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 3. The Programme at BVH (Ã‚Â§3) */}
+        {/* 3. The Programme at BVH (§3) */}
         <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -300,7 +292,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 4. Why Train in General Medicine at BVH (Ã‚Â§4) */}
+        {/* 4. Why Train in General Medicine at BVH (§4) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-12">
@@ -412,7 +404,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 5. Clinical Exposure & Caseload (Ã‚Â§5) */}
+        {/* 5. Clinical Exposure & Caseload (§5) */}
         {/* Render as a compact stat strip if figures are supplied. */}
         <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -425,13 +417,6 @@ export default function GeneralMedicineSpokePage() {
 
             {/* Dashed Clinical Exposure Strip matching ss1 */}
             <div className="bg-[#fffaf4] rounded-2xl p-6 border border-dashed border-[#c9b28f] mb-6">
-              <span className="inline-block text-[11px] font-semibold text-[#8E201A] bg-white border border-dashed border-[#c9b28f] px-2.5 py-0.5 rounded mb-2">
-                Data pending
-              </span>
-              <h3 className="font-serif font-semibold text-base text-[#2D4387] mb-4">
-                Clinical exposure strip
-              </h3>
-
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="p-4 bg-white rounded-xl border border-[#dfe3ec]">
                   <span className="block text-xl font-bold text-[#2D4387] mb-1">3,900+</span>
@@ -495,7 +480,7 @@ export default function GeneralMedicineSpokePage() {
           ]}
         />
 
-        {/* 6. Facilities & Infrastructure (Ã‚Â§6) */}
+        {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use department/ward/ICU photographs from the 10 July shoot. NBEMS accreditation is judged on infrastructure, so showcase it well. */}
         <SpecialtyFacilitiesSection
           code="GEN-EQP-01"
@@ -510,10 +495,10 @@ export default function GeneralMedicineSpokePage() {
       { icon: Presentation, label: "Seminar room" },
       { icon: BookOpen, label: "Library and e-resources" }
           ]}
-          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]} galleryImages={["/images/General Medicine - Medical ward.jpg", "/images/General Medicine - Medical ICU or HDU.jpg", undefined, "/images/General Medicine - Library reading area.jpg"]}
+          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]} galleryImages={["/images/General Medicine - Medical ward.jpg", "/images/General Medicine - Medical ICU or HDU.jpg", "/images/Vendor_photos/10 General Medicine - Seminar room in use.jpg", "/images/General Medicine - Library reading area.jpg"]} representativeImages={[false, false, true, true]}
         />
 
-        {/* 7. Faculty Grid (Ã‚Â§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
+        {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
         {/* Render as a faculty grid with photographs. Data below carried over from current site - verify and add photos. */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -526,8 +511,12 @@ export default function GeneralMedicineSpokePage() {
 
             {/* Head of Department Highlighted Card */}
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0">
-                <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">
+                {HOD_DATA.photo && HOD_DATA.photo !== PLACEHOLDER_IMAGE ? (
+                  <Image src={HOD_DATA.photo} alt={HOD_DATA.name} fill sizes="112px" className="object-cover object-top" />
+                ) : (
+                  <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />
+                )}
               </div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">
@@ -553,8 +542,12 @@ export default function GeneralMedicineSpokePage() {
                   key={idx}
                   className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center"
                 >
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0">
-                    <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">
+                    {f.photo && f.photo !== PLACEHOLDER_IMAGE ? (
+                      <Image src={f.photo} alt={f.name} fill sizes="112px" className="object-cover object-top" />
+                    ) : (
+                      <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />
+                    )}
                   </div>
                   <h4 className="font-serif font-bold text-base text-[#2D4387] leading-snug">
                     {f.name}
@@ -571,15 +564,10 @@ export default function GeneralMedicineSpokePage() {
             </div>
 
             {/* Verification prompt banner */}
-            <div className="p-4 bg-white rounded-xl border border-dashed border-[#dfe3ec] text-center">
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] italic">
-                [ Verify the full, current faculty list, designations, qualifications and years of experience; add or remove members as needed. ]
-              </p>
-            </div>
           </div>
         </section>
 
-        {/* 8. Weekly Academic Schedule (Ã‚Â§8 - Spec 5.7) */}
+        {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -650,17 +638,10 @@ export default function GeneralMedicineSpokePage() {
                 );
               })}
             </div>
-
-            {/* Confirmation cue */}
-            <div>
-              <p className="text-xs sm:text-sm text-[#8E201A] italic">
-                [ Confirm the current schedule. ]
-              </p>
-            </div>
           </div>
         </section>
 
-        {/* 9. Your Training Journey (Ã‚Â§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
+        {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
         <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -741,7 +722,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 10. Thesis & Research (Ã‚Â§10) */}
+        {/* 10. Thesis & Research (§10) */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
@@ -750,7 +731,7 @@ export default function GeneralMedicineSpokePage() {
               </h2>
               <span className="bvh-rule" />
               <p className="text-base sm:text-lg text-[#1A1A1A] leading-relaxed mt-5">
-                A thesis is mandatory for DNB General Medicine. Residents are supported end-to-end by the Medical Research Department and a faculty guide Ã¢â‚¬â€ from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
+                A thesis is mandatory for DNB General Medicine. Residents are supported end-to-end by the Medical Research Department and a faculty guide — from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
               </p>
               <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-[#1A1A1A] leading-relaxed mt-4">
                 <li>
@@ -767,13 +748,13 @@ export default function GeneralMedicineSpokePage() {
                 </li>
               </ul>
               <Link href="/education/dnb-drnb" className="inline-block mt-5 text-base font-semibold text-[#3C84C1] underline underline-offset-2 hover:text-[#2D4387]">
-                See the nine-step thesis workflow on the overview page Ã¢â€ â€™
+                See the nine-step thesis workflow on the overview page →
               </Link>
             </div>
           </div>
         </section>
 
-        {/* 11. Outcomes (Ã‚Â§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
+        {/* 11. Outcomes (§11 - Spec 5.9: Headline result figures + alumni highlight strip) */}
         <section className="py-10 sm:py-12 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>
@@ -787,9 +768,9 @@ export default function GeneralMedicineSpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Final (Exit) Examination pass rate Ã¢â‚¬â€ General Medicine:", placeholder: "[ % Ã¢â‚¬â€ placeholder ]" },
+                    { value: "00%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", placeholder: "[ % — placeholder ]" },
                     { value: "000", label: "Alumni trained & current positions:", placeholder: "[ placeholder ]" },
-                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements Ã¢â€ â€™" },
+                    { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
                       <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]">
@@ -814,7 +795,7 @@ export default function GeneralMedicineSpokePage() {
           </div>
         </section>
 
-        {/* 12. Resident & Faculty Voices (Ã‚Â§12 - Spec 5.8: Video cards + text pull quotes) */}
+        {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
         <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-3">
@@ -826,19 +807,20 @@ export default function GeneralMedicineSpokePage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
-                { type: "quote", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident Ã‚Â· text pull-quote fallback", kind: "" },
-                { type: "video", name: "[Resident name Ã¢â‚¬â€ General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
-                { type: "video", name: "[Faculty name Ã¢â‚¬â€ designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
-                { type: "video", name: "[Faculty name Ã¢â‚¬â€ designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH Ã‚Â· 16:9 Ã‚Â· under 2 min" },
-                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film Ã‚Â· about 3 min" },
+                { type: "video", videoId: "4kpZUG9pJfU", name: "Faculty, Department of General Medicine", title: "Teaching at the Department of Medicine", kind: "YouTube video" },
+                { type: "video", videoId: "UoTDwm14bg0", name: "Critical Care faculty, General Medicine", title: "Our ICU and critical care training", kind: "YouTube video" },
+                { type: "video", videoId: "V3oeThQ0d3Q", name: "Critical Care faculty, General Medicine", title: "ICU faculty teaching DNB residents", kind: "YouTube video" },
+                { type: "video", videoId: "", name: "[Resident name — General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
+                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
+                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
+                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film · about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
                   <p className="text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded self-start">[Short pull-quote supplied by BVH and attributed with consent]</p>
                   <div className="mt-auto">
-                    <p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">[Resident name Ã¢â‚¬â€ General Medicine resident, batch]</p>
-                    <p className="text-sm text-[#5A5A5A] mt-1">Resident Ã‚Â· text pull-quote fallback</p>
+                    <p className="font-serif font-bold text-sm text-[#8E201A] bg-[#f8e9e7] px-1 py-0.5 rounded inline">[Resident name — General Medicine resident, batch]</p>
+                    <p className="text-sm text-[#5A5A5A] mt-1">Resident · text pull-quote fallback</p>
                   </div>
                 </article>
               ) : (
@@ -847,6 +829,17 @@ export default function GeneralMedicineSpokePage() {
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center">
                       <Play className="w-6 h-6 fill-current ml-1" />
                     </div>
+                    {"videoId" in item && item.videoId && (
+                      <iframe
+                        className="absolute inset-0 z-10 h-full w-full"
+                        src={`https://www.youtube-nocookie.com/embed/${item.videoId}`}
+                        title={`${item.name} - ${item.title}`}
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        allowFullScreen
+                      />
+                    )}
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]">
                       <span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span>
                     </div>

@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 
-const PHOTO_STRIP: { title: string; image?: string }[] = [
-  { title: "Hostel room" },
-  { title: "Duty room" },
+const PHOTO_STRIP: { title: string; image?: string; representative?: boolean }[] = [
+  { title: "Hostel room", image: "/images/Vendor_photos/02 Main page - Hostel room.jpg" },
+  { title: "Duty room", image: "/images/Vendor_photos/03 Main page - Duty room.jpg", representative: true },
   { title: "Canteen", image: "/images/Main page - Canteen.jpg" },
-  { title: "Auditorium in session", image: "/images/Main page - Auditorium in session.jpg" },
+  { title: "Auditorium in session", image: "/images/Main page - Auditorium in session.jpg", representative: true },
 ];
 
 export default function LifeAtBvhSection() {
@@ -52,11 +52,18 @@ export default function LifeAtBvhSection() {
                   }`}
                 />
                 {item.image ? (
-                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/75 via-black/35 to-transparent">
-                    <strong className="text-sm font-semibold text-white">
-                      {item.title}
-                    </strong>
-                  </div>
+                  <>
+                    {item.representative && (
+                      <span className="absolute top-2 right-2 z-10 rounded bg-black/55 px-1.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                        Representative image
+                      </span>
+                    )}
+                    <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/75 via-black/35 to-transparent">
+                      <strong className="text-sm font-semibold text-white">
+                        {item.title}
+                      </strong>
+                    </div>
+                  </>
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4 bg-[#EAEDF5]/55">
                     <strong className="text-sm font-semibold text-[#2D4387] mb-1">

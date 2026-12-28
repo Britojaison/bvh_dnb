@@ -60,11 +60,11 @@ interface AcademicScheduleItem {
 const academicSchedule: AcademicScheduleItem[] = [
   {
     day: 'Monday',
-    activity: 'Bedside clinics; basic rounds',
+    activity: 'Bedside clinics; basic rounds; OT',
   },
   {
     day: 'Tuesday',
-    activity: 'Bedside clinics; basic rounds',
+    activity: 'Bedside clinics; basic rounds; OT',
   },
   {
     day: 'Wednesday',
@@ -99,6 +99,7 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Vikash Kumar',
+  photo: '/images/faculty/dr-vikash-kumar.png',
   designation: 'Consultant & Head',
   qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
   experience: '18+ years',
@@ -108,12 +109,14 @@ const hodData: FacultyMember = {
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Siva Prasad Gourabathini',
+    photo: '/images/faculty/dr-siva-prasad-gourabathini.png',
     designation: 'Senior Consultant',
     qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
     experience: '21+ years',
   },
   {
     name: 'Dr. Ajaykumar Gajengi',
+    photo: '/images/faculty/dr-ajaykumar-gajengi.png',
     designation: 'Consultant',
     qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
     experience: '12+ years',
@@ -368,7 +371,7 @@ export default function UrologyPage() {
             { icon: CircleDot, label: "Imaging and interventional support" },
             { icon: Bed, label: "ICU and peri-operative care" }
           ]}
-          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.jpg", "/images/Urology - Uroflowmetry or dialysis unit.jpg"]}
+          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.jpg", "/images/Urology - Uroflowmetry or dialysis unit.jpg"]} representativeImages={[false, true, false, false]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -379,7 +382,7 @@ export default function UrologyPage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">{(hodData as { photo?: string }).photo && (hodData as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(hodData as { photo?: string }).photo!} alt={hodData.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
@@ -390,14 +393,13 @@ export default function UrologyPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {facultyList.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">{(f as { photo?: string }).photo && (f as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(f as { photo?: string }).photo!} alt={f.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
                 </article>
               ))}
             </div>
-            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
         </section>
 
@@ -474,9 +476,6 @@ export default function UrologyPage() {
               })}
             </div>
 
-            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              [ Confirm the current schedule. ]
-            </div>
           </div>
         </section>
 

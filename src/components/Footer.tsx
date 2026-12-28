@@ -29,7 +29,7 @@ export default function Footer() {
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#E08538] flex-shrink-0" />
-                <span>Emergency: 022 2845 5555</span>
+                <span>Emergency: 022-7145 2494</span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#E08538] flex-shrink-0" />
@@ -66,7 +66,7 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <Link href="/education/dnb-drnb/nbems-mandatory-disclosures" className="hover:text-white transition font-medium text-white flex items-center gap-1.5">
+                <Link href="https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures" className="hover:text-white transition font-medium text-white flex items-center gap-1.5">
                   <Shield className="w-3.5 h-3.5 text-[#E08538]" />
                   NBEMS Mandatory Disclosures
                 </Link>
@@ -78,7 +78,7 @@ export default function Footer() {
                 <a href="#compliance" className="hover:text-white transition text-[#dfe5f5]">Anti-Ragging Squad &amp; Cell</a>
               </li>
               <li>
-                <a href="#compliance" className="hover:text-white transition text-[#dfe5f5]">Internal Complaints Committee (PoSH)</a>
+                <a href="tel:9920203950" className="hover:text-white transition text-[#dfe5f5]">Internal Complaints Committee (PoSH): Dr Bhakti Bhatt · 9920203950</a>
               </li>
               <li>
                 <a href="#academics" className="hover:text-white transition text-[#dfe5f5]">National Stipend &amp; Leave Guidelines</a>
@@ -121,7 +121,7 @@ export default function Footer() {
           <p>&copy; 2026 Bhaktivedanta Hospital &amp; Research Institute. All rights reserved.</p>
           <div className="flex items-center space-x-6">
             <span>DNB &amp; DrNB Academic Section</span>
-            <Link href="/education/dnb-drnb/nbems-mandatory-disclosures" className="hover:underline text-white font-medium">
+            <Link href="https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures" className="hover:underline text-white font-medium">
               NBEMS Mandatory Disclosures
             </Link>
             <a href="https://www.bhaktivedantahospital.com" target="_blank" rel="noreferrer" className="hover:underline text-white">

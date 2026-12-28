@@ -25,7 +25,7 @@ export default function LateralProgrammesMenu() {
   // If on main landing or non-dnb pages, we can still show or hide as needed
   const isSpecialtyPage = pathname.startsWith('/education/dnb-drnb/') && pathname !== '/education/dnb-drnb';
 
-  if (pathname === '/education/dnb-drnb/nbems-mandatory-disclosures') return null;
+  if (pathname === 'https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures') return null;
 
   return (
     <>
@@ -42,9 +42,8 @@ export default function LateralProgrammesMenu() {
         />
       )}
       <aside
-        className={`hidden xl:block fixed left-0 top-28 z-50 transition-transform duration-300 ease-in-out ${
-          isCollapsed ? '-translate-x-[260px]' : 'translate-x-0'
-        }`}
+        className={`hidden xl:block fixed left-0 top-28 z-50 transition-transform duration-300 ease-in-out ${isCollapsed ? '-translate-x-[260px]' : 'translate-x-0'
+          }`}
         aria-label="Programmes Quick Lateral Movement"
       >
         <div className="flex items-start">
@@ -80,22 +79,20 @@ export default function LateralProgrammesMenu() {
                   <Link
                     key={prog.slug}
                     href={prog.slug}
-                    className={`group flex min-h-9 items-center justify-between rounded-lg border-l-[3px] px-2.5 py-2 text-xs transition-all duration-150 ${
-                      isActive
-                        ? 'border-[#E08538] bg-[#2D4387] font-semibold text-white shadow-sm'
-                        : 'border-transparent text-[#24375e] hover:border-[#E08538] hover:bg-[#F7F0E8] hover:text-[#2D4387]'
-                    }`}
+                    className={`group flex min-h-9 items-center justify-between rounded-lg border-l-[3px] px-2.5 py-2 text-xs transition-all duration-150 ${isActive
+                      ? 'border-[#E08538] bg-[#2D4387] font-semibold text-white shadow-sm'
+                      : 'border-transparent text-[#24375e] hover:border-[#E08538] hover:bg-[#F7F0E8] hover:text-[#2D4387]'
+                      }`}
                   >
                     <span className="flex min-w-0 flex-1 items-center gap-2 whitespace-normal break-words pr-2 leading-snug">
                       <SpecialtyIcon name={prog.shortTitle} className="h-7 w-7 shrink-0" />
                       <span>{prog.shortTitle}</span>
                     </span>
                     <span
-                        className={`shrink-0 rounded px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${
-                        isActive
-                            ? 'bg-[#E08538] text-white'
-                            : 'bg-[#E8F1FA] text-[#52617e] group-hover:bg-white group-hover:text-[#2D4387]'
-                      }`}
+                      className={`shrink-0 rounded px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${isActive
+                        ? 'bg-[#E08538] text-white'
+                        : 'bg-[#E8F1FA] text-[#52617e] group-hover:bg-white group-hover:text-[#2D4387]'
+                        }`}
                     >
                       {prog.duration}
                     </span>
@@ -107,7 +104,7 @@ export default function LateralProgrammesMenu() {
             {/* Bottom quick link */}
             <div className="mt-3 flex items-center justify-between border-t border-[#dfe3ec] pt-3 text-[11px]">
               <Link
-                href="/education/dnb-drnb/nbems-mandatory-disclosures"
+                href="https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures"
                 className="flex items-center gap-1 truncate font-medium text-[#5A5A5A] transition hover:text-[#2D4387]"
               >
                 <span>Mandatory Disclosures</span>
@@ -147,7 +144,7 @@ export default function LateralProgrammesMenu() {
       {/* =========================================================================
           MOBILE / TABLET LATERAL QUICK-SWITCH PILL & DRAWER (< xl screens)
       ========================================================================= */}
-      <div className="xl:hidden fixed left-3 top-28 z-[60]">
+      <div className="xl:hidden fixed left-3 top-[132px] min-[360px]:top-28 sm:top-32 z-[60]">
         <button
           onClick={() => setIsOpen(true)}
           className="flex items-center gap-1.5 rounded-full border border-[#E08538]/70 bg-[#2D4387] px-3 py-1.5 text-xs font-semibold text-white shadow-lg transition hover:bg-[#22336a]"
@@ -193,11 +190,10 @@ export default function LateralProgrammesMenu() {
                 <Link
                   href="/education/dnb-drnb"
                   onClick={() => setIsOpen(false)}
-                  className={`block px-3 py-2 rounded-lg text-xs font-bold transition ${
-                    pathname === '/education/dnb-drnb'
-                      ? 'bg-[#2D4387] text-white'
-                      : 'bg-[#EAF0F7] text-[#2D4387] hover:bg-[#D5E8F0]'
-                  }`}
+                  className={`block px-3 py-2 rounded-lg text-xs font-bold transition ${pathname === '/education/dnb-drnb'
+                    ? 'bg-[#2D4387] text-white'
+                    : 'bg-[#EAF0F7] text-[#2D4387] hover:bg-[#D5E8F0]'
+                    }`}
                 >
                   &larr; Main DNB / DrNB Overview Hub
                 </Link>
@@ -214,22 +210,20 @@ export default function LateralProgrammesMenu() {
                       key={prog.slug}
                       href={prog.slug}
                       onClick={() => setIsOpen(false)}
-                      className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-xs transition ${
-                        isActive
-                          ? 'bg-[#2D4387] text-white font-semibold shadow-sm'
-                          : 'text-[#1C2D4A] hover:bg-[#EAF0F7] font-medium'
-                      }`}
+                      className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-xs transition ${isActive
+                        ? 'bg-[#2D4387] text-white font-semibold shadow-sm'
+                        : 'text-[#1C2D4A] hover:bg-[#EAF0F7] font-medium'
+                        }`}
                     >
                       <span className="flex min-w-0 flex-1 items-center gap-2 whitespace-normal break-words pr-2 leading-snug">
                         <SpecialtyIcon name={prog.shortTitle} className="h-7 w-7 shrink-0" />
                         <span>{prog.title}</span>
                       </span>
                       <span
-                        className={`text-[9px] uppercase px-1.5 py-0.5 rounded font-mono ${
-                          isActive
-                            ? 'bg-[#E08538] text-white'
-                            : 'bg-[#E8F1FA] text-[#52617e]'
-                        }`}
+                        className={`text-[9px] uppercase px-1.5 py-0.5 rounded font-mono ${isActive
+                          ? 'bg-[#E08538] text-white'
+                          : 'bg-[#E8F1FA] text-[#52617e]'
+                          }`}
                       >
                         {prog.duration}
                       </span>
@@ -241,7 +235,7 @@ export default function LateralProgrammesMenu() {
 
             <div className="pt-4 mt-6 border-t border-gray-200 text-xs">
               <Link
-                href="/education/dnb-drnb/nbems-mandatory-disclosures"
+                href="https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures"
                 onClick={() => setIsOpen(false)}
                 className="block py-1 text-[#3C84C1] hover:underline font-medium"
               >

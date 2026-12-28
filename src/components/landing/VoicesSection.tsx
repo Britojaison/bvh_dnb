@@ -17,6 +17,7 @@ const VIDEO_FILMS: VideoCard[] = [
   {
     title: "Institutional Overview",
     subtitle: "Institution-wide film · about 3 min",
+    videoId: "WWsHKxOVETU",
   },
   {
     title: "Dr Vijaykumar Gawali",
@@ -35,6 +36,11 @@ const VIDEO_FILMS: VideoCard[] = [
     subtitle: "Resident, Radio Diagnosis",
     videoId: "ckXnizCsjPY",
     quote: "My mentors know me by name and invest in me personally. That is the 'Serving in Devotion' culture you feel here every day.",
+  },
+  {
+    title: "DNB Students Testimonials",
+    subtitle: "Alumni & Resident Perspectives",
+    videoId: "CEbtKtiDW-o",
   },
 ];
 

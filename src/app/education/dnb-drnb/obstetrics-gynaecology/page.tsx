@@ -44,7 +44,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MS (Obstetrics & Gynaecology), DGO, FCPS",
   experience: "21+ years",
-  photo: PLACEHOLDER_IMAGE,
+  photo: "/images/faculty/dr-yogini-patil.png",
 };
 
 const FACULTY_MEMBERS = [
@@ -53,22 +53,22 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant",
     qualification: "MBBS, MD (Obstetrics & Gynaecology), DGO",
     experience: "24+ years",
-    photo: PLACEHOLDER_IMAGE,
+    photo: "/images/faculty/dr-kamalapriya-thiyagarajan.png",
   },
   {
     name: "Dr. Vaishali Choudhari",
     designation: "Consultant",
     qualification: "MBBS, MD (Obstetrics & Gynaecology)",
     experience: "19+ years",
-    photo: PLACEHOLDER_IMAGE,
+    photo: "/images/faculty/dr-vaishali-choudhari.png",
   },
 ];
 
 // Section 8 Weekly Academic Schedule
 const ACADEMIC_SCHEDULE = [
-  { day: "Monday", activity: "Bedside clinics; basic rounds" },
+  { day: "Monday", activity: "Bedside clinics" },
   { day: "Tuesday", activity: "Case presentation" },
-  { day: "Wednesday", activity: "Faculty teaching; mortality meet; clinical audit" },
+  { day: "Wednesday", activity: "Faculty teaching; mortality meet" },
   { day: "Thursday", activity: "Basic rounds; journal club; seminar / symposia" },
   { day: "Friday", activity: "Interdepartmental meeting (once a month)" },
   { day: "Saturday", activity: "Thesis update; research methodology / biostatistics" },
@@ -131,7 +131,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src={PLACEHOLDER_IMAGE}
+                    src="/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.jpg"
                     alt="Mother and Child Centre Labour Suite - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -163,7 +163,7 @@ export default function ObstetricsGynaecologySpokePage() {
             </div>
 
             <ProgrammeFactsGrid
-              programme="DNB Obstetrics &amp; Gynaecology"
+              programme="DNB Obstetrics & Gynaecology"
               level="Broad specialty (Post-MBBS)"
               duration="3 years (post-MBBS) / 2 years (post-diploma)"
               seats="1 (3-year, post-MBBS) + 1 (2-year, post-diploma)"
@@ -339,11 +339,7 @@ export default function ObstetricsGynaecologySpokePage() {
               </div>
             </div>
 
-            {/* Numbers to confirm */}
-            <div className="w-full rounded-lg border border-dashed border-[#d8c4ae] px-3 py-2 text-[11px] leading-relaxed text-[#666] flex items-center gap-1">
-              <Search className="h-4 w-4 shrink-0" />
-              <span><strong className="text-[#2D4387] font-medium">1,050+ deliveries a year | 650+ gynaecological and laparoscopic surgeries a year</strong></span>
-            </div>
+            
           </div>
         </section>
 
@@ -358,7 +354,6 @@ export default function ObstetricsGynaecologySpokePage() {
               <span className="bvh-rule" />
             </div>
             <div className="w-full rounded-xl border border-dashed border-[#d8b78b] p-3.5" style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,255,255,.62) 0 8px, transparent 8px 16px)" }}>
-              <h3 className="mb-2 font-serif text-base font-semibold text-[#2D4387]">Clinical exposure strip</h3>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                 {[
                   ["Annual deliveries:", "1,050+"],
@@ -414,6 +409,13 @@ export default function ObstetricsGynaecologySpokePage() {
             { icon: MonitorActivity, label: "NICU and ICU support" }
           ]}
           gallery={["Labour ward", "Obstetric or gynaecological operation theatre", "Mother-and-child ward", "Laparoscopy or robotic console in use"]}
+          galleryImages={[
+            "/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.jpg",
+            "/images/Vendor_photos/21 Obstetrics and Gynaecology - Operation theatre.jpg",
+            "/images/Vendor_photos/23 Obstetrics and Gynaecology - Mother-and-child ward.jpg",
+            "/images/Vendor_photos/22 Obstetrics and Gynaecology - Robotic - laparoscopic surgery.jpg",
+          ]}
+          representativeImages={[false, false, true, false]}
         />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
@@ -424,7 +426,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">{HOD_DATA.photo && HOD_DATA.photo !== PLACEHOLDER_IMAGE ? <Image src={HOD_DATA.photo} alt={HOD_DATA.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
@@ -435,14 +437,13 @@ export default function ObstetricsGynaecologySpokePage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {FACULTY_MEMBERS.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">{f.photo && f.photo !== PLACEHOLDER_IMAGE ? <Image src={f.photo} alt={f.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
                 </article>
               ))}
             </div>
-            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
         </section>
 
@@ -515,13 +516,6 @@ export default function ObstetricsGynaecologySpokePage() {
                 );
               })}
             </div>
-
-            {/* Confirmation cue */}
-            <div className="p-4 bg-[#EAEDF5]/60 rounded-xl border border-dashed border-[#dfe3ec]">
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] italic text-center">
-                [ Confirm the current schedule. ]
-              </p>
-            </div>
           </div>
         </section>
 
@@ -586,9 +580,7 @@ export default function ObstetricsGynaecologySpokePage() {
                   Department Research Highlights
                 </h3>
               </div>
-              <p className="text-xs sm:text-sm text-[#5A5A5A] font-mono bg-white p-4 rounded-xl border border-[#dfe3ec]">
-                [ Add department-specific research highlights - recent resident publications/presentations - placeholders. ]
-              </p>
+              
             </div>
           </div>
         </section>
@@ -602,7 +594,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Obstetrics &amp; Gynaecology final examination pass rate", placeholder: "[ % - placeholder ]" },
+                    { value: "00%", label: "DNB Obstetrics & Gynaecology final examination pass rate", placeholder: "[ % - placeholder ]" },
                     { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
                     { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
@@ -701,7 +693,7 @@ export default function ObstetricsGynaecologySpokePage() {
                       <div><label className="block text-sm font-semibold mb-1">Name</label><input type="text" required placeholder="Your full name" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
                       <div><label className="block text-sm font-semibold mb-1">Email</label><input type="email" required placeholder="name@example.com" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
                       <div><label className="block text-sm font-semibold mb-1">Phone</label><input type="tel" required placeholder="+91" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
-                      <div><label className="block text-sm font-semibold mb-1">Specialty of interest</label><select defaultValue="DNB Obstetrics &amp; Gynaecology" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"><option>DNB Obstetrics &amp; Gynaecology</option></select></div>
+                      <div><label className="block text-sm font-semibold mb-1">Specialty of interest</label><select defaultValue="DNB Obstetrics & Gynaecology" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]"><option>DNB Obstetrics &amp; Gynaecology</option></select></div>
                       <div><label className="block text-sm font-semibold mb-1">Message</label><textarea rows={3} required placeholder="Your message" className="w-full px-3 py-2.5 rounded-lg border border-[#cbd3e6] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#3C84C1]" /></div>
                       <button type="submit" className="w-full px-4 py-3 rounded-lg bg-[#B4581A] text-white font-bold text-sm hover:brightness-105 transition">Apply / Enquire</button>
                     </form>

@@ -50,7 +50,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MD, DA",
   experience: "29+ years",
-  photo: PLACEHOLDER_IMAGE,
+  photo: "/images/faculty/dr-kshama-shah.png",
 };
 
 const FACULTY_MEMBERS = [
@@ -59,7 +59,7 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant",
     qualification: "MBBS, MD (Anaesthesiology)",
     experience: "27+ years",
-    photo: PLACEHOLDER_IMAGE,
+    photo: "/images/faculty/dr-shilpa-tiwaskar.png",
   },
 ];
 
@@ -136,7 +136,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 3. The Programme at BVH (Ã‚Â§3) */}
+        {/* 3. The Programme at BVH (§3) */}
         <section id="programme-details" className="programme-reference py-8 sm:py-9 bg-[#F7F0E8] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -253,7 +253,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 4. Why Train in Anaesthesiology at BVH (Ã‚Â§4) */}
+        {/* 4. Why Train in Anaesthesiology at BVH (§4) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-12">
@@ -322,20 +322,11 @@ export default function AnaesthesiologySpokePage() {
               </div>
             </div>
 
-            {/* Numbers to confirm */}
-            <div className="p-6 bg-[#EAEDF5] rounded-xl border border-[#dfe3ec] shadow-sm">
-              <h3 className="font-serif font-bold text-sm sm:text-base text-[#2D4387] mb-3 flex items-center gap-2">
-                <Search className="w-4 h-4 text-[#5A5A5A]" />
-                <span>Numbers to confirm</span>
-              </h3>
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] bg-white p-3.5 rounded-lg border border-[#dfe3ec]">
-                [ Add metrics - cases per resident, regional/USG-guided blocks - placeholders. ]
-              </p>
-            </div>
+            
           </div>
         </section>
 
-        {/* 5. Clinical Exposure & Caseload (Ã‚Â§5) */}
+        {/* 5. Clinical Exposure & Caseload (§5) */}
         {/* Render as a compact stat strip where figures are supplied. */}
         <section className="py-16 sm:py-20 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -404,7 +395,7 @@ export default function AnaesthesiologySpokePage() {
           ]}
         />
 
-        {/* 6. Facilities & Infrastructure (Ã‚Â§6) */}
+        {/* 6. Facilities & Infrastructure (§6) */}
         {/* Use operation-theatre and equipment photographs from the 10 July shoot. */}
         <SpecialtyFacilitiesSection
           code="ANA-EQP-01"
@@ -424,9 +415,16 @@ export default function AnaesthesiologySpokePage() {
             { icon: Layers, label: "Anaesthesia coverage for endoscopy, interventional radiology and cath-lab suites" }
           ]}
           gallery={["Modular operation theatre", "Anaesthesia workstation and monitors", "Ultrasound-guided regional technique", "Pre-anaesthesia assessment clinic"]}
+          galleryImages={[
+            undefined,
+            "/images/Vendor_photos/25 Anaesthesiology - Anaesthesia machine and monitors.jpg",
+            "/images/Vendor_photos/26 Anaesthesiology - Ultrasound-guided nerve block.jpg",
+            "/images/Vendor_photos/27 Anaesthesiology - Pre-anaesthesia check-up clinic.jpg",
+          ]}
+          representativeImages={[false, true, true, true]}
         />
 
-        {/* 7. Faculty Grid (Ã‚Â§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
+        {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -434,7 +432,7 @@ export default function AnaesthesiologySpokePage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">{HOD_DATA.photo && HOD_DATA.photo !== PLACEHOLDER_IMAGE ? <Image src={HOD_DATA.photo} alt={HOD_DATA.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{HOD_DATA.name}</h3>
@@ -445,18 +443,17 @@ export default function AnaesthesiologySpokePage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {FACULTY_MEMBERS.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">{f.photo && f.photo !== PLACEHOLDER_IMAGE ? <Image src={f.photo} alt={f.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
                 </article>
               ))}
             </div>
-            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
         </section>
 
-        {/* 8. Weekly Academic Schedule (Ã‚Â§8 - Spec 5.7) */}
+        {/* 8. Weekly Academic Schedule (§8 - Spec 5.7) */}
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-10">
@@ -526,16 +523,10 @@ export default function AnaesthesiologySpokePage() {
               })}
             </div>
 
-            {/* Confirmation cue */}
-            <div className="p-4 bg-[#EAEDF5]/60 rounded-xl border border-dashed border-[#dfe3ec]">
-              <p className="text-xs sm:text-sm font-mono text-[#5A5A5A] italic text-center">
-                [ Confirm the current schedule. ]
-              </p>
-            </div>
           </div>
         </section>
 
-        {/* 9. Your Training Journey (Ã‚Â§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
+        {/* 9. Your Training Journey (§9 - Spec 5.5 / Figure 6: Training-journey timeline) */}
         <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-6">
@@ -575,7 +566,7 @@ export default function AnaesthesiologySpokePage() {
           </div>
         </section>
 
-        {/* 10. Thesis & Research (Ã‚Â§10) */}
+        {/* 10. Thesis & Research (§10) */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="max-w-4xl mb-8">
@@ -596,16 +587,14 @@ export default function AnaesthesiologySpokePage() {
                   Department Research Highlights
                 </h3>
               </div>
-              <p className="text-xs sm:text-sm text-[#5A5A5A] font-mono bg-white p-4 rounded-xl border border-[#dfe3ec]">
-                [ Add department-specific research highlights - recent resident publications/presentations - placeholders. ]
-              </p>
+              
             </div>
           </div>
         </section>
 
 
 
-        {/* 12. Resident & Faculty Voices (Ã‚Â§12 - Spec 5.8: Video cards + text pull quotes) */}
+        {/* 12. Resident & Faculty Voices (§12 - Spec 5.8: Video cards + text pull quotes) */}
         {/* Embed Anaesthesiology faculty and resident testimonial films from the 10 July shoot; add 1-2 text pull-quotes. */}
         <section className="py-12 sm:py-16 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
@@ -615,10 +604,10 @@ export default function AnaesthesiologySpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "F--bQaDd0UM", name: "Dr Sowmya Nagari", title: "2nd year DNB student, Anaesthesiology", kind: "YouTube video" },
-                { type: "video", videoId: "", name: "[2nd year post-diploma DNB student - Anaesthesiology]", title: "Resident testimonial film", kind: "Film supplied by BVH - 16:9 - under 2 min" },
-                { type: "video", videoId: "fRUIjpx62ng", name: "Dr Shilpa Tiwaskar", title: "Senior Consultant, Anaesthesiology", kind: "YouTube video" },
-                { type: "video", videoId: "xja3CIUdNWc", name: "Dr Kshama Shah", title: "HoD, Anaesthesiology", kind: "YouTube video" },
+                { type: "video", videoId: "F--bQaDd0UM", name: "Dr Sowmya Nagari", title: "2nd year DNB student, Anaesthesiology", kind: "YouTube video", quote: "Anaesthesia is where you need a skill set, knowledge and precise decision-making, and DNB teaches you both." },
+                { type: "video", videoId: "8cKknY4mAJ0", name: "Dr Poornima Raut", title: "2nd year post-diploma DNB, Anaesthesiology", kind: "YouTube video", quote: "From the first day itself, this hospital has guided me in a variety of skills." },
+                { type: "video", videoId: "fRUIjpx62ng", name: "Dr Shilpa Tiwaskar", title: "Senior Consultant, Anaesthesiology", kind: "YouTube video", quote: "A safe anaesthesiologist is a disciplined thinker, and this discipline comes with intent." },
+                { type: "video", videoId: "xja3CIUdNWc", name: "Dr Kshama Shah", title: "HoD, Anaesthesiology", kind: "YouTube video", quote: "Anaesthesia is learnt at the patient's side, especially in operation theatres and ICUs. And that is what we teach here." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
@@ -643,14 +632,14 @@ export default function AnaesthesiologySpokePage() {
                       />
                     )}
                   </div>
-                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
+                  <div className="p-3"><p className="font-serif font-bold text-sm text-[#8E201A] leading-snug">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p>{item.quote && <p className="mt-2 pt-2 border-t border-[#dfe3ec] text-xs italic text-[#3B3B3B] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>}</div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        {/* 13. How to Apply / Enquire (Ã‚Â§13 - Spec 5.10: Academic CTA + Form) */}
+        {/* 13. How to Apply / Enquire (§13 - Spec 5.10: Academic CTA + Form) */}
         <section id="enquiry-form" className="py-12 sm:py-16 bg-white text-[#1A1A1A] scroll-mt-20 border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div>

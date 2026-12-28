@@ -11,9 +11,9 @@ export default function Header() {
       {/* Top Utility Bar */}
       <div className="bg-[#22336a] text-[#dfe5f5] py-2 border-b border-white/10 text-[10px] sm:py-2.5 sm:text-xs">
         <div className="flex w-full flex-wrap items-center justify-end gap-2 px-3 text-[#dfe5f5] sm:gap-4 sm:px-10 lg:px-12">
-          <a href="tel:02228455555" className="flex items-center gap-1 hover:text-white transition">
+          <a href="tel:02271452494" className="flex items-center gap-1 hover:text-white transition">
             <Phone className="w-3 h-3 text-[#E08538]" />
-            <span>Emergency: <strong className="text-white">022 2845 5555</strong></span>
+            <span>Emergency: <strong className="text-white">022-7145 2494</strong></span>
           </a>
           <span className="hidden sm:inline opacity-30">|</span>
           <a href="mailto:dnb@bhaktivedantahospital.com" className="hover:text-white transition hidden sm:flex items-center gap-1">
@@ -22,7 +22,7 @@ export default function Header() {
           </a>
           <span className="hidden sm:inline opacity-30">|</span>
           <Link
-            href="/education/dnb-drnb/nbems-mandatory-disclosures"
+            href="https://www.bhaktivedantahospital.com/nbems-mandatory-disclosures"
             className="inline-flex items-center gap-1 text-white hover:text-[#ffd4ad] font-semibold underline underline-offset-2 transition"
           >
             NBEMS Mandatory Disclosures

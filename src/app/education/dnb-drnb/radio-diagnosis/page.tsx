@@ -100,6 +100,7 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Ankush Govindwar',
+  photo: '/images/faculty/dr-ankush-govindwar.png',
   designation: 'Consultant & Head',
   qualification: 'MBBS, DMRD, DNB (Radio Diagnosis)',
   experience: '12+ years',
@@ -109,6 +110,7 @@ const hodData: FacultyMember = {
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Nilesh Suryawanshi',
+    photo: '/images/faculty/dr-nilesh-suryawanshi.png',
     designation: 'Associate Consultant',
     qualification: 'MBBS, DNB (Radio Diagnosis)',
     experience: '6+ years',
@@ -132,7 +134,7 @@ export default function RadioDiagnosisPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic and interventional radiology, with 24x7 imaging across modern modalities."} image="/images/Banners/Radio Diagnosis - banner image.png" meta="2 years · 2 seats · NBEMS accredited" />
+        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic radiology, with 24x7 imaging across modern modalities."} image="/images/Banners/Radio Diagnosis - banner image.png" meta="2 years · 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -160,7 +162,7 @@ export default function RadioDiagnosisPage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src={PLACEHOLDER_IMAGE}
+                    src="/images/Vendor_photos/28 Radio Diagnosis - About section photo.jpg"
                     alt="Radio Diagnosis Department - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -231,7 +233,7 @@ export default function RadioDiagnosisPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since March 2022</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
@@ -308,10 +310,7 @@ export default function RadioDiagnosisPage() {
               </div>
             </div>
 
-            <div className="mt-8 p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              <span className="font-semibold text-[#2D4387]">Numbers to confirm: </span>
-              [ Add metrics - scans reported per resident, IR procedures - placeholders. ]
-            </div>
+            
           </div>
         </section>
 
@@ -364,7 +363,7 @@ export default function RadioDiagnosisPage() {
             { icon: RadVessel, label: "Digital subtraction angiography" },
             { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
-          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.jpg", "/images/Radio Diagnosis - Ultrasound room.jpg", undefined]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.jpg", "/images/Radio Diagnosis - Ultrasound room.jpg", undefined]} representativeImages={[false, false, false, true]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -375,7 +374,7 @@ export default function RadioDiagnosisPage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">{(hodData as { photo?: string }).photo && (hodData as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(hodData as { photo?: string }).photo!} alt={hodData.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
@@ -386,18 +385,18 @@ export default function RadioDiagnosisPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {facultyList.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">{(f as { photo?: string }).photo && (f as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(f as { photo?: string }).photo!} alt={f.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
                 </article>
               ))}
             </div>
-            <p className="text-xs sm:text-sm italic text-[#8E201A]">[ Verify the current faculty roster and credentials. ]</p>
           </div>
         </section>
 
-        {/* SECTION 8: Weekly Academic Schedule */}
+        {/* SECTION 8: Weekly Academic Schedule (hidden - not available) */}
+        {false && (
         <section className="schedule-reference py-8 sm:py-9 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
             <div className="mb-10">
@@ -470,11 +469,9 @@ export default function RadioDiagnosisPage() {
               })}
             </div>
 
-            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              [ Confirm the current schedule. ]
-            </div>
           </div>
         </section>
+        )}
 
         {/* SECTION 9: Your Training Journey (Figure 6 - 2 Nodes for Diploma) */}
         <section className="py-16 sm:py-24 bg-white border-b border-[#dfe3ec]">
@@ -546,7 +543,7 @@ export default function RadioDiagnosisPage() {
                     {[
                       { value: "100%", label: "Diploma in Radio Diagnosis final examination pass rate", display: "100%" },
                       { value: "4", label: "Alumni trained and current positions", display: "4" },
-                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements Ã¢â€ â€™" },
+                      { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                     ].map((metric) => (
                       <div key={metric.label} className="flex flex-col items-center">
                         <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">
