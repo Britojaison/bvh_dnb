@@ -15,8 +15,8 @@ export const DNB_THEME = {
   }
 };
 
-export const PLACEHOLDER_IMAGE = "/images/placeholder.jpg";
-export const LOGO_IMAGE = "/images/logo.png";
+export const PLACEHOLDER_IMAGE = "/images/placeholder.webp";
+export const LOGO_IMAGE = "/images/logo.webp";
 
 export interface ProgramRoute {
   title: string;

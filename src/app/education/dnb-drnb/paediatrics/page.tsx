@@ -53,7 +53,7 @@ const HOD_DATA = {
   designation: "Consultant & Head",
   qualification: "MBBS, MD (Pediatrics), Fellowship in Paediatric Intensive Care",
   experience: "16+ years",
-  photo: "/images/faculty/dr-anuradha-joshi.png",
+  photo: "/images/faculty/dr-anuradha-joshi.webp",
 };
 
 const FACULTY_MEMBERS = [
@@ -62,14 +62,14 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant",
     qualification: "MBBS, MD (Pediatrics), DCH",
     experience: "35+ years",
-    photo: "/images/faculty/dr-samrat-mehta.png",
+    photo: "/images/faculty/dr-samrat-mehta.webp",
   },
   {
     name: "Dr. Sandeep Garg",
     designation: "Consultant",
     qualification: "MBBS, MD (Pediatrics), DNB (Pediatrics), Fellowship in Paediatric Cardiology",
     experience: "11+ years",
-    photo: "/images/faculty/dr-sandeep-garg.png",
+    photo: "/images/faculty/dr-sandeep-garg.webp",
   },
 ];
 

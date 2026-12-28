@@ -42,7 +42,7 @@ const HOD_DATA = {
   designation: "Consultant & Head",
   qualification: "MBBS, MS (Ophthalmology), DNB (Ophthalmology), FAICO",
   experience: "19+ years",
-  photo: "/images/faculty/dr-suraj-bhagde.png",
+  photo: "/images/faculty/dr-suraj-bhagde.webp",
 };
 
 const FACULTY_MEMBERS = [
@@ -51,14 +51,14 @@ const FACULTY_MEMBERS = [
     designation: "Consultant",
     qualification: "MBBS, DNB (Ophthalmology), FCRS",
     experience: "18+ years",
-    photo: "/images/faculty/dr-sapna-kini.png",
+    photo: "/images/faculty/dr-sapna-kini.webp",
   },
   {
     name: "Dr. Bipul Bhushan",
     designation: "Consultant",
     qualification: "MBBS, MS (Ophthalmology), FVRS",
     experience: "13+ years",
-    photo: "/images/faculty/dr-bipul-bhushan.png",
+    photo: "/images/faculty/dr-bipul-bhushan.webp",
   },
   {
     name: "Dr. Manjula Vani",

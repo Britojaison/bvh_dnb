@@ -50,7 +50,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MD, DA",
   experience: "29+ years",
-  photo: "/images/faculty/dr-kshama-shah.png",
+  photo: "/images/faculty/dr-kshama-shah.webp",
 };
 
 const FACULTY_MEMBERS = [
@@ -59,7 +59,7 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant",
     qualification: "MBBS, MD (Anaesthesiology)",
     experience: "27+ years",
-    photo: "/images/faculty/dr-shilpa-tiwaskar.png",
+    photo: "/images/faculty/dr-shilpa-tiwaskar.webp",
   },
 ];
 

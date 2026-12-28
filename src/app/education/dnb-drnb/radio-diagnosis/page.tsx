@@ -100,7 +100,7 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Ankush Govindwar',
-  photo: '/images/faculty/dr-ankush-govindwar.png',
+  photo: '/images/faculty/dr-ankush-govindwar.webp',
   designation: 'Consultant & Head',
   qualification: 'MBBS, DMRD, DNB (Radio Diagnosis)',
   experience: '12+ years',
@@ -110,7 +110,7 @@ const hodData: FacultyMember = {
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Nilesh Suryawanshi',
-    photo: '/images/faculty/dr-nilesh-suryawanshi.png',
+    photo: '/images/faculty/dr-nilesh-suryawanshi.webp',
     designation: 'Associate Consultant',
     qualification: 'MBBS, DNB (Radio Diagnosis)',
     experience: '6+ years',

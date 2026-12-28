@@ -65,7 +65,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MD (General Medicine)",
   experience: "36+ years",
-  photo: "/images/faculty/dr-dhaval-dalal.png",
+  photo: "/images/faculty/dr-dhaval-dalal.webp",
 };
 
 const FACULTY_MEMBERS = [
@@ -74,14 +74,14 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant & Head (Critical Care Medicine)",
     qualification: "MBBS, MD (General Medicine), DNB (Internal Medicine), EDIC",
     experience: "22+ years",
-    photo: "/images/faculty/dr-suraj-purushotthaman.png",
+    photo: "/images/faculty/dr-suraj-purushotthaman.webp",
   },
   {
     name: "Dr. Namrata Rao",
     designation: "Consultant",
     qualification: "MBBS, MD (General Medicine)",
     experience: "17+ years",
-    photo: "/images/faculty/dr-namrata-rao.png",
+    photo: "/images/faculty/dr-namrata-rao.webp",
   },
 ];
 

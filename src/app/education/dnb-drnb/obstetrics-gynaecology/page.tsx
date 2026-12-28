@@ -44,7 +44,7 @@ const HOD_DATA = {
   designation: "Senior Consultant & Head",
   qualification: "MBBS, MS (Obstetrics & Gynaecology), DGO, FCPS",
   experience: "21+ years",
-  photo: "/images/faculty/dr-yogini-patil.png",
+  photo: "/images/faculty/dr-yogini-patil.webp",
 };
 
 const FACULTY_MEMBERS = [
@@ -53,14 +53,14 @@ const FACULTY_MEMBERS = [
     designation: "Senior Consultant",
     qualification: "MBBS, MD (Obstetrics & Gynaecology), DGO",
     experience: "24+ years",
-    photo: "/images/faculty/dr-kamalapriya-thiyagarajan.png",
+    photo: "/images/faculty/dr-kamalapriya-thiyagarajan.webp",
   },
   {
     name: "Dr. Vaishali Choudhari",
     designation: "Consultant",
     qualification: "MBBS, MD (Obstetrics & Gynaecology)",
     experience: "19+ years",
-    photo: "/images/faculty/dr-vaishali-choudhari.png",
+    photo: "/images/faculty/dr-vaishali-choudhari.webp",
   },
 ];
 

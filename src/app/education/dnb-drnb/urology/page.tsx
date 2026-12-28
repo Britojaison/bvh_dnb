@@ -99,7 +99,7 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Vikash Kumar',
-  photo: '/images/faculty/dr-vikash-kumar.png',
+  photo: '/images/faculty/dr-vikash-kumar.webp',
   designation: 'Consultant & Head',
   qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
   experience: '18+ years',
@@ -109,14 +109,14 @@ const hodData: FacultyMember = {
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Siva Prasad Gourabathini',
-    photo: '/images/faculty/dr-siva-prasad-gourabathini.png',
+    photo: '/images/faculty/dr-siva-prasad-gourabathini.webp',
     designation: 'Senior Consultant',
     qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
     experience: '21+ years',
   },
   {
     name: 'Dr. Ajaykumar Gajengi',
-    photo: '/images/faculty/dr-ajaykumar-gajengi.png',
+    photo: '/images/faculty/dr-ajaykumar-gajengi.webp',
     designation: 'Consultant',
     qualification: 'MBBS, MS (General Surgery), MCh (Urology)',
     experience: '12+ years',
