@@ -11,9 +11,9 @@ export default function ProgrammeOutcomesSection() {
       placeholder: "",
     },
     {
-      figure: "000",
-      label: "Resident research output:",
-      placeholder: "[ thesis publications / presentations - placeholder ]",
+      figure: "icon",
+      label: "Resident research output: Thesis publications & presentations",
+      placeholder: "",
     },
   ];
 
@@ -44,9 +44,16 @@ export default function ProgrammeOutcomesSection() {
               {outcomeSlots.map((slot, idx) => (
                 <div key={idx} className="flex flex-col items-center">
                   <div className={`w-28 h-28 rounded-full flex flex-col items-center justify-center mb-3.5 ${slot.placeholder ? "bg-[#D9DEEB] border-2 border-dashed border-[#2D4387]/50" : "bg-[#EAEDF5] border-2 border-[#2D4387]/30"}`}>
-                    <span className="font-sans font-bold text-2xl text-[#2D4387] leading-none">
-                      {slot.figure}
-                    </span>
+                    {slot.figure === "icon" ? (
+                      <svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                      </svg>
+                    ) : (
+                      <span className="font-sans font-bold text-2xl text-[#2D4387] leading-none">
+                        {slot.figure}
+                      </span>
+                    )}
                     {slot.placeholder && (
                       <span className="text-[10px] font-semibold tracking-wider uppercase text-[#5A5A5A] mt-1">
                         Placeholder
