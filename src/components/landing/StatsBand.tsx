@@ -149,9 +149,9 @@ export default function StatsBand() {
             <Search className="w-4 h-4 text-[#5A5A5A] flex-shrink-0 mt-1 hidden sm:block" />
             <div className="w-full text-xs sm:text-sm text-[#5A5A5A] leading-relaxed grid grid-cols-1 sm:flex sm:flex-wrap sm:items-center gap-2 sm:gap-x-4 sm:gap-y-1.5">
               {BVH_SUPPLIED_PLACEHOLDERS.map((pl, idx) => (
-                <span key={idx} className="flex sm:inline-flex items-center justify-between sm:justify-start gap-2">
+                <span key={idx} className="flex sm:inline-flex flex-wrap items-center justify-between sm:justify-start gap-2">
                   <span className="font-medium text-[#1A1A1A]">{pl.label}:</span>
-                  <span className="font-mono text-xs text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-semibold whitespace-nowrap">
+                  <span className="font-mono text-xs text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-semibold sm:whitespace-nowrap">
                     {pl.placeholder}
                   </span>
                 </span>
