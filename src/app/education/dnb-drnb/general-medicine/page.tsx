@@ -109,7 +109,7 @@ export default function GeneralMedicineSpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB General Medicine"} description={"Three-year, NBEMS-accredited broad-specialty training in Internal Medicine, blending evidence-based practice with comprehensive, patient-centred care."} image="/images/Banners/General Medicine - banner image.png" meta="3 years · 2 seats · NBEMS accredited" />
+        <SpecialtyPageHero title={"DNB General Medicine"} description={"Three-year, NBEMS-accredited broad-specialty training in Internal Medicine, blending evidence-based practice with comprehensive, patient-centred care."} image="/images/Banners/General Medicine - banner image.webp" meta="3 years · 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -143,7 +143,7 @@ export default function GeneralMedicineSpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-[#dfe3ec] bg-[#EAEDF5] aspect-video">
                   <Image
-                    src="/images/General Medicine - About photo medical ward or ICU, busy and in use.jpg"
+                    src="/images/General Medicine - About photo medical ward or ICU, busy and in use.webp"
                     alt="Medical ward or medical ICU, showing scale and activity"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -495,7 +495,7 @@ export default function GeneralMedicineSpokePage() {
       { icon: Presentation, label: "Seminar room" },
       { icon: BookOpen, label: "Library and e-resources" }
           ]}
-          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]} galleryImages={["/images/General Medicine - Medical ward.jpg", "/images/General Medicine - Medical ICU or HDU.jpg", "/images/Vendor_photos/10 General Medicine - Seminar room in use.jpg", "/images/General Medicine - Library reading area.jpg"]} representativeImages={[false, false, true, true]}
+          gallery={["Medical ward", "Medical ICU or HDU", "Seminar room in use", "Library reading area"]} galleryImages={["/images/General Medicine - Medical ward.webp", "/images/General Medicine - Medical ICU or HDU.webp", "/images/Vendor_photos/10 General Medicine - Seminar room in use.webp", "/images/General Medicine - Library reading area.webp"]} representativeImages={[false, false, true, true]}
         />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}

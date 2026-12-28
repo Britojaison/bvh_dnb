@@ -2,10 +2,10 @@ import Image from "next/image";
 import { PLACEHOLDER_IMAGE } from "@/lib/constants";
 
 const PHOTO_STRIP: { title: string; image?: string; representative?: boolean }[] = [
-  { title: "Hostel room", image: "/images/Vendor_photos/02 Main page - Hostel room.jpg" },
-  { title: "Duty room", image: "/images/Vendor_photos/03 Main page - Duty room.jpg", representative: true },
-  { title: "Canteen", image: "/images/Main page - Canteen.jpg" },
-  { title: "Auditorium in session", image: "/images/Main page - Auditorium in session.jpg", representative: true },
+  { title: "Hostel room", image: "/images/Vendor_photos/02 Main page - Hostel room.webp" },
+  { title: "Duty room", image: "/images/Vendor_photos/03 Main page - Duty room.webp", representative: true },
+  { title: "Canteen", image: "/images/Main page - Canteen.webp" },
+  { title: "Auditorium in session", image: "/images/Main page - Auditorium in session.webp", representative: true },
 ];
 
 export default function LifeAtBvhSection() {
@@ -83,11 +83,11 @@ export default function LifeAtBvhSection() {
             {[
               {
                 title: "Library",
-                image: "/images/Main page - Library reading area (1 of 2) Library.jpg",
+                image: "/images/Main page - Library reading area (1 of 2) Library.webp",
               },
               {
                 title: "Reading room",
-                image: "/images/Main page - Library reading area (2 of 2) Reading room.jpg",
+                image: "/images/Main page - Library reading area (2 of 2) Reading room.webp",
               },
             ].map((item) => (
               <figure

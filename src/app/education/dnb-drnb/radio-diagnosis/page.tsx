@@ -134,7 +134,7 @@ export default function RadioDiagnosisPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic radiology, with 24x7 imaging across modern modalities."} image="/images/Banners/Radio Diagnosis - banner image.png" meta="2 years · 2 seats · NBEMS accredited" />
+        <SpecialtyPageHero title={"Diploma in Radio Diagnosis (DRD)"} description={"Two-year, NBEMS-accredited diploma training in diagnostic radiology, with 24x7 imaging across modern modalities."} image="/images/Banners/Radio Diagnosis - banner image.webp" meta="2 years · 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -162,7 +162,7 @@ export default function RadioDiagnosisPage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src="/images/Vendor_photos/28 Radio Diagnosis - About section photo.jpg"
+                    src="/images/Vendor_photos/28 Radio Diagnosis - About section photo.webp"
                     alt="Radio Diagnosis Department - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -363,7 +363,7 @@ export default function RadioDiagnosisPage() {
             { icon: RadVessel, label: "Digital subtraction angiography" },
             { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
-          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.jpg", "/images/Radio Diagnosis - Ultrasound room.jpg", undefined]} representativeImages={[false, false, false, true]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.webp", "/images/Radio Diagnosis - Ultrasound room.webp", undefined]} representativeImages={[false, false, false, true]}
         />
 
         {/* SECTION 7: Faculty */}

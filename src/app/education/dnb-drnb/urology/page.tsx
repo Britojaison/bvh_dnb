@@ -140,7 +140,7 @@ export default function UrologyPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DrNB Urology"} description={"Three-year, NBEMS-accredited super-specialty training at a centre of excellence equipped for the full spectrum of urology and transplantation."} image="/images/Banners/Urology - banner image.png" meta="3 years · 1 seat · NBEMS accredited" />
+        <SpecialtyPageHero title={"DrNB Urology"} description={"Three-year, NBEMS-accredited super-specialty training at a centre of excellence equipped for the full spectrum of urology and transplantation."} image="/images/Banners/Urology - banner image.webp" meta="3 years · 1 seat · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -168,7 +168,7 @@ export default function UrologyPage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src="/images/Urology - About photo Urology department.jpg"
+                    src="/images/Urology - About photo Urology department.webp"
                     alt="Urology Department - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -371,7 +371,7 @@ export default function UrologyPage() {
             { icon: CircleDot, label: "Imaging and interventional support" },
             { icon: Bed, label: "ICU and peri-operative care" }
           ]}
-          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.jpg", "/images/Urology - Uroflowmetry or dialysis unit.jpg"]} representativeImages={[false, true, false, false]}
+          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.webp", "/images/Urology - Uroflowmetry or dialysis unit.webp"]} representativeImages={[false, true, false, false]}
         />
 
         {/* SECTION 7: Faculty */}

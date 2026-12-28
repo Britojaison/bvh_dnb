@@ -109,7 +109,7 @@ export default function CardiologyPage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DrNB Cardiology"} description={"Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998."} image="/images/Banners/Cardiology - banner image.png" meta="3 years · 1 seat · NBEMS accredited" />
+        <SpecialtyPageHero title={"DrNB Cardiology"} description={"Three-year, NBEMS-accredited super-specialty training in a high-volume interventional cardiology department serving since 1998."} image="/images/Banners/Cardiology - banner image.webp" meta="3 years · 1 seat · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -134,7 +134,7 @@ export default function CardiologyPage() {
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                 <Image
-                  src="/images/Cardiology - About photo Cardiology department - cath lab.jpg"
+                  src="/images/Cardiology - About photo Cardiology department - cath lab.webp"
                   alt="Cardiology Department - Bhaktivedanta Hospital"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -345,7 +345,7 @@ export default function CardiologyPage() {
       { icon: MonitorActivity, label: "Drager and Philips monitors" },
       { icon: Bed, label: "ICCU 11 beds" }
           ]}
-          gallery={["Cath lab with Siemens Artis One", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]} galleryImages={[undefined, "/images/Cardiology - ICCU.jpg", "/images/Cardiology - Echo or TMT lab.jpg", "/images/Cardiology - Cardiac ambulance.jpg"]}
+          gallery={["Cath lab with Siemens Artis One", "ICCU", "Non-invasive laboratory - echo or TMT in progress", "Cardiac ambulance"]} galleryImages={[undefined, "/images/Cardiology - ICCU.webp", "/images/Cardiology - Echo or TMT lab.webp", "/images/Cardiology - Cardiac ambulance.webp"]}
         />
 
       {/* SECTION 7: Faculty */}

@@ -86,7 +86,7 @@ export default function AnaesthesiologySpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB Anaesthesiology"} description={"Three-year, NBEMS-accredited training across ten modern operation theatres and a wide range of surgical specialties."} image="/images/Banners/Anaesthesiology - banner image.png" meta="3 years (post-MBBS) / 2 years (post-diploma) · 1 + 1 seats · NBEMS accredited" />
+        <SpecialtyPageHero title={"DNB Anaesthesiology"} description={"Three-year, NBEMS-accredited training across ten modern operation theatres and a wide range of surgical specialties."} image="/images/Banners/Anaesthesiology - banner image.webp" meta="3 years (post-MBBS) / 2 years (post-diploma) · 1 + 1 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -115,7 +115,7 @@ export default function AnaesthesiologySpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src="/images/Anaesthesiology - About photo OT anaesthesia set-up.jpg"
+                    src="/images/Anaesthesiology - About photo OT anaesthesia set-up.webp"
                     alt="Operation Theatre Anaesthesia Suite - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -417,9 +417,9 @@ export default function AnaesthesiologySpokePage() {
           gallery={["Modular operation theatre", "Anaesthesia workstation and monitors", "Ultrasound-guided regional technique", "Pre-anaesthesia assessment clinic"]}
           galleryImages={[
             undefined,
-            "/images/Vendor_photos/25 Anaesthesiology - Anaesthesia machine and monitors.jpg",
-            "/images/Vendor_photos/26 Anaesthesiology - Ultrasound-guided nerve block.jpg",
-            "/images/Vendor_photos/27 Anaesthesiology - Pre-anaesthesia check-up clinic.jpg",
+            "/images/Vendor_photos/25 Anaesthesiology - Anaesthesia machine and monitors.webp",
+            "/images/Vendor_photos/26 Anaesthesiology - Ultrasound-guided nerve block.webp",
+            "/images/Vendor_photos/27 Anaesthesiology - Pre-anaesthesia check-up clinic.webp",
           ]}
           representativeImages={[false, true, true, true]}
         />

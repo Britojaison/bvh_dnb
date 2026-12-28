@@ -90,7 +90,7 @@ export default function ObstetricsGynaecologySpokePage() {
         <SpecialtyPageHero
           title={"DNB Obstetrics \u0026 Gynaecology"}
           description={"Three-year, NBEMS-accredited training in one of BVH\u0027s oldest and finest departments - a leading destination for maternity and women\u0027s healthcare in Mumbai."}
-          image="/images/Banners/Obstetrics and Gynaecology - banner image.png"
+          image="/images/Banners/Obstetrics and Gynaecology - banner image.webp"
         />
 
         {/* 2. About the Department */}
@@ -131,7 +131,7 @@ export default function ObstetricsGynaecologySpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src="/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.jpg"
+                    src="/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.webp"
                     alt="Mother and Child Centre Labour Suite - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -410,10 +410,10 @@ export default function ObstetricsGynaecologySpokePage() {
           ]}
           gallery={["Labour ward", "Obstetric or gynaecological operation theatre", "Mother-and-child ward", "Laparoscopy or robotic console in use"]}
           galleryImages={[
-            "/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.jpg",
-            "/images/Vendor_photos/21 Obstetrics and Gynaecology - Operation theatre.jpg",
-            "/images/Vendor_photos/23 Obstetrics and Gynaecology - Mother-and-child ward.jpg",
-            "/images/Vendor_photos/22 Obstetrics and Gynaecology - Robotic - laparoscopic surgery.jpg",
+            "/images/Vendor_photos/20 Obstetrics and Gynaecology - About section photo Labour room.webp",
+            "/images/Vendor_photos/21 Obstetrics and Gynaecology - Operation theatre.webp",
+            "/images/Vendor_photos/23 Obstetrics and Gynaecology - Mother-and-child ward.webp",
+            "/images/Vendor_photos/22 Obstetrics and Gynaecology - Robotic - laparoscopic surgery.webp",
           ]}
           representativeImages={[false, false, true, false]}
         />

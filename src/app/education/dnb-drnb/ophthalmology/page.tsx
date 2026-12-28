@@ -92,7 +92,7 @@ export default function OphthalmologySpokePage() {
     <div className="min-h-screen flex flex-col bg-white">
       <Header />
       <main className="flex-grow">
-        <SpecialtyPageHero title={"DNB Ophthalmology"} description={"Three-year, NBEMS-accredited training at the Lions Juhu Aruna Abhey Oswal Super Specialty Eye Care Centre - one of the highest-volume eye-care units in Mumbai."} image="/images/Banners/Ophthalmology - banner image.png" meta="3 years (post-MBBS) / 2 years (post-diploma) · 2 + 2 seats · NBEMS accredited" />
+        <SpecialtyPageHero title={"DNB Ophthalmology"} description={"Three-year, NBEMS-accredited training at the Lions Juhu Aruna Abhey Oswal Super Specialty Eye Care Centre - one of the highest-volume eye-care units in Mumbai."} image="/images/Banners/Ophthalmology - banner image.webp" meta="3 years (post-MBBS) / 2 years (post-diploma) · 2 + 2 seats · NBEMS accredited" />
 
         {/* 2. About the Department */}
         <section className="py-16 sm:py-20 bg-white border-b border-[#dfe3ec]">
@@ -132,7 +132,7 @@ export default function OphthalmologySpokePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#dfe3ec] bg-gray-100 aspect-[4/3]">
                   <Image
-                    src="/images/Ophthalmology - About photo Eye Care Centre.jpg"
+                    src="/images/Ophthalmology - About photo Eye Care Centre.webp"
                     alt="Lions Juhu Aruna Abhey Oswal Eye Care Centre - Bhaktivedanta Hospital"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -433,7 +433,7 @@ export default function OphthalmologySpokePage() {
             { icon: Bed, label: "Paying and community ophthalmic wards" },
             { icon: Glasses, label: "In-house optical shop" }
           ]}
-          gallery={["Ophthalmic operation theatre in use", "OPD with diagnostic equipment", "Ophthalmic ward", "Optical shop"]} galleryImages={[undefined, "/images/Ophthalmology - OPD with eye testing equipment.jpg", "/images/Ophthalmology - Eye ward.jpg", "/images/Ophthalmology - Optical shop.jpg"]}
+          gallery={["Ophthalmic operation theatre in use", "OPD with diagnostic equipment", "Ophthalmic ward", "Optical shop"]} galleryImages={[undefined, "/images/Ophthalmology - OPD with eye testing equipment.webp", "/images/Ophthalmology - Eye ward.webp", "/images/Ophthalmology - Optical shop.webp"]}
         />
 
         {/* 7. Faculty Grid (§7 - Spec 5.6: HOD highlighted/first, then faculty) */}

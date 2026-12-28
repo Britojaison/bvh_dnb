@@ -145,15 +145,13 @@ export default function StatsBand() {
           </div>
 
           {/* Bottom Strip: Supplementary Figures to be supplied by BVH (compact dashed strip matching ss1) */}
-          <div className="bg-[#fffaf4] rounded-xl px-5 py-3.5 border border-dashed border-[#cfc3b5] flex items-start gap-3">
-            <Search className="w-4 h-4 text-[#5A5A5A] flex-shrink-0 mt-1" />
-            <div className="text-xs sm:text-sm text-[#5A5A5A] leading-relaxed flex flex-wrap items-center gap-x-3 gap-y-1.5">
-              <span className="font-semibold text-[#2D4387] uppercase tracking-wider text-xs">
-              </span>
+          <div className="bg-[#fffaf4] rounded-xl px-4 sm:px-5 py-3.5 border border-dashed border-[#cfc3b5] flex items-start gap-3">
+            <Search className="w-4 h-4 text-[#5A5A5A] flex-shrink-0 mt-1 hidden sm:block" />
+            <div className="w-full text-xs sm:text-sm text-[#5A5A5A] leading-relaxed grid grid-cols-1 sm:flex sm:flex-wrap sm:items-center gap-2 sm:gap-x-4 sm:gap-y-1.5">
               {BVH_SUPPLIED_PLACEHOLDERS.map((pl, idx) => (
-                <span key={idx} className="inline-flex items-center gap-1.5">
+                <span key={idx} className="flex sm:inline-flex items-center justify-between sm:justify-start gap-2">
                   <span className="font-medium text-[#1A1A1A]">{pl.label}:</span>
-                  <span className="font-mono text-xs text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-semibold">
+                  <span className="font-mono text-xs text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded font-semibold whitespace-nowrap">
                     {pl.placeholder}
                   </span>
                 </span>
