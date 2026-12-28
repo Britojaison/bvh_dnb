@@ -636,12 +636,12 @@ export default function PaediatricsSpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Paediatrics final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
+                    { value: "99%", label: "DNB Paediatrics final examination pass rate", display: "99%" },
+                    { value: "11", label: "Alumni trained and current positions", display: "11" },
                     { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
+                      <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">{metric.href ? (<svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>) : (<strong className="text-3xl leading-none">{metric.value}</strong>)}</div>
                       <p className="mt-2 text-sm font-semibold text-[#2D4387]">
                         {metric.label}:{" "}
                         {"href" in metric && metric.href ? (
@@ -649,7 +649,7 @@ export default function PaediatricsSpokePage() {
                             {metric.linkText}
                           </Link>
                         ) : (
-                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.display}</span>
                         )}
                       </p>
                     </div>
@@ -670,8 +670,8 @@ export default function PaediatricsSpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "OTCuA4KJvv8", name: "Dr Riddhi", title: "Resident, Paediatrics", kind: "YouTube video", quote: "I am trusted with real decisions but never left alone. A senior is always there to guide and correct me." },
-                { type: "video", videoId: "Y6VqKIGyDKQ", name: "Dr Vidhushi", title: "Resident, Paediatrics", kind: "YouTube video", quote: "People often think paediatrics is only about clinical work, but our DNB programme is equally strong academically." },
+                { type: "video", videoId: "OTCuA4KJvv8", name: "Dr Riddhi Jadhav", title: "Resident, Paediatrics", kind: "YouTube video", quote: "I am trusted with real decisions but never left alone. A senior is always there to guide and correct me." },
+                { type: "video", videoId: "Y6VqKIGyDKQ", name: "Dr Vidhushi Sinha", title: "Resident, Paediatrics", kind: "YouTube video", quote: "People often think paediatrics is only about clinical work, but our DNB programme is equally strong academically." },
                 { type: "video", videoId: "XaNGtfpCgcs", name: "Dr Anuradha Joshi", title: "HOD, Paediatrics", kind: "YouTube video", quote: "Paediatrics is learned at the bedside. Every student from day one is a part of training, starting from the NICU, PICU, emergency room and the OPD." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (

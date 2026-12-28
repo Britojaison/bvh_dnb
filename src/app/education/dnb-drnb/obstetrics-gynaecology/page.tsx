@@ -204,7 +204,7 @@ export default function ObstetricsGynaecologySpokePage() {
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">NBEMS accreditation status</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</td>
+                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">Accredited since January 2023; valid until December 2027</td>
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Commencement session</td>
@@ -239,7 +239,7 @@ export default function ObstetricsGynaecologySpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">NBEMS accreditation status</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>
+                <span className="text-sm font-mono text-[#5A5A5A]">Accredited since January 2023; valid until December 2027</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Commencement session</span>
@@ -399,7 +399,7 @@ export default function ObstetricsGynaecologySpokePage() {
           columns={3}
           videoId="qW5e-F1T_tE"
           videoTitle="Gynaecology facilities at Bhaktivedanta Hospital"
-          note="[labour-room capacity, ultrasound and fetal monitoring to be supplied]"
+          note="Labour-room capacity: 2. Ultrasound and fetal monitoring units: 4"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
             { icon: Home, label: "Dedicated mother-and-child floor with spacious wards" },
@@ -594,12 +594,12 @@ export default function ObstetricsGynaecologySpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Obstetrics & Gynaecology final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
+                    { value: "99%", label: "DNB Obstetrics & Gynaecology final examination pass rate", display: "99%" },
+                    { value: "2", label: "Alumni trained and current positions", display: "2" },
                     { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
+                      <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">{metric.href ? (<svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>) : (<strong className="text-3xl leading-none">{metric.value}</strong>)}</div>
                       <p className="mt-2 text-sm font-semibold text-[#2D4387]">
                         {metric.label}:{" "}
                         {"href" in metric && metric.href ? (
@@ -607,7 +607,7 @@ export default function ObstetricsGynaecologySpokePage() {
                             {metric.linkText}
                           </Link>
                         ) : (
-                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.display}</span>
                         )}
                       </p>
                     </div>
@@ -628,9 +628,9 @@ export default function ObstetricsGynaecologySpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "_f6dLC5YvPA", name: "Dr Aleena", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "My mentors know me by my name. If you want an Obstetrics & Gynaecology programme that is academically rigorous and genuinely caring, I would warmly encourage you to consider Bhaktivedanta Hospital & Research Institute." },
-                { type: "video", videoId: "4sSC_Rl122c", name: "Dr Gargee", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "What I value is how responsibility grows in graded steps, from observer to assistant to surgeon, never beyond my readiness and never without a senior beside me." },
-                { type: "video", videoId: "FPDSpJ38P_o", name: "Dr Kamalpriya", title: "Faculty, Obstetrics & Gynaecology", kind: "YouTube video", quote: "A fine obstetrician and gynaecologist is decisive at the bedside and disciplined in thought, and we try to develop both deliberately." },
+                { type: "video", videoId: "_f6dLC5YvPA", name: "Dr Aleena Ahmad", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "My mentors know me by my name. If you want an Obstetrics & Gynaecology programme that is academically rigorous and genuinely caring, I would warmly encourage you to consider Bhaktivedanta Hospital & Research Institute." },
+                { type: "video", videoId: "4sSC_Rl122c", name: "Dr Gargee Sharma", title: "Resident, Obstetrics & Gynaecology", kind: "YouTube video", quote: "What I value is how responsibility grows in graded steps, from observer to assistant to surgeon, never beyond my readiness and never without a senior beside me." },
+                { type: "video", videoId: "FPDSpJ38P_o", name: "Dr Kamalapriya Thiyagarajan", title: "Senior Consultant, Obstetrics & Gynaecology", kind: "YouTube video", quote: "A fine obstetrician and gynaecologist is decisive at the bedside and disciplined in thought, and we try to develop both deliberately." },
                 { type: "video", videoId: "j7MTzJLLjmE", name: "Dr Yogini Patil", title: "HOD, Obstetrics & Gynaecology", kind: "YouTube video", quote: "In our specialty, skill is built in the labour ward and the operating theatre. And that is where we teach." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (

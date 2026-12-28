@@ -47,7 +47,7 @@ export default function FeesSection() {
             </p>
             <ul className="list-disc pl-5 space-y-2.5">
               <li>
-                Fee heads comprise tuition, library and annual appraisal charges, plus accommodation charges (only where accommodation is provided) and GST at the prevailing rate.
+                Fee heads comprise tuition, library and annual appraisal charges, plus accommodation charges (only where accommodation is provided).
               </li>
               <li>
                 Indicative amounts: Rs 1,25,000 per year
@@ -96,12 +96,6 @@ export default function FeesSection() {
                     <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">Accommodation Charges</td>
                     <td className="py-3.5 px-5 text-right font-bold text-[#1A1A1A]">
                       Rs 20,000
-                    </td>
-                  </tr>
-                  <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
-                    <td className="py-3.5 px-5 font-medium text-[#1A1A1A]">GST</td>
-                    <td className="py-3.5 px-5 text-right text-[#5A5A5A]">
-                      At prevailing statutory rate
                     </td>
                   </tr>
                 </tbody>

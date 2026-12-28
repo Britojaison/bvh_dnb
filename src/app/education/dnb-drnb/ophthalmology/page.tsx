@@ -200,7 +200,7 @@ export default function OphthalmologySpokePage() {
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Seats per session</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[seats - placeholder]</td>
+                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">2 Post MBBS + 2 Post Diploma</td>
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Entrance</td>
@@ -208,11 +208,11 @@ export default function OphthalmologySpokePage() {
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">NBEMS accreditation status</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</td>
+                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">Accredited since March 2021; valid until December 2030</td>
                     </tr>
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">Commencement session</td>
-                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">[January / July - confirm]</td>
+                      <td className="py-3.5 px-6 font-mono text-[#5A5A5A]">After MCC Allotment Process</td>
                     </tr>
                   </tbody>
                 </table>
@@ -235,7 +235,7 @@ export default function OphthalmologySpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Seats per session</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[seats - placeholder]</span>
+                <span className="text-sm font-mono text-[#5A5A5A]">2 Post MBBS + 2 Post Diploma</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Entrance</span>
@@ -243,11 +243,11 @@ export default function OphthalmologySpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">NBEMS accreditation status</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>
+                <span className="text-sm font-mono text-[#5A5A5A]">Accredited since March 2021; valid until December 2030</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">Commencement session</span>
-                <span className="text-sm font-mono text-[#5A5A5A]">[January / July - confirm]</span>
+                <span className="text-sm font-mono text-[#5A5A5A]">After MCC Allotment Process</span>
               </div>
             </div>
 
@@ -426,7 +426,7 @@ export default function OphthalmologySpokePage() {
           columns={4}
           videoId="dhh3hTUPGuA"
           videoTitle="Ophthalmology facilities at Bhaktivedanta Hospital"
-          note="[list key OPD diagnostic equipment ? to be supplied]"
+          note=""
           equipment={[
             { icon: LampCeiling, label: "Dedicated state-of-the-art ophthalmic operation theatre" },
             { icon: Microscope, label: "Well-equipped OPD with modern ophthalmic diagnostics" },
@@ -616,12 +616,12 @@ export default function OphthalmologySpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Ophthalmology final examination pass rate", placeholder: "[ % - placeholder ]" },
-                    { value: "000", label: "Alumni trained and current positions", placeholder: "[ placeholder ]" },
+                    { value: "99%", label: "DNB Ophthalmology final examination pass rate", display: "99%" },
+                    { value: "6", label: "Alumni trained and current positions", display: "6" },
                     { value: "000", label: "Resident awards and achievements", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]"><strong className="text-3xl leading-none">{metric.value}</strong><span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span></div>
+                      <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">{metric.href ? (<svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>) : (<strong className="text-3xl leading-none">{metric.value}</strong>)}</div>
                       <p className="mt-2 text-sm font-semibold text-[#2D4387]">
                         {metric.label}:{" "}
                         {"href" in metric && metric.href ? (
@@ -629,7 +629,7 @@ export default function OphthalmologySpokePage() {
                             {metric.linkText}
                           </Link>
                         ) : (
-                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.display}</span>
                         )}
                       </p>
                     </div>
@@ -650,9 +650,9 @@ export default function OphthalmologySpokePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "1oNNqv1wny0", name: "Dr Gaytri", title: "Resident, Ophthalmology", kind: "YouTube video", quote: "What I value the most is that my responsibility grows in a graded manner, from observer to assistant to surgeon." },
+                { type: "video", videoId: "1oNNqv1wny0", name: "Dr Gayatri Pawar", title: "Resident, Ophthalmology", kind: "YouTube video", quote: "What I value the most is that my responsibility grows in a graded manner, from observer to assistant to surgeon." },
                 { type: "video", videoId: "rORUrYifkDw", name: "Dr Shubham Naik", title: "Resident, Ophthalmology", kind: "YouTube video", quote: "These aren't formalities; they are where consultants teach us how to think, how to reason and defend a diagnosis." },
-                { type: "video", videoId: "JO-8C92BSBM", name: "Dr Sapna", title: "Faculty, Ophthalmology", kind: "YouTube video", quote: "Our aim is to graduate ophthalmologists who are thoughtful clinicians and capable academicians." },
+                { type: "video", videoId: "JO-8C92BSBM", name: "Dr Sapna Kini", title: "Consultant, Ophthalmology", kind: "YouTube video", quote: "Our aim is to graduate ophthalmologists who are thoughtful clinicians and capable academicians." },
                 { type: "video", videoId: "7lG9o6X3Gqw", name: "Dr Suraj Bhagde", title: "HOD, Ophthalmology", kind: "YouTube video", quote: "Each and every student gets access to a slit lamp of their own, where they examine the patients themselves." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (

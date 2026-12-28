@@ -225,7 +225,7 @@ export default function RadioDiagnosisPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">2</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
@@ -233,11 +233,11 @@ export default function RadioDiagnosisPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since March 2022</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since March 2022; valid until December 2026</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">After MCC Allotment Process</td>
                     </tr>
                   </tbody>
                 </table>
@@ -363,7 +363,7 @@ export default function RadioDiagnosisPage() {
             { icon: RadVessel, label: "Digital subtraction angiography" },
             { icon: RadMonitor, label: "Interventional radiology suite" }
           ]}
-          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.webp", "/images/Radio Diagnosis - Ultrasound room.webp", undefined]} representativeImages={[false, false, false, true]}
+          gallery={["CT suite", "MRI suite", "Ultrasound room", "Reporting room"]} galleryImages={[undefined, "/images/Radio Diagnosis - MRI suite.webp", "/images/Radio Diagnosis - Ultrasound room.webp", "/images/Vendor_photos/31 Radio Diagnosis - Reporting room.webp"]} representativeImages={[false, false, false, true]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -515,19 +515,14 @@ export default function RadioDiagnosisPage() {
         {/* SECTION 10: Thesis & Research */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl">
+            <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Thesis & Research
               </h2>
               <span className="bvh-rule" />
-              <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
-                <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
-                  Research methodology and academic activity form part of the training. As this is an NBEMS Diploma, the thesis/research requirement differs from DNB programmes.
-                </p>
-              </div>
-              <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-                [ Confirm the exact research/thesis requirement for the Diploma from the current NBEMS Diploma bulletin, and add any department-specific research highlights - placeholders. ]
-              </div>
+              <p className="text-base sm:text-[17px] text-[#3B3B3B] leading-relaxed max-w-4xl">
+                Research methodology and academic activity form part of the training. As this is an NBEMS Diploma, the thesis/research requirement differs from DNB programmes.
+              </p>
             </div>
           </div>
         </section>
@@ -547,7 +542,7 @@ export default function RadioDiagnosisPage() {
                     ].map((metric) => (
                       <div key={metric.label} className="flex flex-col items-center">
                         <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">
-                          <strong className="text-3xl leading-none">{metric.value}</strong>
+                          {metric.href ? (<svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>) : (<strong className="text-3xl leading-none">{metric.value}</strong>)}
                         </div>
                         <p className="mt-2 text-sm font-semibold text-[#2D4387]">
                           {metric.label}:{" "}
@@ -576,9 +571,9 @@ export default function RadioDiagnosisPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "ZJC_0r8ulV4", name: "Dr Amruta", title: "Resident, Radio Diagnosis", kind: "YouTube video", quote: "Every study I report is entered into my NBEMS e-logbook and reviewed by my guide. So my learning is structured and accountable." },
-                { type: "video", videoId: "G-xWmXYn9aY", name: "Dr Ankush", title: "Faculty, Radio Diagnosis", kind: "YouTube video", quote: "Radiology is taught at the console and the reporting workstation, with the images in front of you. And that is exactly how we train our residents." },
-                { type: "video", videoId: "R1dGn5XW75A", name: "Dr Nilesh", title: "Faculty, Radio Diagnosis", kind: "YouTube video", quote: "Our aim is to graduate radiologists who interpret with confidence, reason from evidence and never stop learning." },
+                { type: "video", videoId: "ZJC_0r8ulV4", name: "Dr Amruta Jadhav", title: "Resident, Radio Diagnosis", kind: "YouTube video", quote: "Every study I report is entered into my NBEMS e-logbook and reviewed by my guide. So my learning is structured and accountable." },
+                { type: "video", videoId: "G-xWmXYn9aY", name: "Dr Ankush Govindwar", title: "HOD, Radio Diagnosis", kind: "YouTube video", quote: "Radiology is taught at the console and the reporting workstation, with the images in front of you. And that is exactly how we train our residents." },
+                { type: "video", videoId: "R1dGn5XW75A", name: "Dr Nilesh Suryawanshi", title: "Associate Consultant, Radio Diagnosis", kind: "YouTube video", quote: "Our aim is to graduate radiologists who interpret with confidence, reason from evidence and never stop learning." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">

@@ -1,19 +1,14 @@
 export default function ProgrammeOutcomesSection() {
   const outcomeSlots = [
     {
-      figure: "00%",
+      figure: "95%",
       label: "Exit (Final) examination pass rate:",
-      placeholder: "[ % - placeholder ]",
+      placeholder: "",
     },
     {
-      figure: "000",
+      figure: "39",
       label: "DNB / DrNB alumni trained to date:",
-      placeholder: "[ number - placeholder ]",
-    },
-    {
-      figure: "000",
-      label: "Where our alumni are now:",
-      placeholder: "[ notable placements, fellowships, faculty/consultant positions - placeholders ]",
+      placeholder: "",
     },
     {
       figure: "000",
@@ -45,22 +40,29 @@ export default function ProgrammeOutcomesSection() {
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
               {outcomeSlots.map((slot, idx) => (
                 <div key={idx} className="flex flex-col items-center">
-                  <div className="w-28 h-28 rounded-full bg-[#D9DEEB] border-2 border-dashed border-[#2D4387]/50 flex flex-col items-center justify-center mb-3.5">
+                  <div className={`w-28 h-28 rounded-full flex flex-col items-center justify-center mb-3.5 ${slot.placeholder ? "bg-[#D9DEEB] border-2 border-dashed border-[#2D4387]/50" : "bg-[#EAEDF5] border-2 border-[#2D4387]/30"}`}>
                     <span className="font-sans font-bold text-2xl text-[#2D4387] leading-none">
                       {slot.figure}
                     </span>
-                    <span className="text-[10px] font-semibold tracking-wider uppercase text-[#5A5A5A] mt-1">
-                      Placeholder
-                    </span>
+                    {slot.placeholder && (
+                      <span className="text-[10px] font-semibold tracking-wider uppercase text-[#5A5A5A] mt-1">
+                        Placeholder
+                      </span>
+                    )}
                   </div>
                   <p className="text-sm text-[#1A1A1A] leading-relaxed max-w-[28ch]">
-                    <span className="font-semibold text-[#2D4387]">{slot.label}</span>{" "}
-                    <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">
-                      {slot.placeholder}
-                    </span>
+                    <span className="font-semibold text-[#2D4387]">{slot.label}</span>
+                    {slot.placeholder && (
+                      <>
+                        {" "}
+                        <span className="text-[#8E201A] bg-[#f8e9e7] px-1.5 py-0.5 rounded text-xs">
+                          {slot.placeholder}
+                        </span>
+                      </>
+                    )}
                   </p>
                 </div>
               ))}

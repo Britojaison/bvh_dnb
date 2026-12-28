@@ -190,7 +190,7 @@ export default function AnaesthesiologySpokePage() {
                     <tr className="even:bg-[#f6f7fb] hover:bg-[#EAEDF5] transition">
                       <td className="py-3.5 px-6 font-semibold text-[#2D4387] border-r border-[#dfe3ec]">NBEMS accreditation status</td>
                       <td className="py-3.5 px-6 text-[#1A1A1A]">
-                        <span className="font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>{" "}
+                        <span className="font-mono text-[#5A5A5A]">Accredited since December 2023; valid until December 2028</span>{" "}
                         <span className="text-xs text-gray-600 block sm:inline sm:ml-2">
                           (recognised by NBEMS)
                         </span>
@@ -229,7 +229,7 @@ export default function AnaesthesiologySpokePage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
                 <span className="text-xs uppercase tracking-wider font-semibold text-[#5A5A5A] block">NBEMS accreditation status</span>
-                <span className="text-sm text-gray-900 block font-mono text-[#5A5A5A]">[accredited since / validity - placeholder]</span>
+                <span className="text-sm text-gray-900 block font-mono text-[#5A5A5A]">Accredited since December 2023; valid until December 2028</span>
                 <span className="text-xs text-gray-600 block mt-0.5">(recognised by NBEMS)</span>
               </div>
               <div className="bg-white p-4 rounded-xl border border-[#dfe3ec] shadow-sm">
@@ -403,7 +403,7 @@ export default function AnaesthesiologySpokePage() {
           columns={4}
           videoId="ypJpDiEw34Y"
           videoTitle="Anaesthesiology facilities at Bhaktivedanta Hospital"
-          note="[post-anaesthesia care unit and pre-anaesthesia clinic detail to be supplied]"
+          note="Post-anaesthesia care unit and pre-anaesthesia clinic available"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
             { icon: LampCeiling, label: "Ten state-of-the-art operation theatres" },

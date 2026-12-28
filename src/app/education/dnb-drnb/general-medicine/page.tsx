@@ -768,14 +768,13 @@ export default function GeneralMedicineSpokePage() {
               <div className="p-4 sm:p-5 rounded-2xl border-2 border-dashed border-[#d7b785] bg-[#fffdfa]">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-5 text-center">
                   {[
-                    { value: "00%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", placeholder: "[ % — placeholder ]" },
-                    { value: "000", label: "Alumni trained & current positions:", placeholder: "[ placeholder ]" },
+                    { value: "99%", label: "DNB Final (Exit) Examination pass rate — General Medicine:", display: "99%" },
+                    { value: "10", label: "Alumni trained & current positions:", display: "10" },
                     { value: "000", label: "Resident awards / achievements:", href: "/education/dnb-drnb#resident-achievements", linkText: "View Resident achievements →" },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col items-center">
-                      <div className="w-32 h-32 rounded-full border-2 border-dashed border-[#8291af] bg-[#dbe1ee] flex flex-col items-center justify-center text-[#5a5a5a]">
-                        <strong className="text-3xl leading-none">{metric.value}</strong>
-                        <span className="text-[10px] font-bold tracking-wider mt-1">PLACEHOLDER</span>
+                      <div className="w-32 h-32 rounded-full border-2 border-[#2D4387]/30 bg-[#EAEDF5] flex flex-col items-center justify-center text-[#2D4387]">
+                        {metric.href ? (<svg className="w-10 h-10 text-[#2D4387]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>) : (<strong className="text-3xl leading-none">{metric.value}</strong>)}
                       </div>
                       <p className="mt-2 text-sm font-semibold text-[#2D4387]">
                         {metric.label}{" "}
@@ -784,7 +783,7 @@ export default function GeneralMedicineSpokePage() {
                             {metric.linkText}
                           </Link>
                         ) : (
-                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.placeholder}</span>
+                          <span className="text-[#8E201A] bg-[#f8e9e7] px-1 rounded">{metric.display}</span>
                         )}
                       </p>
                     </div>
@@ -810,9 +809,6 @@ export default function GeneralMedicineSpokePage() {
                 { type: "video", videoId: "4kpZUG9pJfU", name: "Faculty, Department of General Medicine", title: "Teaching at the Department of Medicine", kind: "YouTube video" },
                 { type: "video", videoId: "UoTDwm14bg0", name: "Critical Care faculty, General Medicine", title: "Our ICU and critical care training", kind: "YouTube video" },
                 { type: "video", videoId: "V3oeThQ0d3Q", name: "Critical Care faculty, General Medicine", title: "ICU faculty teaching DNB residents", kind: "YouTube video" },
-                { type: "video", videoId: "", name: "[Resident name — General Medicine resident, batch]", title: "Resident testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
-                { type: "video", name: "[Faculty name — designation]", title: "Faculty testimonial film", kind: "Film supplied by BVH · 16:9 · under 2 min" },
                 { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film · about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">

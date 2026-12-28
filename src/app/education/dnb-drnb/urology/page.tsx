@@ -232,7 +232,7 @@ export default function UrologyPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Seats per session</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[seats - placeholder]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">1</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Entrance</td>
@@ -240,11 +240,11 @@ export default function UrologyPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[accredited since / validity - placeholder]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since June 2023; valid until June 2028</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">After MCC Allotment Process</td>
                     </tr>
                   </tbody>
                 </table>
@@ -358,7 +358,7 @@ export default function UrologyPage() {
           columns={3}
           videoId="eo3T7hrLpZg"
           videoTitle="Urology facilities at Bhaktivedanta Hospital"
-          note="[list key equipment: lithotripsy, laser, laparoscopy / robotics, transplant facilities - to be supplied]"
+          note="Lithotripsy, laser, laparoscopy / robotic surgery and transplant facilities available"
           approvedCopy={["Facility specifications and counts are pending departmental confirmation."]}
           equipment={[
             { icon: LampCeiling, label: "Kidney Care Centre theatres with the latest technology" },
@@ -371,7 +371,7 @@ export default function UrologyPage() {
             { icon: CircleDot, label: "Imaging and interventional support" },
             { icon: Bed, label: "ICU and peri-operative care" }
           ]}
-          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, undefined, "/images/Urology - Robotic or laparoscopic console in use.webp", "/images/Urology - Uroflowmetry or dialysis unit.webp"]} representativeImages={[false, true, false, false]}
+          gallery={["Urology operation theatre", "Endourology or lithotripsy suite", "Robotic or laparoscopic console in use", "Uroflowmetry or dialysis unit"]} galleryImages={[undefined, "/images/Vendor_photos/33 Urology - Endourology - lithotripsy suite.webp", "/images/Urology - Robotic or laparoscopic console in use.webp", "/images/Urology - Uroflowmetry or dialysis unit.webp"]} representativeImages={[false, true, false, false]}
         />
 
         {/* SECTION 7: Faculty */}
@@ -522,16 +522,14 @@ export default function UrologyPage() {
         {/* SECTION 10: Thesis & Research */}
         <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
           <div className="w-full px-6 sm:px-10 lg:px-12">
-            <div className="max-w-4xl">
+            <div>
               <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
                 Thesis & Research
               </h2>
               <span className="bvh-rule" />
-              <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
-                <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
+              <p className="text-base sm:text-[17px] text-[#3B3B3B] leading-relaxed max-w-4xl mb-5">
                   A thesis is a mandatory component of this programme. Residents are supported end-to-end by the Medical Research Department and a faculty guide - from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
                 </p>
-              </div>
               <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-[#1A1A1A] bg-gray-50 border border-[#dfe3ec] rounded-lg p-4 leading-relaxed">
                 <li>
                   Dr. Samit Doshi: Rare, rapid and resolved: a case of primary aggressive testicular non-Hodgkin&apos;s lymphoma. International Surgery Journal, 2026.
@@ -566,10 +564,10 @@ export default function UrologyPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "qcJFDPhzkcE", name: "Dr Harshad", title: "DrNB resident, Urology", kind: "YouTube video", quote: "My mentors are accomplished urologists who know me by name and invest in my growth." },
-                { type: "video", videoId: "QptoOkmyvUA", name: "Dr Samit", title: "DrNB resident, Urology", kind: "YouTube video", quote: "Training on a robotic platform at this stage of my career is a genuine privilege, and it is shaping me into a modern urologist." },
-                { type: "video", videoId: "EYU2VvwESBA", name: "Dr Vikas", title: "Faculty, Urology", kind: "YouTube video", quote: "More than technique, we teach judgment: when to operate, which approach to choose and how to keep a patient safe." },
-                { type: "video", videoId: "T5DKbEScdjE", name: "Dr Ajay", title: "Faculty, Urology", kind: "YouTube video", quote: "A complete urologist is a skilled operator and a thoughtful clinician scientist, and we develop both deliberately." },
+                { type: "video", videoId: "qcJFDPhzkcE", name: "Dr Harshad Kavad", title: "DrNB resident, Urology", kind: "YouTube video", quote: "My mentors are accomplished urologists who know me by name and invest in my growth." },
+                { type: "video", videoId: "QptoOkmyvUA", name: "Dr Samit Doshi", title: "DrNB resident, Urology", kind: "YouTube video", quote: "Training on a robotic platform at this stage of my career is a genuine privilege, and it is shaping me into a modern urologist." },
+                { type: "video", videoId: "EYU2VvwESBA", name: "Dr Vikash Kumar", title: "HOD, Urology", kind: "YouTube video", quote: "More than technique, we teach judgment: when to operate, which approach to choose and how to keep a patient safe." },
+                { type: "video", videoId: "T5DKbEScdjE", name: "Dr Ajaykumar Gajengi", title: "Consultant, Urology", kind: "YouTube video", quote: "A complete urologist is a skilled operator and a thoughtful clinician scientist, and we develop both deliberately." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">

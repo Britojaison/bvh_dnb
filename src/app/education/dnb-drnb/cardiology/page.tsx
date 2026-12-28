@@ -71,6 +71,7 @@ interface FacultyMember {
 
 const hodData: FacultyMember = {
   name: 'Dr. Sandeep Patil',
+  photo: '/images/faculty/dr-sandeep-patil.webp',
   designation: 'Consultant & Head',
   qualification: 'MBBS, MD (General Medicine), DM (Cardiology)',
   experience: '17+ years',
@@ -80,12 +81,14 @@ const hodData: FacultyMember = {
 const facultyList: FacultyMember[] = [
   {
     name: 'Dr. Harminder Singh',
+    photo: '/images/faculty/dr-harminder-singh.webp',
     designation: 'Senior Consultant',
     qualification: 'MBBS, MD (General Medicine), DM (Cardiology-AIIMS), FACC',
     experience: '26+ years',
   },
   {
     name: 'Dr. Nitinkumar Abdagire',
+    photo: '/images/faculty/dr-nitinkumar-abdagire.webp',
     designation: 'Consultant',
     qualification: 'MBBS, MD (Pediatrics), DM (Cardiology), DNB (Cardiology)',
     experience: '8+ years',
@@ -210,7 +213,7 @@ export default function CardiologyPage() {
                   </tr>
                   <tr className="hover:bg-gray-50/70 transition">
                     <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
-                    <td className="py-4 px-6 text-[#1A1A1A]">[confirm session]</td>
+                    <td className="py-4 px-6 text-[#1A1A1A]">After MCC Allotment Process</td>
                   </tr>
                 </tbody>
               </table>
@@ -356,7 +359,7 @@ export default function CardiologyPage() {
               <span className="bvh-rule" />
             </div>
             <div className="mb-4 p-5 sm:p-6 bg-[#F7F0E8] rounded-2xl border border-[#efe6da] border-t-4 border-t-[#E08538] flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+              <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] flex items-center justify-center flex-shrink-0 overflow-hidden">{(hodData as { photo?: string }).photo && (hodData as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(hodData as { photo?: string }).photo!} alt={hodData.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
               <div className="text-center sm:text-left flex-1">
                 <span className="inline-block px-2 py-0.5 rounded bg-[#2D4387] text-white text-xs font-bold mb-1">Head of Department</span>
                 <h3 className="text-lg font-serif font-bold text-[#2D4387]">{hodData.name}</h3>
@@ -367,7 +370,7 @@ export default function CardiologyPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {facultyList.map((f, idx) => (
                 <article key={idx} className="bg-[#EAEDF5] p-5 rounded-2xl flex flex-col items-center text-center">
-                  <div className="w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0"><User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" /></div>
+                  <div className="relative w-28 h-28 rounded-full bg-[#dbe1ee] text-[#8795b2] mb-3 flex items-center justify-center flex-shrink-0 overflow-hidden">{(f as { photo?: string }).photo && (f as { photo?: string }).photo !== PLACEHOLDER_IMAGE ? <Image src={(f as { photo?: string }).photo!} alt={f.name} fill sizes="112px" className="object-cover object-top" /> : <User className="w-10 h-10 stroke-[1.8]" aria-hidden="true" />}</div>
                   <h3 className="font-serif font-bold text-base text-[#2D4387] leading-snug">{f.name}</h3>
                   <p className="text-sm text-[#1A1A1A] mt-1">{f.designation}</p>
                   <div className="mt-1 text-sm text-[#5A5A5A]"><p>{f.qualification}</p><p>{f.experience}</p></div>
@@ -496,19 +499,14 @@ export default function CardiologyPage() {
       {/* SECTION 10: Thesis & Research */}
       <section className="py-10 sm:py-12 bg-[#F7F0E8] border-b border-[#dfe3ec]">
         <div className="w-full px-6 sm:px-10 lg:px-12">
-          <div className="max-w-4xl">
+          <div>
             <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-[#2D4387] tracking-tight">
               Thesis & Research
             </h2>
             <span className="bvh-rule" />
-            <div className="bg-[#EAEDF5]/60 border-l-4 border-[#2D4387] p-6 rounded-r-xl mb-6">
-              <p className="text-base sm:text-lg text-[#1A1A1A] font-medium leading-relaxed">
+            <p className="text-base sm:text-[17px] text-[#3B3B3B] leading-relaxed max-w-4xl">
                 A thesis is a mandatory component of this programme. Residents are supported end-to-end by the Medical Research Department and a faculty guide - from research methodology training and Ethics Committee approval to analysis, writing, timely submission to NBEMS, and publication of thesis-based work.
               </p>
-            </div>
-            <div className="p-4 bg-gray-50 border border-dashed border-[#dfe3ec] rounded-lg text-xs sm:text-sm text-gray-600">
-              
-            </div>
           </div>
         </div>
       </section>
@@ -523,9 +521,9 @@ export default function CardiologyPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { type: "video", videoId: "9yjKrPEJ15w", name: "Dr Dharmesh", title: "DrNB resident, Cardiology", kind: "YouTube video", quote: "As a super speciality trainee, I am given graded responsibility, real involvement in procedures and decisions, but never without a senior beside me." },
-                { type: "video", videoId: "scaF9vy-XUw", name: "Dr Sandeep", title: "Faculty, Cardiology", kind: "YouTube video", quote: "Above all, we teach calm, decisive judgment, because in cardiology that is what saves the life." },
-                { type: "video", videoId: "Kh4Vwr8qgVg", name: "Dr Nitin", title: "Faculty, Cardiology", kind: "YouTube video", quote: "A fine cardiologist is decisive in crisis and rigorous in thought. At Bhaktivedanta, we deliberately cultivate both qualities." },
+                { type: "video", videoId: "9yjKrPEJ15w", name: "Dr Dharmesh Upadhyay", title: "DrNB resident, Cardiology", kind: "YouTube video", quote: "As a super speciality trainee, I am given graded responsibility, real involvement in procedures and decisions, but never without a senior beside me." },
+                { type: "video", videoId: "scaF9vy-XUw", name: "Dr Sandeep Patil", title: "HOD, Cardiology", kind: "YouTube video", quote: "Above all, we teach calm, decisive judgment, because in cardiology that is what saves the life." },
+                { type: "video", videoId: "Kh4Vwr8qgVg", name: "Dr Nitinkumar Abdagire", title: "Consultant, Cardiology", kind: "YouTube video", quote: "A fine cardiologist is decisive in crisis and rigorous in thought. At Bhaktivedanta, we deliberately cultivate both qualities." },
                 { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">

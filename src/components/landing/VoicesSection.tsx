@@ -32,7 +32,7 @@ const VIDEO_FILMS: VideoCard[] = [
     quote: "Think of me as your first point of contact. From the moment you consider joining us right through admission and settling in, I am the person you come to.",
   },
   {
-    title: "Dr Medha",
+    title: "Dr Medha Tripathi",
     subtitle: "Resident, Radio Diagnosis",
     videoId: "ckXnizCsjPY",
     quote: "My mentors know me by name and invest in me personally. That is the 'Serving in Devotion' culture you feel here every day.",
@@ -100,9 +100,6 @@ export default function VoicesSection() {
                       </div>
                     </div>
                   )}
-                  <span className="absolute bottom-2.5 left-3 text-[11px] font-medium text-[#1A1A1A] bg-white/85 px-2 py-0.5 rounded">
-                    Film supplied by BVH &middot; 16:9
-                  </span>
                   <span className="absolute bottom-2.5 right-3 text-[10px] font-bold text-[#1A1A1A] bg-white/90 border border-[#dfe3ec] px-1.5 py-0.5 rounded">
                     CC
                   </span>

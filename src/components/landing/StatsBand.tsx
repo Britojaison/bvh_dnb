@@ -71,7 +71,7 @@ const BVH_SUPPLIED_PLACEHOLDERS = [
   { icon: Bed, label: "Total Hospital Beds", placeholder: "300" },
   { icon: Layers, label: "ICU / NICU / PICU Beds", placeholder: "65" },
   { icon: Activity, label: "Operation Theatres", placeholder: "10" },
-  { icon: Users, label: "Total DNB/DrNB/DRD Seats", placeholder: "[ Total seats / session ]" },
+  { icon: Users, label: "Total DNB/DrNB/DRD Seats", placeholder: "17 (12 Post MBBS / super-speciality + 5 Post Diploma)" },
   { icon: Building2, label: "Accredited Specialties", placeholder: "8" },
 ];
 
