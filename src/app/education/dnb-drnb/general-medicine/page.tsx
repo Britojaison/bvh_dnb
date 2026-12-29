@@ -809,7 +809,7 @@ export default function GeneralMedicineSpokePage() {
                 { type: "video", videoId: "4kpZUG9pJfU", name: "Faculty, Department of General Medicine", title: "Teaching at the Department of Medicine", kind: "YouTube video" },
                 { type: "video", videoId: "UoTDwm14bg0", name: "Critical Care faculty, General Medicine", title: "Our ICU and critical care training", kind: "YouTube video" },
                 { type: "video", videoId: "V3oeThQ0d3Q", name: "Critical Care faculty, General Medicine", title: "ICU faculty teaching DNB residents", kind: "YouTube video" },
-                { type: "video", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film · about 3 min" },
+                { type: "video", name: "Facility & Department Overview", title: "", kind: "Facility overview film · about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />

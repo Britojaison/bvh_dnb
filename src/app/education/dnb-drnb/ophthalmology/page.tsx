@@ -654,7 +654,7 @@ export default function OphthalmologySpokePage() {
                 { type: "video", videoId: "rORUrYifkDw", name: "Dr Shubham Naik", title: "Resident, Ophthalmology", kind: "YouTube video", quote: "These aren't formalities; they are where consultants teach us how to think, how to reason and defend a diagnosis." },
                 { type: "video", videoId: "JO-8C92BSBM", name: "Dr Sapna Kini", title: "Consultant, Ophthalmology", kind: "YouTube video", quote: "Our aim is to graduate ophthalmologists who are thoughtful clinicians and capable academicians." },
                 { type: "video", videoId: "7lG9o6X3Gqw", name: "Dr Suraj Bhagde", title: "HOD, Ophthalmology", kind: "YouTube video", quote: "Each and every student gets access to a slit lamp of their own, where they examine the patients themselves." },
-                { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+                { type: "video", videoId: "", videoSrc: "/video/OPTHAL.webm", name: "Facility & Department Overview", title: "", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
@@ -666,6 +666,7 @@ export default function OphthalmologySpokePage() {
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                    {"videoSrc" in item && item.videoSrc && (<video controls preload="metadata" className="absolute inset-0 z-10 h-full w-full object-cover bg-black" src={item.videoSrc} />)}
                     {item.videoId && (
                       <iframe
                         className="absolute inset-0 z-10 h-full w-full"

@@ -199,6 +199,7 @@ export default function RadioDiagnosisPage() {
               duration="2 years"
               seats="2"
               entrance="NEET-PG"
+              accreditationStatus="Accredited since March 2022"
               commencementSession="After MCC allotment process"
             />
             <div style={{ display: "none" }} className="bg-white rounded-xl shadow-sm border border-[#dfe3ec] overflow-hidden mb-8">
@@ -233,7 +234,7 @@ export default function RadioDiagnosisPage() {
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition bg-gray-50/30">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">NBEMS accreditation status</td>
-                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since March 2022; valid until December 2026</td>
+                      <td className="py-4 px-6 text-[#1A1A1A]">Accredited since March 2022</td>
                     </tr>
                     <tr className="hover:bg-gray-50/70 transition">
                       <td className="py-4 px-6 font-semibold text-[#2D4387]">Commencement session</td>
@@ -572,9 +573,10 @@ export default function RadioDiagnosisPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { type: "video", videoId: "ZJC_0r8ulV4", name: "Dr Amruta Jadhav", title: "Resident, Radio Diagnosis", kind: "YouTube video", quote: "Every study I report is entered into my NBEMS e-logbook and reviewed by my guide. So my learning is structured and accountable." },
+                { type: "video", videoId: "ckXnizCsjPY", name: "Dr Medha Tripathi", title: "Resident, Radio Diagnosis", kind: "YouTube video", quote: "My mentors know me by name and invest in me personally. That is the 'Serving in Devotion' culture you feel here every day." },
                 { type: "video", videoId: "G-xWmXYn9aY", name: "Dr Ankush Govindwar", title: "HOD, Radio Diagnosis", kind: "YouTube video", quote: "Radiology is taught at the console and the reporting workstation, with the images in front of you. And that is exactly how we train our residents." },
                 { type: "video", videoId: "R1dGn5XW75A", name: "Dr Nilesh Suryawanshi", title: "Associate Consultant, Radio Diagnosis", kind: "YouTube video", quote: "Our aim is to graduate radiologists who interpret with confidence, reason from evidence and never stop learning." },
-                { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+                { type: "video", videoId: "", videoSrc: "/video/RADIOLOGY.webm", name: "Facility & Department Overview", title: "", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
@@ -586,6 +588,7 @@ export default function RadioDiagnosisPage() {
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                    {"videoSrc" in item && item.videoSrc && (<video controls preload="metadata" className="absolute inset-0 z-10 h-full w-full object-cover bg-black" src={item.videoSrc} />)}
                     {item.videoId && (
                       <iframe
                         className="absolute inset-0 z-10 h-full w-full"

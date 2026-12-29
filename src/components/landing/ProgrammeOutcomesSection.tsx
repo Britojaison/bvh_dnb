@@ -36,7 +36,7 @@ export default function ProgrammeOutcomesSection() {
           <div className="bg-[#fffaf4] rounded-2xl p-6 sm:p-8 border border-dashed border-[#c9b28f] mb-8">
             <div className="mb-6">
               <span className="inline-block text-[11px] font-semibold text-[#8E201A] bg-white border border-dashed border-[#c9b28f] px-2.5 py-0.5 rounded">
-                Institution-wide outcomes (to be supplied) &middot; [ BVH verified figures to be supplied ]
+                
               </span>
             </div>
 

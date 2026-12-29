@@ -673,7 +673,7 @@ export default function PaediatricsSpokePage() {
                 { type: "video", videoId: "OTCuA4KJvv8", name: "Dr Riddhi Jadhav", title: "Resident, Paediatrics", kind: "YouTube video", quote: "I am trusted with real decisions but never left alone. A senior is always there to guide and correct me." },
                 { type: "video", videoId: "Y6VqKIGyDKQ", name: "Dr Vidhushi Sinha", title: "Resident, Paediatrics", kind: "YouTube video", quote: "People often think paediatrics is only about clinical work, but our DNB programme is equally strong academically." },
                 { type: "video", videoId: "XaNGtfpCgcs", name: "Dr Anuradha Joshi", title: "HOD, Paediatrics", kind: "YouTube video", quote: "Paediatrics is learned at the bedside. Every student from day one is a part of training, starting from the NICU, PICU, emergency room and the OPD." },
-                { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+                { type: "video", videoId: "", videoSrc: "/video/PEDIATRICS.webm", name: "Facility & Department Overview", title: "", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
@@ -687,6 +687,7 @@ export default function PaediatricsSpokePage() {
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                    {"videoSrc" in item && item.videoSrc && (<video controls preload="metadata" className="absolute inset-0 z-10 h-full w-full object-cover bg-black" src={item.videoSrc} />)}
                     {item.videoId && (
                       <iframe
                         className="absolute inset-0 z-10 h-full w-full"

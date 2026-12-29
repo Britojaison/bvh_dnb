@@ -524,7 +524,7 @@ export default function CardiologyPage() {
                 { type: "video", videoId: "9yjKrPEJ15w", name: "Dr Dharmesh Upadhyay", title: "DrNB resident, Cardiology", kind: "YouTube video", quote: "As a super speciality trainee, I am given graded responsibility, real involvement in procedures and decisions, but never without a senior beside me." },
                 { type: "video", videoId: "scaF9vy-XUw", name: "Dr Sandeep Patil", title: "HOD, Cardiology", kind: "YouTube video", quote: "Above all, we teach calm, decisive judgment, because in cardiology that is what saves the life." },
                 { type: "video", videoId: "Kh4Vwr8qgVg", name: "Dr Nitinkumar Abdagire", title: "Consultant, Cardiology", kind: "YouTube video", quote: "A fine cardiologist is decisive in crisis and rigorous in thought. At Bhaktivedanta, we deliberately cultivate both qualities." },
-                { type: "video", videoId: "", name: "Facility & Department Overview", title: "Voice-over film from the 10 July shoot", kind: "Facility overview film - about 3 min" },
+                { type: "video", videoId: "", videoSrc: "/video/CARDIOLOGY .webm", name: "Facility & Department Overview", title: "", kind: "Facility overview film - about 3 min" },
               ].map((item, index) => item.type === "quote" ? (
                 <article key={index} className="min-h-64 p-4 bg-white rounded-2xl flex flex-col">
                   <Quote className="w-5 h-5 text-[#8E201A] fill-current mb-5" aria-hidden="true" />
@@ -536,6 +536,7 @@ export default function CardiologyPage() {
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>
+                    {"videoSrc" in item && item.videoSrc && (<video controls preload="metadata" className="absolute inset-0 z-10 h-full w-full object-cover bg-black" src={item.videoSrc} />)}
                     {item.videoId && (
                       <iframe
                         className="absolute inset-0 z-10 h-full w-full"
