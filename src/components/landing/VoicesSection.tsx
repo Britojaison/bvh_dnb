@@ -15,11 +15,6 @@ interface VideoCard {
 
 const VIDEO_FILMS: VideoCard[] = [
   {
-    title: "Institutional Overview",
-    subtitle: "Institution-wide film · about 3 min",
-    videoId: "WWsHKxOVETU",
-  },
-  {
     title: "Dr Vijaykumar Gawali",
     subtitle: "Medical Superintendent (leadership)",
     videoId: "i1h5OlWWI5Q",
@@ -36,6 +31,11 @@ const VIDEO_FILMS: VideoCard[] = [
     subtitle: "Resident, Radio Diagnosis",
     videoId: "ckXnizCsjPY",
     quote: "My mentors know me by name and invest in me personally. That is the 'Serving in Devotion' culture you feel here every day.",
+  },
+  {
+    title: "Institutional Overview",
+    subtitle: "Institution-wide film · about 3 min",
+    videoId: "WWsHKxOVETU",
   },
   {
     title: "DNB Students Testimonials",
@@ -70,7 +70,7 @@ export default function VoicesSection() {
                 onClick={() => {
                   if (!v.videoId) setActiveVideo(v);
                 }}
-                className="bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec] overflow-hidden flex flex-col justify-between hover:border-[#3C84C1] transition cursor-pointer group"
+                className="bg-[#EAEDF5] rounded-2xl border border-[#dfe3ec] overflow-hidden flex flex-col justify-between self-start hover:border-[#3C84C1] transition cursor-pointer group"
               >
                 {/* 16:9 Video Thumbnail */}
                 <div className="relative w-full aspect-video bg-[#D9DEEB] overflow-hidden">

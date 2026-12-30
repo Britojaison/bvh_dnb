@@ -3,12 +3,20 @@
 import { useState } from "react";
 import { Send, CheckCircle2 } from "lucide-react";
 import { DNB_PROGRAMMES } from "@/lib/constants";
+import { submitEnquiry } from "@/lib/submitEnquiry";
 
 export default function HowToApplySection() {
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    const name = (form.querySelector('input[type="text"]') as HTMLInputElement)?.value || "";
+    const email = (form.querySelector('input[type="email"]') as HTMLInputElement)?.value || "";
+    const phone = (form.querySelector('input[type="tel"]') as HTMLInputElement)?.value || "";
+    const specialty = (form.querySelector("select") as HTMLSelectElement)?.value || "";
+    const message = (form.querySelector("textarea") as HTMLTextAreaElement)?.value || "";
+    await submitEnquiry({ name, email, phone, specialty, message, source: "Main Page" });
     setSubmitted(true);
   };
 

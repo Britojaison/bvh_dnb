@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry } from "@/lib/submitEnquiry";
+
 import Link from "next/link";
 import Image from "next/image";
 import Header from "@/components/Header";
@@ -78,8 +80,15 @@ export default function ObstetricsGynaecologySpokePage() {
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [openScheduleDay, setOpenScheduleDay] = useState<number | null>(0);
 
-  const handleFormSubmit = (e: React.FormEvent) => {
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    const name = (form.querySelector('input[type="text"]') as HTMLInputElement)?.value || "";
+    const email = (form.querySelector('input[type="email"]') as HTMLInputElement)?.value || "";
+    const phone = (form.querySelector('input[type="tel"]') as HTMLInputElement)?.value || "";
+    const specialty = (form.querySelector("select") as HTMLSelectElement)?.value || "obstetrics-gynaecology";
+    const message = (form.querySelector("textarea") as HTMLTextAreaElement)?.value || "";
+    await submitEnquiry({ name, email, phone, specialty, message, source: "obstetrics-gynaecology" });
     setFormSubmitted(true);
   };
 
@@ -640,7 +649,7 @@ export default function ObstetricsGynaecologySpokePage() {
                   <div className="mt-auto"><p className="font-serif font-bold text-sm text-[#8E201A]">{item.name}</p><p className="text-sm text-[#5A5A5A] mt-1">{item.title}</p></div>
                 </article>
               ) : (
-                <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
+                <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5] self-start">
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center"><Play className="w-6 h-6 fill-current ml-1" /></div>
                     <div className="absolute bottom-0 left-0 right-0 px-2.5 py-1.5 bg-[#dfe5f0] flex items-center justify-between text-[10px] font-semibold text-[#4c5872]"><span>{item.kind}</span><span className="px-1 border border-[#5A5A5A] rounded bg-white text-[9px]">CC</span></div>

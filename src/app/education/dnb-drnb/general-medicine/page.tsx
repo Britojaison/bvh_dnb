@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry } from "@/lib/submitEnquiry";
+
 import Link from "next/link";
 import Image from "next/image";
 import Header from "@/components/Header";
@@ -100,8 +102,15 @@ export default function GeneralMedicineSpokePage() {
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [openScheduleDay, setOpenScheduleDay] = useState<number | null>(0);
 
-  const handleFormSubmit = (e: React.FormEvent) => {
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    const name = (form.querySelector('input[type="text"]') as HTMLInputElement)?.value || "";
+    const email = (form.querySelector('input[type="email"]') as HTMLInputElement)?.value || "";
+    const phone = (form.querySelector('input[type="tel"]') as HTMLInputElement)?.value || "";
+    const specialty = (form.querySelector("select") as HTMLSelectElement)?.value || "general-medicine";
+    const message = (form.querySelector("textarea") as HTMLTextAreaElement)?.value || "";
+    await submitEnquiry({ name, email, phone, specialty, message, source: "general-medicine" });
     setFormSubmitted(true);
   };
 
@@ -820,7 +829,7 @@ export default function GeneralMedicineSpokePage() {
                   </div>
                 </article>
               ) : (
-                <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5]">
+                <article key={index} className="overflow-hidden rounded-2xl bg-[#EAEDF5] self-start">
                   <div className="relative aspect-video flex items-center justify-center bg-[repeating-linear-gradient(135deg,#d9e0ed_0px,#d9e0ed_12px,#e8edf5_12px,#e8edf5_24px)]">
                     <div aria-hidden="true" className="w-14 h-14 rounded-full bg-[#2D4387] text-white flex items-center justify-center">
                       <Play className="w-6 h-6 fill-current ml-1" />
